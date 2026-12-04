@@ -1,0 +1,26 @@
+# Why It Works — topic queue
+
+The daily scheduled task takes the first unchecked topic, makes the video, and checks it off with the date and links.
+Add new topics at the bottom. Don't reuse a checked topic.
+
+## Done
+- [x] Why Was the Samurai Sword So Sharp? (2026-11-28)
+- [x] How Does a Bulletproof Vest Stop a Bullet? (2026-11-29)
+- [x] How Does Night Vision Actually Work? (2026-11-30)
+- [x] How Did a Trebuchet Throw 100 kg Rocks? (made by hand, 2026-12)
+
+## Queue
+- [ ] How Does a Stealth Jet Hide From Radar?
+- [ ] How Does a Submarine Dive and Come Back Up?
+- [ ] How Does a Jet Engine Work?
+- [ ] How Does a Tank Actually Work?
+- [ ] How Did a Computer Virus Destroy Nuclear Centrifuges? (Stuxnet)
+- [ ] Why Was Damascus Steel So Legendary?
+- [ ] How Does Radar See Through Clouds and Darkness?
+- [ ] How Does GPS Know Exactly Where You Are?
+- [ ] How Does a Helicopter Actually Fly?
+- [ ] How Does Sonar Find a Submarine?
+- [ ] How Does an Ejection Seat Save a Pilot?
+- [ ] Why Did Roman Concrete Last 2,000 Years?
+- [ ] How Does a Parachute Slow You Down?
+- [ ] How Did the Enigma Machine Encrypt Messages?
