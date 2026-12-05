@@ -8,9 +8,9 @@ Add new topics at the bottom. Don't reuse a checked topic.
 - [x] How Does a Bulletproof Vest Stop a Bullet? (2026-11-29)
 - [x] How Does Night Vision Actually Work? (2026-11-30)
 - [x] How Did a Trebuchet Throw 100 kg Rocks? (made by hand, 2026-12)
+- [x] How Does a Stealth Jet Hide From Radar? (2026-12-05) — https://www.youtube.com/shorts/bJ67Z2dfMIs
 
 ## Queue
-- [ ] How Does a Stealth Jet Hide From Radar?
 - [ ] How Does a Submarine Dive and Come Back Up?
 - [ ] How Does a Jet Engine Work?
 - [ ] How Does a Tank Actually Work?
