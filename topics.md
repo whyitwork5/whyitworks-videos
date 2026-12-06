@@ -9,9 +9,9 @@ Add new topics at the bottom. Don't reuse a checked topic.
 - [x] How Does Night Vision Actually Work? (2026-11-30)
 - [x] How Did a Trebuchet Throw 100 kg Rocks? (made by hand, 2026-12)
 - [x] How Does a Stealth Jet Hide From Radar? (2026-12-05) — https://www.youtube.com/shorts/bJ67Z2dfMIs
+- [x] How Does a Submarine Dive and Come Back Up? (2026-12-06) — https://www.youtube.com/shorts/NG67btEXwEc
 
 ## Queue
-- [ ] How Does a Submarine Dive and Come Back Up?
 - [ ] How Does a Jet Engine Work?
 - [ ] How Does a Tank Actually Work?
 - [ ] How Did a Computer Virus Destroy Nuclear Centrifuges? (Stuxnet)
