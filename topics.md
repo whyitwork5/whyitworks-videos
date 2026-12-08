@@ -11,9 +11,9 @@ Add new topics at the bottom. Don't reuse a checked topic.
 - [x] How Does a Stealth Jet Hide From Radar? (2026-12-05) — https://www.youtube.com/shorts/bJ67Z2dfMIs
 - [x] How Does a Submarine Dive and Come Back Up? (2026-12-06) — https://www.youtube.com/shorts/NG67btEXwEc
 - [x] How Does a Jet Engine Work? (2026-12-07) — https://www.youtube.com/shorts/BpJ8z0gBYVc
+- [x] How Does a Tank Actually Work? (2026-12-08) — https://www.youtube.com/shorts/PPK15Z9CES8
 
 ## Queue
-- [ ] How Does a Tank Actually Work?
 - [ ] How Did a Computer Virus Destroy Nuclear Centrifuges? (Stuxnet)
 - [ ] Why Was Damascus Steel So Legendary?
 - [ ] How Does Radar See Through Clouds and Darkness?
