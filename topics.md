@@ -12,9 +12,9 @@ Add new topics at the bottom. Don't reuse a checked topic.
 - [x] How Does a Submarine Dive and Come Back Up? (2026-12-06) — https://www.youtube.com/shorts/NG67btEXwEc
 - [x] How Does a Jet Engine Work? (2026-12-07) — https://www.youtube.com/shorts/BpJ8z0gBYVc
 - [x] How Does a Tank Actually Work? (2026-12-08) — https://www.youtube.com/shorts/PPK15Z9CES8
+- [x] How Did a Computer Virus Destroy Nuclear Centrifuges? (2026-12-09) — https://www.youtube.com/shorts/7fSISl9vpBs
 
 ## Queue
-- [ ] How Did a Computer Virus Destroy Nuclear Centrifuges? (Stuxnet)
 - [ ] Why Was Damascus Steel So Legendary?
 - [ ] How Does Radar See Through Clouds and Darkness?
 - [ ] How Does GPS Know Exactly Where You Are?
