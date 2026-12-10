@@ -6,3 +6,4 @@ pipeline/*/build/
 pipeline/*/node_modules
 pipeline/*/models/
 __pycache__/
+pipeline/*/models
