@@ -1,0 +1,121 @@
+[
+ [
+  {
+   "word": 7,
+   "text": "CENTRIFUGES",
+   "dx": -60,
+   "dy": -330
+  },
+  {
+   "word": 10,
+   "text": "SEALED PLANT",
+   "dx": 40,
+   "dy": 330
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "NO INTERNET",
+   "dx": 120,
+   "dy": -300
+  },
+  {
+   "word": 12,
+   "text": "REMOVABLE DRIVE",
+   "dx": -40,
+   "dy": -330
+  }
+ ],
+ [
+  {
+   "word": 7,
+   "text": "CONTROLLER",
+   "dx": -80,
+   "dy": -320
+  },
+  {
+   "word": 12,
+   "text": "MOTOR SPEED",
+   "dx": -20,
+   "dy": 330
+  }
+ ],
+ [
+  {
+   "word": 0,
+   "text": "ROTOR",
+   "dx": -140,
+   "dy": -60,
+   "until": 2.769647839743591
+  },
+  {
+   "word": 3,
+   "text": "MOTOR",
+   "dx": 110,
+   "dy": 200,
+   "until": 2.769647839743591
+  },
+  {
+   "word": 11,
+   "text": "OVERSPEED",
+   "dx": -120,
+   "dy": 330,
+   "from": 2.769647839743591,
+   "until": 5.85284071794872
+  },
+  {
+   "word": 16,
+   "text": "NEAR STOP",
+   "dx": -120,
+   "dy": 330,
+   "from": 2.769647839743591
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "SCREEN: NORMAL",
+   "dx": -60,
+   "dy": -300,
+   "until": 2.5770638954402507
+  },
+  {
+   "word": 6,
+   "text": "REALITY: DAMAGE",
+   "dx": 40,
+   "dy": 330,
+   "until": 2.5770638954402507
+  },
+  {
+   "word": 9,
+   "text": "\u22481,000 REPLACED",
+   "dx": 0,
+   "dy": -330,
+   "from": 2.5770638954402507
+  }
+ ],
+ [
+  {
+   "word": 0,
+   "text": "HIDDEN ENTRY",
+   "dx": -20,
+   "dy": 330,
+   "until": 2.6322566666666667
+  },
+  {
+   "word": 2,
+   "text": "ONE TARGET",
+   "dx": -40,
+   "dy": -330,
+   "until": 2.6322566666666667
+  },
+  {
+   "word": 5,
+   "text": "CALM DISGUISE",
+   "dx": 40,
+   "dy": -480,
+   "until": 2.6322566666666667
+  }
+ ]
+]

@@ -1,0 +1,8 @@
+pipeline/*/frames/
+pipeline/*/bg/
+pipeline/*/out/
+pipeline/*/anchors/
+pipeline/*/build/
+pipeline/*/node_modules
+pipeline/*/models/
+__pycache__/
