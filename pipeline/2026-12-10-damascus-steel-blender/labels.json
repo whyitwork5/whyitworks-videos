@@ -1,0 +1,137 @@
+[
+ [
+  {
+   "word": 0,
+   "text": "LEGEND",
+   "dx": 150,
+   "dy": -300,
+   "until": 3.5343003552631576
+  },
+  {
+   "word": 2,
+   "text": "DAMASCUS STEEL",
+   "dx": -40,
+   "dy": 330
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "INDIA",
+   "dx": -60,
+   "dy": 320,
+   "until": 4.399086461640211
+  },
+  {
+   "word": 5,
+   "text": "WOOTZ",
+   "dx": 60,
+   "dy": -330,
+   "until": 4.399086461640211
+  },
+  {
+   "word": 11,
+   "text": "SEALED CRUCIBLE",
+   "dx": -40,
+   "dy": -330,
+   "until": 4.399086461640211
+  },
+  {
+   "word": 14,
+   "text": "\u22481.5% CARBON",
+   "dx": 0,
+   "dy": -330,
+   "from": 4.399086461640211
+  }
+ ],
+ [
+  {
+   "word": 7,
+   "text": "IRON CARBIDE",
+   "dx": -60,
+   "dy": -330
+  },
+  {
+   "word": 5,
+   "text": "VERY HARD",
+   "dx": 40,
+   "dy": 330
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "VANADIUM TRACES",
+   "dx": -60,
+   "dy": -330,
+   "until": 3.3728360215053748
+  },
+  {
+   "word": 8,
+   "text": "BANDS",
+   "dx": 80,
+   "dy": 300,
+   "until": 3.3728360215053748
+  },
+  {
+   "word": 12,
+   "text": "HEAT",
+   "dx": -40,
+   "dy": 320,
+   "from": 3.3728360215053748
+  },
+  {
+   "word": 14,
+   "text": "HAMMER",
+   "dx": 60,
+   "dy": -330,
+   "from": 3.3728360215053748
+  }
+ ],
+ [
+  {
+   "word": 0,
+   "text": "ETCHED",
+   "dx": -60,
+   "dy": 330,
+   "until": 4.2689048624595465
+  },
+  {
+   "word": 7,
+   "text": "WAVY PATTERN",
+   "dx": -80,
+   "dy": -330,
+   "until": 4.2689048624595465
+  },
+  {
+   "word": 11,
+   "text": "LOST \u22481750",
+   "dx": 0,
+   "dy": -360,
+   "from": 4.2689048624595465
+  }
+ ],
+ [
+  {
+   "word": 0,
+   "text": "RARE ORE",
+   "dx": -20,
+   "dy": -330,
+   "until": 2.865705379746835
+  },
+  {
+   "word": 3,
+   "text": "CARBIDE BANDS",
+   "dx": 40,
+   "dy": -420,
+   "until": 2.865705379746835
+  },
+  {
+   "word": 5,
+   "text": "PATIENT FORGING",
+   "dx": -40,
+   "dy": 330,
+   "until": 2.865705379746835
+  }
+ ]
+]
