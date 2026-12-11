@@ -7,3 +7,5 @@ pipeline/*/node_modules
 pipeline/*/models/
 __pycache__/
 pipeline/*/models
+pipeline/*/package.json
+pipeline/*/package-lock.json
