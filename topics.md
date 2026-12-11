@@ -14,9 +14,9 @@ Add new topics at the bottom. Don't reuse a checked topic.
 - [x] How Does a Tank Actually Work? (2026-12-08) — https://www.youtube.com/shorts/PPK15Z9CES8
 - [x] How Did a Computer Virus Destroy Nuclear Centrifuges? (2026-12-09) — https://www.youtube.com/shorts/7fSISl9vpBs
 - [x] Why Was Damascus Steel So Legendary? (2026-12-10) — https://www.youtube.com/shorts/3tE0O-KmLf4
+- [x] How Does Radar See Through Clouds and Darkness? (2026-12-11) — https://www.youtube.com/shorts/e4bO92Wrmt0
 
 ## Queue
-- [ ] How Does Radar See Through Clouds and Darkness?
 - [ ] How Does GPS Know Exactly Where You Are?
 - [ ] How Does a Helicopter Actually Fly?
 - [ ] How Does Sonar Find a Submarine?
