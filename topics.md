@@ -15,9 +15,9 @@ Add new topics at the bottom. Don't reuse a checked topic.
 - [x] How Did a Computer Virus Destroy Nuclear Centrifuges? (2026-12-09) — https://www.youtube.com/shorts/7fSISl9vpBs
 - [x] Why Was Damascus Steel So Legendary? (2026-12-10) — https://www.youtube.com/shorts/3tE0O-KmLf4
 - [x] How Does Radar See Through Clouds and Darkness? (2026-12-11) — https://www.youtube.com/shorts/e4bO92Wrmt0
+- [x] How Does GPS Know Exactly Where You Are? (2026-12-12) — https://www.youtube.com/shorts/hPFwH7bfx98
 
 ## Queue
-- [ ] How Does GPS Know Exactly Where You Are?
 - [ ] How Does a Helicopter Actually Fly?
 - [ ] How Does Sonar Find a Submarine?
 - [ ] How Does an Ejection Seat Save a Pilot?
