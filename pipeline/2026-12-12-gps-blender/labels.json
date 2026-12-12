@@ -1,0 +1,117 @@
+[
+ [
+  {
+   "word": 1,
+   "text": "YOUR PHONE",
+   "dx": -250,
+   "dy": -260,
+   "until": 2.8372878191489357
+  },
+  {
+   "word": 11,
+   "text": "GPS SATELLITES",
+   "dx": -140,
+   "dy": 260
+  }
+ ],
+ [
+  {
+   "word": 4,
+   "text": "\u224820,200 km UP",
+   "dx": -60,
+   "dy": -330,
+   "until": 3.913717524509804
+  },
+  {
+   "word": 10,
+   "text": "ATOMIC CLOCKS",
+   "dx": -160,
+   "dy": -330,
+   "from": 3.913717524509804
+  }
+ ],
+ [
+  {
+   "word": 4,
+   "text": "WHERE IT IS",
+   "dx": -300,
+   "dy": 120
+  },
+  {
+   "word": 10,
+   "text": "EXACT TIME SENT",
+   "dx": 220,
+   "dy": 260
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "TRAVEL TIME",
+   "dx": -60,
+   "dy": -300,
+   "until": 2.093621105919002
+  },
+  {
+   "word": 8,
+   "text": "SPEED OF LIGHT",
+   "dx": -300,
+   "dy": -80,
+   "from": 2.093621105919002
+  },
+  {
+   "word": 15,
+   "text": "DISTANCE",
+   "dx": 260,
+   "dy": 40,
+   "from": 2.093621105919002
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "3 DISTANCES",
+   "dx": -120,
+   "dy": -260,
+   "until": 2.0509227644230776
+  },
+  {
+   "word": 7,
+   "text": "4TH SATELLITE",
+   "dx": 200,
+   "dy": -140,
+   "from": 2.0509227644230776
+  },
+  {
+   "word": 12,
+   "text": "CLOCK ERROR FIXED",
+   "dx": -60,
+   "dy": 260,
+   "from": 2.0509227644230776
+  }
+ ],
+ [
+  {
+   "word": 4,
+   "text": "ORBIT CLOCK",
+   "dx": -260,
+   "dy": -200,
+   "until": 3.529953038348083
+  },
+  {
+   "word": 6,
+   "text": "GROUND CLOCK",
+   "dx": 200,
+   "dy": -260,
+   "until": 5.092391268436579
+  },
+  {
+   "word": 8,
+   "text": "+38 \u00b5s PER DAY",
+   "dx": -260,
+   "dy": -220,
+   "from": 3.529953038348083,
+   "until": 5.092391268436579
+  }
+ ]
+]
