@@ -1,0 +1,139 @@
+[
+ [
+  {
+   "word": 1,
+   "text": "NO WINGS?",
+   "dx": -160,
+   "dy": -260,
+   "until": 1.6082431402439024
+  },
+  {
+   "word": 4,
+   "text": "NO RUNWAY",
+   "dx": 200,
+   "dy": 190
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "ROTOR BLADE",
+   "dx": -120,
+   "dy": -300,
+   "until": 2.021862564102564
+  },
+  {
+   "word": 8,
+   "text": "AIRFOIL",
+   "dx": -200,
+   "dy": 330,
+   "from": 2.021862564102564
+  },
+  {
+   "word": 12,
+   "text": "LIFT",
+   "dx": 220,
+   "dy": -120,
+   "from": 2.021862564102564
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "COLLECTIVE",
+   "dx": -280,
+   "dy": 200,
+   "until": 3.7185275510204088
+  },
+  {
+   "word": 5,
+   "text": "EVERY BLADE: MORE PITCH",
+   "dx": -180,
+   "dy": -300,
+   "until": 3.7185275510204088
+  },
+  {
+   "word": 11,
+   "text": "MORE LIFT",
+   "dx": -240,
+   "dy": -140,
+   "from": 3.7185275510204088
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "CYCLIC TILTS THE PLATE",
+   "dx": -300,
+   "dy": 230,
+   "until": 5.11437112254902
+  },
+  {
+   "word": 8,
+   "text": "PITCH CHANGES ROUND THE CIRCLE",
+   "dx": -80,
+   "dy": -260,
+   "until": 5.11437112254902
+  },
+  {
+   "word": 16,
+   "text": "DISC TILTS",
+   "dx": -280,
+   "dy": -280,
+   "from": 5.11437112254902
+  },
+  {
+   "word": 24,
+   "text": "FORWARD",
+   "dx": 60,
+   "dy": 200,
+   "from": 5.11437112254902
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "ROTOR SPINS",
+   "dx": -200,
+   "dy": -260,
+   "until": 3.9040162387387376
+  },
+  {
+   "word": 8,
+   "text": "BODY TWISTS BACK",
+   "dx": -120,
+   "dy": 250,
+   "until": 3.9040162387387376
+  },
+  {
+   "word": 15,
+   "text": "TAIL ROTOR",
+   "dx": -200,
+   "dy": -260,
+   "from": 3.9040162387387376
+  },
+  {
+   "word": 17,
+   "text": "PUSH",
+   "dx": 220,
+   "dy": 180,
+   "from": 3.9040162387387376
+  }
+ ],
+ [
+  {
+   "word": 0,
+   "text": "PEDALS",
+   "dx": -260,
+   "dy": -240,
+   "until": 2.4428253453947377
+  },
+  {
+   "word": 6,
+   "text": "NOSE TURNS",
+   "dx": 160,
+   "dy": -280,
+   "until": 2.4428253453947377
+  }
+ ]
+]
