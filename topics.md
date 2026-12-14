@@ -17,9 +17,9 @@ Add new topics at the bottom. Don't reuse a checked topic.
 - [x] How Does Radar See Through Clouds and Darkness? (2026-12-11) — https://www.youtube.com/shorts/e4bO92Wrmt0
 - [x] How Does GPS Know Exactly Where You Are? (2026-12-12) — https://www.youtube.com/shorts/hPFwH7bfx98
 - [x] How Does a Helicopter Actually Fly? (2026-12-13) — https://www.youtube.com/shorts/kwcoQ0b9kzs
+- [x] How Does Sonar Find a Submarine? (2026-12-14) — https://www.youtube.com/shorts/iqHnXweP0H4
 
 ## Queue
-- [ ] How Does Sonar Find a Submarine?
 - [ ] How Does an Ejection Seat Save a Pilot?
 - [ ] Why Did Roman Concrete Last 2,000 Years?
 - [ ] How Does a Parachute Slow You Down?
