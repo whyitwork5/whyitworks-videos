@@ -1,0 +1,131 @@
+[
+ [
+  {
+   "word": 0,
+   "text": "LIGHT",
+   "dx": -60,
+   "dy": -260,
+   "until": 2.5412862637362634
+  },
+  {
+   "word": 2,
+   "text": "RADAR",
+   "dx": 40,
+   "dy": 240,
+   "until": 2.5412862637362634
+  },
+  {
+   "word": 12,
+   "text": "HIDDEN SUBMARINE",
+   "dx": -200,
+   "dy": -280,
+   "from": 2.5412862637362634
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "SOUND",
+   "dx": -200,
+   "dy": -280
+  },
+  {
+   "word": 8,
+   "text": "\u2248 1,500 M EVERY SECOND",
+   "dx": -160,
+   "dy": -300
+  }
+ ],
+ [
+  {
+   "word": 4,
+   "text": "PING",
+   "dx": -220,
+   "dy": -240,
+   "until": 3.6747197417355366
+  },
+  {
+   "word": 6,
+   "text": "ECHO",
+   "dx": 120,
+   "dy": 260,
+   "until": 3.6747197417355366
+  },
+  {
+   "word": 11,
+   "text": "HALF THE ROUND TRIP",
+   "dx": -260,
+   "dy": -280,
+   "from": 3.6747197417355366
+  },
+  {
+   "word": 17,
+   "text": "= DISTANCE",
+   "dx": 60,
+   "dy": 250,
+   "from": 3.6747197417355366
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "PING = GIVEAWAY",
+   "dx": -180,
+   "dy": -300,
+   "until": 1.7030209166666666
+  },
+  {
+   "word": 11,
+   "text": "PROPELLER",
+   "dx": -160,
+   "dy": -300,
+   "from": 1.7030209166666666
+  },
+  {
+   "word": 12,
+   "text": "PUMPS & MOTORS",
+   "dx": 40,
+   "dy": 280,
+   "from": 1.7030209166666666
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "TOWED ARRAY",
+   "dx": -120,
+   "dy": 260,
+   "until": 4.674431823308272
+  },
+  {
+   "word": 5,
+   "text": "HYDROPHONES",
+   "dx": -200,
+   "dy": -280,
+   "until": 4.674431823308272
+  },
+  {
+   "word": 14,
+   "text": "TINY DELAY",
+   "dx": -60,
+   "dy": 260,
+   "from": 4.674431823308272
+  },
+  {
+   "word": 18,
+   "text": "SOURCE",
+   "dx": -120,
+   "dy": -220,
+   "from": 4.674431823308272
+  }
+ ],
+ [
+  {
+   "word": 5,
+   "text": "SOUND SIGNATURE",
+   "dx": -120,
+   "dy": -260,
+   "until": 2.4439958333333323
+  }
+ ]
+]
