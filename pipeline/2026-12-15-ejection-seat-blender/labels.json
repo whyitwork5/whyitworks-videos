@@ -1,0 +1,112 @@
+[
+ [
+  {
+   "word": 3,
+   "text": "JET GOING DOWN",
+   "dx": -120,
+   "dy": -330,
+   "until": 3.490744781144781
+  },
+  {
+   "word": 14,
+   "text": "EJECTION SEAT",
+   "dx": -220,
+   "dy": -190,
+   "from": 3.490744781144781
+  }
+ ],
+ [
+  {
+   "word": 7,
+   "text": "HANDLE",
+   "dx": 220,
+   "dy": -260,
+   "until": 2.236856902173913
+  },
+  {
+   "word": 9,
+   "text": "CANOPY",
+   "dx": -160,
+   "dy": 150,
+   "from": 2.236856902173913,
+   "until": 3.8772186304347818
+  },
+  {
+   "word": 16,
+   "text": "LEG STRAPS",
+   "dx": 60,
+   "dy": 300,
+   "from": 3.8772186304347818
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "EJECTION GUN",
+   "dx": -190,
+   "dy": 240,
+   "until": 2.7323348000000003
+  },
+  {
+   "word": 9,
+   "text": "RAILS",
+   "dx": -200,
+   "dy": 180,
+   "until": 3.7832328000000004
+  },
+  {
+   "word": 13,
+   "text": "\u2248 18 g",
+   "dx": 200,
+   "dy": -140
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "ROCKET MOTOR",
+   "dx": -210,
+   "dy": 160,
+   "until": 1.4487395408163266
+  },
+  {
+   "word": 13,
+   "text": "ZERO SPEED, ZERO HEIGHT",
+   "dx": 40,
+   "dy": 240,
+   "from": 1.4487395408163266
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "DROGUE PARACHUTE",
+   "dx": 40,
+   "dy": -300,
+   "until": 2.152279142441863
+  },
+  {
+   "word": 11,
+   "text": "DRAG",
+   "dx": -60,
+   "dy": 230,
+   "from": 2.152279142441863
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "SEAT FALLS AWAY",
+   "dx": 40,
+   "dy": 150,
+   "until": 1.8955841966230942
+  },
+  {
+   "word": 7,
+   "text": "MAIN PARACHUTE",
+   "dx": 60,
+   "dy": -170,
+   "until": 3.05142821895425
+  }
+ ]
+]
