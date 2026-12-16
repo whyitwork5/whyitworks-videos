@@ -1,0 +1,145 @@
+[
+ [
+  {
+   "word": 1,
+   "text": "CONCRETE DOME",
+   "dx": 60,
+   "dy": -230,
+   "until": 2.8566792017543854
+  },
+  {
+   "word": 4,
+   "text": "NO STEEL REBAR",
+   "dx": -60,
+   "dy": 330,
+   "until": 2.8566792017543854
+  },
+  {
+   "word": 10,
+   "text": "OPEN TO THE SKY",
+   "dx": 60,
+   "dy": 330,
+   "from": 2.8566792017543854
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "VOLCANIC ASH",
+   "dx": -40,
+   "dy": 240,
+   "until": 2.646515993265994
+  },
+  {
+   "word": 4,
+   "text": "LIME",
+   "dx": 60,
+   "dy": -230,
+   "until": 2.646515993265994
+  },
+  {
+   "word": 5,
+   "text": "ROCK",
+   "dx": 270,
+   "dy": -10,
+   "until": 2.646515993265994
+  },
+  {
+   "word": 12,
+   "text": "QUICKLIME + WATER = HEAT",
+   "dx": 0,
+   "dy": -420,
+   "from": 2.646515993265994
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "LIME LUMPS",
+   "dx": 40,
+   "dy": -330,
+   "until": 2.1486050354609922
+  },
+  {
+   "word": 12,
+   "text": "JUST A MISTAKE?",
+   "dx": 20,
+   "dy": 330
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "CRACK",
+   "dx": 230,
+   "dy": -150,
+   "until": 3.1348329092920366
+  },
+  {
+   "word": 9,
+   "text": "LIME LUMP",
+   "dx": -220,
+   "dy": 170,
+   "until": 3.1348329092920366
+  },
+  {
+   "word": 11,
+   "text": "WATER",
+   "dx": 240,
+   "dy": -150
+  },
+  {
+   "word": 15,
+   "text": "DISSOLVED LIME",
+   "dx": 170,
+   "dy": 270
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "NEW CRYSTALS",
+   "dx": 200,
+   "dy": -230,
+   "until": 2.6699692295597472
+  },
+  {
+   "word": 8,
+   "text": "NO QUICKLIME",
+   "dx": -135,
+   "dy": 250,
+   "from": 2.6699692295597472
+  },
+  {
+   "word": 9,
+   "text": "WITH QUICKLIME",
+   "dx": 70,
+   "dy": 250,
+   "from": 2.6699692295597472
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "ROMAN HARBOR",
+   "dx": -60,
+   "dy": -330,
+   "until": 2.250885299382716
+  },
+  {
+   "word": 3,
+   "text": "SEAWATER",
+   "dx": 40,
+   "dy": 180,
+   "until": 2.250885299382716
+  },
+  {
+   "word": 7,
+   "text": "INTERLOCKING CRYSTALS",
+   "dx": 40,
+   "dy": -380,
+   "until": 4.711155277777777,
+   "from": 2.250885299382716
+  }
+ ]
+]
