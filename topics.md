@@ -19,8 +19,8 @@ Add new topics at the bottom. Don't reuse a checked topic.
 - [x] How Does a Helicopter Actually Fly? (2026-12-13) — https://www.youtube.com/shorts/kwcoQ0b9kzs
 - [x] How Does Sonar Find a Submarine? (2026-12-14) — https://www.youtube.com/shorts/iqHnXweP0H4
 - [x] How Does an Ejection Seat Save a Pilot? (2026-12-15) — https://www.youtube.com/shorts/StpzVq87tZo
+- [x] Why Did Roman Concrete Last 2,000 Years? (2026-12-16) — https://www.youtube.com/shorts/kDohSW65qSg
 
 ## Queue
-- [ ] Why Did Roman Concrete Last 2,000 Years?
 - [ ] How Does a Parachute Slow You Down?
 - [ ] How Did the Enigma Machine Encrypt Messages?
