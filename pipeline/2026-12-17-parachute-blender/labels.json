@@ -1,0 +1,129 @@
+[
+ [
+  {
+   "word": 12,
+   "text": "FOLDED CANOPY",
+   "dx": 150,
+   "dy": 300,
+   "from": 3.749768191964286
+  },
+  {
+   "word": 13,
+   "text": "PILOT CHUTE",
+   "dx": -240,
+   "dy": 110,
+   "from": 3.749768191964286
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "AIR PUSHES BACK",
+   "dx": 170,
+   "dy": -60,
+   "until": 1.7846951351351352
+  },
+  {
+   "word": 8,
+   "text": "DRAG",
+   "dx": 200,
+   "dy": -40
+  },
+  {
+   "word": 10,
+   "text": "WEIGHT",
+   "dx": 200,
+   "dy": 60
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "PILOT CHUTE",
+   "dx": 200,
+   "dy": 150,
+   "until": 2.7599836724806206
+  },
+  {
+   "word": 11,
+   "text": "MAIN CANOPY",
+   "dx": -230,
+   "dy": 80,
+   "from": 2.7599836724806206
+  },
+  {
+   "word": 12,
+   "text": "SUSPENSION LINES",
+   "dx": 240,
+   "dy": 120,
+   "from": 2.7599836724806206
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "HUGE AREA OF AIR",
+   "dx": -120,
+   "dy": 420,
+   "until": 2.749183216510904
+  },
+  {
+   "word": 9,
+   "text": "DRAG",
+   "dx": 250,
+   "dy": -30,
+   "from": 2.749183216510904
+  },
+  {
+   "word": 11,
+   "text": "WEIGHT",
+   "dx": 230,
+   "dy": -20,
+   "from": 2.749183216510904
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "DRAG",
+   "dx": 220,
+   "dy": -20
+  },
+  {
+   "word": 8,
+   "text": "WEIGHT",
+   "dx": 220,
+   "dy": 0
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "VENT",
+   "dx": -220,
+   "dy": -120,
+   "until": 4.340807058823533
+  },
+  {
+   "word": 6,
+   "text": "AIR ESCAPES",
+   "dx": 240,
+   "dy": -110,
+   "until": 4.340807058823533
+  },
+  {
+   "word": 14,
+   "text": "MORE AREA",
+   "dx": 60,
+   "dy": 190,
+   "from": 4.340807058823533
+  },
+  {
+   "word": 16,
+   "text": "LESS SPEED",
+   "dx": 250,
+   "dy": -160,
+   "from": 4.340807058823533
+  }
+ ]
+]
