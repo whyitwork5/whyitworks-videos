@@ -1,0 +1,128 @@
+[
+ [
+  {
+   "word": 8,
+   "text": "KEYBOARD",
+   "dx": -150,
+   "dy": 150
+  },
+  {
+   "word": 11,
+   "text": "LAMPBOARD",
+   "dx": 120,
+   "dy": -200
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "KEY A",
+   "dx": -170,
+   "dy": -150,
+   "until": 2.0070308243727597
+  },
+  {
+   "word": 9,
+   "text": "PLUGBOARD",
+   "dx": 40,
+   "dy": -260
+  },
+  {
+   "word": 10,
+   "text": "A SWAPS WITH T",
+   "dx": 120,
+   "dy": 240
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "THREE ROTORS",
+   "dx": -170,
+   "dy": -90,
+   "until": 2.198398735955056
+  },
+  {
+   "word": 6,
+   "text": "SCRAMBLED WIRING",
+   "dx": -120,
+   "dy": -330,
+   "until": 3.7604188904494382
+  },
+  {
+   "word": 10,
+   "text": "26 CONTACTS",
+   "dx": 150,
+   "dy": -230
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "REFLECTOR",
+   "dx": -60,
+   "dy": -200,
+   "until": 2.7663014285714276
+  },
+  {
+   "word": 5,
+   "text": "BACK DOWN",
+   "dx": 190,
+   "dy": 130,
+   "until": 2.7663014285714276
+  },
+  {
+   "word": 11,
+   "text": "LAMP LIGHTS UP",
+   "dx": -60,
+   "dy": -260,
+   "from": 2.7663014285714276
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "ROTOR STEPS",
+   "dx": 110,
+   "dy": -210,
+   "until": 4.431829920634918
+  },
+  {
+   "word": 1,
+   "text": "A BECOMES G",
+   "dx": -110,
+   "dy": 220,
+   "until": 1.4673544841269837
+  },
+  {
+   "word": 5,
+   "text": "A BECOMES C",
+   "dx": -60,
+   "dy": 220,
+   "until": 2.7104287301587298
+  },
+  {
+   "word": 9,
+   "text": "A BECOMES W",
+   "dx": -110,
+   "dy": 220,
+   "until": 4.431829920634918
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "IN: A",
+   "dx": -190,
+   "dy": 120,
+   "until": 3.997951999999998
+  },
+  {
+   "word": 5,
+   "text": "OUT: NEVER A",
+   "dx": 170,
+   "dy": 190,
+   "until": 3.997951999999998
+  }
+ ]
+]
