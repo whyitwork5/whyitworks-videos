@@ -21,6 +21,6 @@ Add new topics at the bottom. Don't reuse a checked topic.
 - [x] How Does an Ejection Seat Save a Pilot? (2026-12-15) — https://www.youtube.com/shorts/StpzVq87tZo
 - [x] Why Did Roman Concrete Last 2,000 Years? (2026-12-16) — https://www.youtube.com/shorts/kDohSW65qSg
 - [x] How Does a Parachute Slow You Down? (2026-12-17) — https://www.youtube.com/shorts/aR_M93nhSAk
+- [x] How Did the Enigma Machine Encrypt Messages? (2026-12-18) — YouTube scheduled 22:05 Berlin (daily limit), TikTok sent
 
 ## Queue
-- [ ] How Did the Enigma Machine Encrypt Messages?
