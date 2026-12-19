@@ -1,0 +1,104 @@
+[
+ [
+  {
+   "word": 9,
+   "text": "CATAPULT TRACK",
+   "dx": 0,
+   "dy": -640,
+   "from": 2.8105917222222216
+  }
+ ],
+ [
+  {
+   "word": 4,
+   "text": "TWO LONG CYLINDERS",
+   "dx": -60,
+   "dy": 280,
+   "until": 2.236202668010753
+  },
+  {
+   "word": 8,
+   "text": "SHUTTLE",
+   "dx": 140,
+   "dy": -300,
+   "from": 2.236202668010753
+  },
+  {
+   "word": 17,
+   "text": "NOSE GEAR",
+   "dx": -230,
+   "dy": -200,
+   "from": 2.236202668010753
+  }
+ ],
+ [
+  {
+   "word": 4,
+   "text": "FULL POWER",
+   "dx": 160,
+   "dy": -260,
+   "until": 1.92385111111111
+  },
+  {
+   "word": 8,
+   "text": "HOLDBACK BAR",
+   "dx": -120,
+   "dy": -300,
+   "from": 1.92385111111111
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "HIGH-PRESSURE STEAM",
+   "dx": 120,
+   "dy": 330,
+   "until": 3.532367083333335
+  },
+  {
+   "word": 12,
+   "text": "PISTONS",
+   "dx": 60,
+   "dy": 260
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "HOLDBACK RELEASES",
+   "dx": 120,
+   "dy": -300,
+   "until": 2.6592
+  },
+  {
+   "word": 12,
+   "text": "WIND OVER THE DECK",
+   "dx": -40,
+   "dy": -330,
+   "from": 3.2592
+  },
+  {
+   "word": 16,
+   "text": "MORE AIR OVER THE WINGS",
+   "dx": -60,
+   "dy": 260,
+   "from": 3.2592
+  }
+ ],
+ [
+  {
+   "word": 3,
+   "text": "ELECTROMAGNETS",
+   "dx": -60,
+   "dy": 280,
+   "until": 3.8333138010204095
+  },
+  {
+   "word": 7,
+   "text": "SMOOTHER PUSH",
+   "dx": -20,
+   "dy": -330,
+   "until": 3.8333138010204095
+  }
+ ]
+]
