@@ -1,0 +1,109 @@
+[
+ [
+  {
+   "word": 3,
+   "text": "ONE SMALL LAMP",
+   "dx": -200,
+   "dy": -260,
+   "until": 2.3614360162601624
+  },
+  {
+   "word": 9,
+   "text": "20+ MILES OUT",
+   "dx": -60,
+   "dy": -300
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "BARE FLAME",
+   "dx": 170,
+   "dy": -250,
+   "until": 2.8008887264150943
+  },
+  {
+   "word": 10,
+   "text": "SCATTERED LIGHT",
+   "dx": -40,
+   "dy": -260,
+   "from": 2.8008887264150943
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "OLD SOLID LENS",
+   "dx": 60,
+   "dy": -280,
+   "until": 2.9687762376237625
+  },
+  {
+   "word": 7,
+   "text": "THICK, HEAVY GLASS",
+   "dx": -20,
+   "dy": 300,
+   "until": 4.386150759075909
+  },
+  {
+   "word": 10,
+   "text": "RINGS OF PRISMS",
+   "dx": 0,
+   "dy": -330,
+   "from": 4.386150759075909
+  }
+ ],
+ [
+  {
+   "word": 0,
+   "text": "LAMP AT THE FOCUS",
+   "dx": 30,
+   "dy": 300
+  },
+  {
+   "word": 7,
+   "text": "MORE BEND AT THE EDGE",
+   "dx": -60,
+   "dy": -270
+  },
+  {
+   "word": 14,
+   "text": "PARALLEL BEAM",
+   "dx": 0,
+   "dy": -330,
+   "from": 3.7484161386138624
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "CLOCKWORK",
+   "dx": -140,
+   "dy": 300,
+   "until": 2.5549829129129122
+  },
+  {
+   "word": 2,
+   "text": "LENS TURNS",
+   "dx": 120,
+   "dy": -300,
+   "until": 2.5549829129129122
+  },
+  {
+   "word": 13,
+   "text": "FLASH!",
+   "dx": -170,
+   "dy": -280,
+   "from": 3.881608656156157
+  }
+ ],
+ [
+  {
+   "word": 8,
+   "text": "BEAM",
+   "dx": 60,
+   "dy": -280,
+   "until": 3.4866899999999994
+  }
+ ]
+]
