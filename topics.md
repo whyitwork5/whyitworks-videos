@@ -24,5 +24,6 @@ Add new topics at the bottom. Don't reuse a checked topic.
 - [x] How Did the Enigma Machine Encrypt Messages? (2026-12-18) — https://www.youtube.com/shorts/hH7JPQ0Wp5A
 - [x] How Does an Aircraft Carrier Catapult Launch a Jet? (2026-12-19) — https://www.youtube.com/shorts/BFXA6KVqQh4 — TikTok: https://tiktok.com/@whyitwork5/video/7721094512377908513
 - [x] How Does a Lighthouse Lens Shine So Far? (2026-12-20) — https://www.youtube.com/shorts/kRqMNvbBaKg — TikTok: https://tiktok.com/@whyitwork5/video/7721462757425499425
+- [x] How Did Roman Aqueducts Carry Water Without Pumps? (2026-12-21) — YouTube: not published (Buffer daily posting limit; post kept in Buffer with error, retry later) — TikTok: https://tiktok.com/@whyitwork5/video/7721844496354364711
 
 ## Queue
