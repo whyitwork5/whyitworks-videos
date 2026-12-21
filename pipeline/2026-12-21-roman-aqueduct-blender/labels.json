@@ -1,0 +1,136 @@
+[
+ [
+  {
+   "word": 6,
+   "text": "FRESH WATER",
+   "dx": -170,
+   "dy": -250,
+   "until": 3.6726708333333327
+  },
+  {
+   "word": 11,
+   "text": "NO PUMP, NO MOTOR",
+   "dx": 60,
+   "dy": 280,
+   "from": 3.6726708333333327
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "THE SPRING",
+   "dx": -150,
+   "dy": -260,
+   "until": 2.089542832532052
+  },
+  {
+   "word": 8,
+   "text": "ONLY ~17 M LOWER",
+   "dx": -180,
+   "dy": -300,
+   "from": 2.089542832532052
+  },
+  {
+   "word": 11,
+   "text": "OVER ~50 KM",
+   "dx": -60,
+   "dy": 300,
+   "from": 4.4049821875
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "COVERED CHANNEL",
+   "dx": -120,
+   "dy": -270,
+   "until": 0.8246959104938277
+  },
+  {
+   "word": 10,
+   "text": "FLOWS ON ITS OWN",
+   "dx": 40,
+   "dy": -300,
+   "from": 2.820322527006173
+  }
+ ],
+ [
+  {
+   "word": 4,
+   "text": "STONE ARCHES",
+   "dx": 60,
+   "dy": -300,
+   "until": 2.651234064327486
+  },
+  {
+   "word": 9,
+   "text": "3 TIERS OF ARCHES",
+   "dx": -60,
+   "dy": -300,
+   "from": 2.651234064327486,
+   "until": 4.028821637426899
+  },
+  {
+   "word": 13,
+   "text": "ABOUT 49 M TALL",
+   "dx": 60,
+   "dy": -220,
+   "from": 4.028821637426899
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "HEADER TANK",
+   "dx": 40,
+   "dy": -300,
+   "until": 2.145940466101693
+  },
+  {
+   "word": 4,
+   "text": "SEALED PIPES",
+   "dx": 80,
+   "dy": 300,
+   "until": 3.3439558050847467
+  },
+  {
+   "word": 7,
+   "text": "OUTLET TANK, A BIT LOWER",
+   "dx": -200,
+   "dy": -280,
+   "from": 2.145940466101693,
+   "until": 3.3439558050847467
+  },
+  {
+   "word": 11,
+   "text": "PRESSURE",
+   "dx": -170,
+   "dy": -260,
+   "from": 3.3439558050847467
+  }
+ ],
+ [
+  {
+   "word": 5,
+   "text": "DISTRIBUTION BASIN",
+   "dx": -60,
+   "dy": -320,
+   "until": 3.897820075757572
+  },
+  {
+   "word": 10,
+   "text": "10 PIPES",
+   "dx": 120,
+   "dy": 280,
+   "from": 2.5505176515151518,
+   "until": 3.897820075757572
+  },
+  {
+   "word": 14,
+   "text": "JUST GRAVITY",
+   "dx": -40,
+   "dy": -300,
+   "from": 3.897820075757572
+  }
+ ]
+]
