@@ -1,0 +1,146 @@
+[
+ [
+  {
+   "word": 3,
+   "text": "PENDULUM",
+   "dx": -150,
+   "dy": 260
+  },
+  {
+   "word": 8,
+   "text": "~60\u00d7 MORE ACCURATE",
+   "dx": 90,
+   "dy": -300,
+   "from": 2.3584086596385543
+  }
+ ],
+ [
+  {
+   "word": 2,
+   "text": "TRUE TIME",
+   "dx": -160,
+   "dy": -230,
+   "until": 3.3862789814814818
+  },
+  {
+   "word": 4,
+   "text": "ABOUT 15 MIN A DAY",
+   "dx": 60,
+   "dy": 300,
+   "until": 3.3862789814814818
+  },
+  {
+   "word": 10,
+   "text": "HUYGENS, 1656",
+   "dx": -120,
+   "dy": -300,
+   "from": 3.9285043055555557
+  },
+  {
+   "word": 14,
+   "text": "PENDULUM",
+   "dx": 150,
+   "dy": 250,
+   "from": 6.08871675925926
+  }
+ ],
+ [
+  {
+   "word": 5,
+   "text": "SHORT = FASTER",
+   "dx": 110,
+   "dy": -280,
+   "until": 3.9381571338383843
+  },
+  {
+   "word": 9,
+   "text": "WIDE OR NARROW: SAME BEAT",
+   "dx": -40,
+   "dy": 300,
+   "from": 2.560916982323231,
+   "until": 3.9381571338383843
+  },
+  {
+   "word": 14,
+   "text": "ABOUT 1 M",
+   "dx": 150,
+   "dy": -260,
+   "from": 4.310685511363635
+  },
+  {
+   "word": 18,
+   "text": "1 SECOND PER SWING",
+   "dx": -90,
+   "dy": 280,
+   "from": 5.64114400252525
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "FRICTION",
+   "dx": -140,
+   "dy": -260,
+   "until": 1.529390828804349
+  },
+  {
+   "word": 7,
+   "text": "FALLING WEIGHT",
+   "dx": 120,
+   "dy": 260,
+   "from": 1.753807065217392
+  },
+  {
+   "word": 12,
+   "text": "ESCAPE WHEEL",
+   "dx": -140,
+   "dy": -280,
+   "from": 3.422233423913043
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "ANCHOR",
+   "dx": -150,
+   "dy": -280,
+   "until": 2.04001909461153
+  },
+  {
+   "word": 11,
+   "text": "ONE TOOTH ESCAPES",
+   "dx": 140,
+   "dy": -300,
+   "from": 3.234176613408522
+  },
+  {
+   "word": 16,
+   "text": "TINY PUSH",
+   "dx": -140,
+   "dy": 280,
+   "from": 4.8263866384711775
+  },
+  {
+   "word": 20,
+   "text": "TICK!",
+   "dx": 150,
+   "dy": 230,
+   "from": 6.020544157268173
+  }
+ ],
+ [
+  {
+   "word": 1,
+   "text": "PENDULUM: THE BEAT",
+   "dx": -130,
+   "dy": -260
+  },
+  {
+   "word": 6,
+   "text": "GEARS: THE COUNT",
+   "dx": 130,
+   "dy": -300,
+   "from": 1.720701686746986
+  }
+ ]
+]
