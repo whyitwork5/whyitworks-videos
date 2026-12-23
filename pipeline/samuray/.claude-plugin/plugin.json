@@ -1,0 +1,7 @@
+{
+  "name": "samuray-anlatici",
+  "version": "0.3.0",
+  "description": "Ronin anlatıcı Kaze ile İngilizce, samuray temalı dikey açıklayıcı ve hikâye videoları üretir: konu, araştırma, senaryo, seslendirme, 3D sahneler, altyazı, müzik ve onaylı Buffer paylaşımı.",
+  "author": { "name": "Why It Works" },
+  "keywords": ["shorts", "tiktok", "samurai", "explainer", "video"]
+}

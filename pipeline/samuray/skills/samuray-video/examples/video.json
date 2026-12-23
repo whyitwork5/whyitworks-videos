@@ -1,0 +1,17 @@
+{
+  "title": "Why Musashi Fought With a Wooden Sword",
+  "voice": "am_onyx", "speed": 1.08,
+  "lines": [
+    {"text": "Legend says Japan's deadliest duelist walked into his greatest fight without a real sword.", "shots": [
+      {"set":"field","time":"dusk","cam":"crash","fx":"petals","trans":"slash","shake":0.12,"actors":[{"cast":"kaze","mood":"fierce","pose":"idle","poseTo":"raise","talk":true}]},
+      {"on":"greatest","set":"field","time":"fire","cam":"wide","focus":[0,1.3,0],"fx":"embers","actors":[{"cast":"kaze","pos":[-0.85,0],"mood":"fierce","pose":"guard"},{"cast":"rival","pos":[0.95,-0.3],"mood":"fierce","pose":"guard","flip":true}]}
+    ]},
+    {"text": "His rival carried a blade so long, men called it the laundry pole.", "shots": [
+      {"set":"dojo","time":"night","cam":"low","fx":"petals","actors":[{"cast":"rival","mood":"smug","pose":"idle","poseTo":"raise","swordLen":1.25}]},
+      {"at":0.55,"set":"study","time":"dusk","cam":"object","focus":[0,1.45,0],"trans":"flash","props":[{"type":"plinth","pos":[0,0,0]},{"type":"katana","pos":[-0.42,1.3,0],"scale":0.5}],"labels":[{"text":"THE LAUNDRY POLE","y":0.24,"at":0.2}]}
+    ]},
+    {"text": "So Musashi made something longer.", "pause": 0.4, "shots": [
+      {"set":"bamboo","time":"day","cam":"close","fx":"dust","actors":[{"cast":"kaze","mood":"smug","pose":"think","talk":true}]}
+    ]}
+  ]
+}

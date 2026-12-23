@@ -1,0 +1,23 @@
+# Why It Works: samurai story queue
+
+The daily scheduled task takes the first unchecked story, makes the video with `pipeline/samuray`, and moves it to Done with the date and links.
+Add new stories at the bottom. Don't reuse a finished one. The notes are leads to check, not facts to repeat.
+
+## Done
+
+## Queue
+- [ ] The Duel Musashi Won With a Wooden Sword (Ganryujima, Sasaki Kojiro; much is legend)
+- [ ] The African Warrior Who Served Nobunaga (Yasuke, 1581-82)
+- [ ] The Straw Army That Fooled an Empire (Kusunoki Masashige's dolls, 1330s, Taiheiki)
+- [ ] The Shot That Silenced Two Armies (Nasu no Yoichi, the fan at Yashima, 1185)
+- [ ] He Won a Duel Without Drawing His Sword (Tsukahara Bokuden, the boat, legend)
+- [ ] 3,000 Men Against 25,000 in a Storm (Okehazama, 1560; army sizes are disputed)
+- [ ] The Woman Worth a Thousand Warriors (Tomoe Gozen, Tale of the Heike)
+- [ ] They Rode Horses Down a Cliff (Yoshitsune at Ichi-no-Tani, 1184)
+- [ ] The Enemy Who Sent Salt (Uesugi Kenshin and Takeda Shingen, legend)
+- [ ] The Storm That Sank an Invasion (the Mongol fleet, 1281)
+- [ ] He Blocked a Sword With a Fan (Shingen at Kawanakajima, 1561, legend)
+- [ ] The English Sailor Who Became a Samurai (William Adams, 1600)
+- [ ] The Samurai Who Sailed to Rome (Hasekura Tsunenaga, 1613)
+- [ ] The Escape That Saved a Future Shogun (Ieyasu and Hattori Hanzo, Iga, 1582)
+- [ ] The Giant on the Bridge (Benkei and Yoshitsune, legend)
