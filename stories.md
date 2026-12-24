@@ -4,9 +4,9 @@ The daily scheduled task takes the first unchecked story, makes the video with `
 Add new stories at the bottom. Don't reuse a finished one. The notes are leads to check, not facts to repeat.
 
 ## Done
+- [x] The Duel Won With a Boat Oar (2026-12-24) — YouTube: not published (Buffer daily posting limit; post 6b2d5d7717c09749fe0eecd8 kept in error state, retry tomorrow) — TikTok: https://tiktok.com/@whyitwork5/video/7722931788112301345
 
 ## Queue
-- [ ] The Duel Musashi Won With a Wooden Sword (Ganryujima, Sasaki Kojiro; much is legend)
 - [ ] The African Warrior Who Served Nobunaga (Yasuke, 1581-82)
 - [ ] The Straw Army That Fooled an Empire (Kusunoki Masashige's dolls, 1330s, Taiheiki)
 - [ ] The Shot That Silenced Two Armies (Nasu no Yoichi, the fan at Yashima, 1185)
