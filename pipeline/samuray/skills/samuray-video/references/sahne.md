@@ -23,12 +23,13 @@ The first shot starts with the line. Each later one needs `"on": "word"` (cuts a
 Captions sit at 70 % of the height. Keep the subject above that.
 
 ## Actors
-`{"cast":"kaze","pos":[x,z],"posTo":[x,z],"scale":1,"flip":false,"mood":"calm","pose":"idle","poseTo":"point","poseAt":0.25,"talk":true,"enter":"jump","swordLen":1}`
+`{"cast":"kaze","pos":[x,z],"posTo":[x,z],"scale":1,"flip":false,"mood":"calm","pose":"idle","poseTo":"point","poseAt":0.25,"talk":true,"enter":"jump","swordLen":1,"wood":false}`
 
 - `cast`: `kaze`, `smith`, `lord`, `rival`, `monk`, `villager`, `soldier`. The voice is Kaze's, so only he has `talk`.
 - `mood`: `calm`, `fierce`, `shocked`, `smug`, `laugh`, `sad`, `doubt`
 - `pose`: `idle`, `point`, `present`, `think`, `fist`, `shrug`, `cross`, `bow`, `scroll`, `hammer`; with a sword: `guard`, `raise`, `slash`, `inspect`
 - `point` and `slash` reach far to the right: use `wide`, or `mid` with the actor at x -0.3 and `focus` `[0,1.5,0]`.
+- `wood: true` draws the sword as a wooden bokken (brown, no steel shine).
 - `poseTo` changes the pose at `poseAt` (fraction of the shot): use it in most shots, on the stressed word.
 
 People are about 2.2 units tall with their eyes near y 2.0 and hands at rest near y 1.1, x is right, z is toward the camera. A portrait frame is narrow: two people at x = -0.85 and 0.95 fill a `wide`. `mid`, `close` and `object` blur the background like a lens; `"dof": false` on a shot turns that off, for example when something behind the actor matters. An `object` shot shows about 1.7 units across.

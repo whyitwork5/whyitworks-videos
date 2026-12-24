@@ -49,7 +49,7 @@ window.draw=(t)=>{
   cur.cam.position.set(...mix(P.from,P.to)); cur.cam.position.x+=Math.sin(t*1.1)*.03+Math.sin(t*71)*sh; cur.cam.position.y+=Math.cos(t*.9)*.02+Math.cos(t*83)*sh; cur.cam.lookAt(...mix(P.look,P.lookTo));
   for(const a of cur.actors){ const p0=a.pos||[0,0],p1=a.posTo||p0; const hop=a.enter==='jump'?Math.max(0,1-lt/.35):0, x=p0[0]+(p1[0]-p0[0])*ease(k), z=p0[1]+(p1[1]-p0[1])*ease(k), walk=a.posTo?Math.abs(Math.sin(t*9))*.07:0;
     a.m.position.set(x,(a.y||0)+walk+hop*hop*2.5,z); a.m.rotation.y=Math.atan2(cur.cam.position.x-x,cur.cam.position.z-z)*.85; const sq=1+Math.sin(clamp((lt-.3)/.25)*Math.PI)*(a.enter==='jump'?-.12:0); a.m.scale.set((a.flip?-1:1)*(2-sq),sq,1);
-    drawActor(a.g,{cast:a.cast||'kaze',mood:a.mood,pose:a.pose,poseTo:a.poseTo,k:ease((lt-(a.poseAt??.25)*d)/.22),mouth:a.talk?mouthAt(t):0,t,seed:a.i,swordLen:a.swordLen,reg:a.reg,rim:cur.T.rim}); a.tex.needsUpdate=true; }
+    drawActor(a.g,{cast:a.cast||'kaze',mood:a.mood,pose:a.pose,poseTo:a.poseTo,k:ease((lt-(a.poseAt??.25)*d)/.22),mouth:a.talk?mouthAt(t):0,t,seed:a.i,swordLen:a.swordLen,wood:a.wood,reg:a.reg,rim:cur.T.rim}); a.tex.needsUpdate=true; }
   for(const p of cur.props){ if(p.spin) p.h.rotation.y=(p.rot?.[1]||0)+lt*p.spin; if(p.posTo) p.h.position.set(...p.pos.map((v,i)=>v+(p.posTo[i]-v)*ease(k))); if(p.pop) p.h.scale.setScalar((p.scale||1)*Math.max(.001,1-Math.exp(-lt*9)*Math.cos(lt*16))); p.update?.(lt,k,d); }
   if(cur.pts){const {p,base,F}=cur.pts,A=p.geometry.attributes.position;base.forEach((b,i)=>{const y=((b[1]+F[3]*t*(.5+b[3]*.7))%6+6)%6;A.setXYZ(i,b[0]+Math.sin(t*(.6+b[3])+i)*.4,y,b[2]);});A.needsUpdate=true;}
   const near=(s.actors?.length||s.props?.length)&&['mid','close',undefined,'object'].includes(s.cam)&&s.dof!==false;

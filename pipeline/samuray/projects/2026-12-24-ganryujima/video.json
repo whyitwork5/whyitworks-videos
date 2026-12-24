@@ -1,0 +1,907 @@
+{
+ "title": "The Duel Won With a Boat Oar",
+ "voice": "am_onyx",
+ "speed": 1.08,
+ "bpm": 92,
+ "music": 0.8,
+ "tail": 0.7,
+ "lines": [
+  {
+   "text": "Legend says the most famous duel in Japan was won with a boat oar.",
+   "shots": [
+    {
+     "set": "island",
+     "time": "dusk",
+     "cam": "crash",
+     "fx": "dust",
+     "trans": "slash",
+     "shake": 0.1,
+     "actors": [
+      {
+       "cast": "kaze",
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.55,
+       "talk": true
+      }
+     ]
+    },
+    {
+     "on": "won",
+     "set": "island",
+     "time": "dusk",
+     "cam": "object",
+     "focus": [
+      0,
+      0.5,
+      0.4
+     ],
+     "props": [
+      {
+       "type": "oar",
+       "pos": [
+        0.4,
+        0.1,
+        0.4
+       ],
+       "rot": [
+        0,
+        0.3,
+        1.45
+       ],
+       "scale": 0.5
+      }
+     ],
+     "labels": [
+      {
+       "text": "LEGEND",
+       "y": 0.2,
+       "at": 0.15,
+       "color": "#d0312d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Around 1612, two swordsmen were sent to a tiny island in the Kanmon Strait.",
+   "shots": [
+    {
+     "set": "strait",
+     "time": "day",
+     "cam": {
+      "from": [
+       0.6,
+       15,
+       8
+      ],
+      "to": [
+       0.6,
+       9,
+       5
+      ],
+      "look": [
+       0.6,
+       0,
+       0.3
+      ]
+     },
+     "focus": [
+      0.6,
+      0,
+      0.3
+     ],
+     "labels": [
+      {
+       "text": "AROUND 1612",
+       "y": 0.17,
+       "at": 0.1
+      },
+      {
+       "text": "KANMON STRAIT",
+       "y": 0.5,
+       "at": 0.45,
+       "size": 52
+      }
+     ]
+    },
+    {
+     "on": "tiny",
+     "set": "island",
+     "time": "day",
+     "cam": {
+      "from": [
+       -6,
+       9,
+       20
+      ],
+      "to": [
+       3,
+       8,
+       18
+      ],
+      "look": [
+       0,
+       0,
+       -1
+      ]
+     },
+     "focus": [
+      0,
+      0.5,
+      -1
+     ],
+     "fx": "dust"
+    }
+   ]
+  },
+  {
+   "text": "Sasaki Kojiro served Lord Hosokawa. His blade was so long, men called it the drying pole.",
+   "shots": [
+    {
+     "set": "castle",
+     "time": "day",
+     "cam": "low",
+     "actors": [
+      {
+       "cast": "kojiro",
+       "mood": "smug",
+       "pose": "idle",
+       "poseTo": "raise",
+       "poseAt": 0.4,
+       "swordLen": 1.35
+      }
+     ],
+     "labels": [
+      {
+       "text": "SASAKI KOJIRO",
+       "y": 0.16,
+       "at": 0.1,
+       "size": 56
+      }
+     ]
+    },
+    {
+     "on": "long",
+     "set": "study",
+     "time": "dusk",
+     "cam": "object",
+     "focus": [
+      0,
+      1.0,
+      0
+     ],
+     "props": [
+      {
+       "type": "rack",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "scale": 0.5
+      },
+      {
+       "type": "katana",
+       "pos": [
+        -0.75,
+        0.98,
+        0.05
+       ],
+       "scale": 0.55
+      }
+     ],
+     "labels": [
+      {
+       "text": "THE DRYING POLE",
+       "y": 0.2,
+       "at": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Miyamoto Musashi was a wandering duelist who fought his first duel at thirteen.",
+   "shots": [
+    {
+     "set": "bamboo",
+     "time": "day",
+     "cam": "mid",
+     "fx": "dust",
+     "actors": [
+      {
+       "cast": "musashi",
+       "pos": [
+        0,
+        0
+       ],
+       "posTo": [
+        0,
+        0.6
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "guard",
+       "poseAt": 0.5
+      }
+     ],
+     "labels": [
+      {
+       "text": "MIYAMOTO MUSASHI",
+       "y": 0.16,
+       "at": 0.1,
+       "size": 56
+      }
+     ]
+    },
+    {
+     "on": "first",
+     "set": "field",
+     "time": "dusk",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "fx": "petals",
+     "actors": [
+      {
+       "cast": "musashi",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "slash",
+       "poseAt": 0.4
+      }
+     ],
+     "labels": [
+      {
+       "text": "FIRST DUEL AT 13",
+       "y": 0.2,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Lord Hosokawa allowed the match. His officials waited on the beach.",
+   "shots": [
+    {
+     "set": "dojo",
+     "time": "day",
+     "cam": "mid",
+     "actors": [
+      {
+       "cast": "lord",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "calm",
+       "pose": "scroll",
+       "poseTo": "present",
+       "poseAt": 0.55
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    {
+     "on": "officials",
+     "set": "island",
+     "time": "day",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.3,
+      -1
+     ],
+     "dof": false,
+     "props": [
+      {
+       "type": "maku",
+       "pos": [
+        0,
+        0,
+        -2.6
+       ],
+       "scale": 0.9
+      }
+     ],
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -1.0,
+        -1.6
+       ],
+       "mood": "calm",
+       "pose": "idle"
+      },
+      {
+       "cast": "lord",
+       "pos": [
+        0.1,
+        -2.0
+       ],
+       "mood": "calm",
+       "pose": "cross"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        1.2,
+        -1.6
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "flip": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "But the old stories say Musashi chose wood over steel.",
+   "pause": 0.2,
+   "shots": [
+    {
+     "set": "bamboo",
+     "time": "night",
+     "cam": "close",
+     "trans": "slash",
+     "fx": "dust",
+     "actors": [
+      {
+       "cast": "kaze",
+       "mood": "doubt",
+       "pose": "idle",
+       "poseTo": "think",
+       "poseAt": 0.4,
+       "talk": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Crossing the water, he carved a long wooden sword from an oar.",
+   "shots": [
+    {
+     "set": "sea",
+     "time": "day",
+     "cam": {
+      "from": [
+       -0.4,
+       2.2,
+       5.6
+      ],
+      "to": [
+       1.0,
+       2.0,
+       4.8
+      ],
+      "look": [
+       0.3,
+       1.1,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      1,
+      0
+     ],
+     "props": [
+      {
+       "type": "boat",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "musashi",
+       "pos": [
+        0.6,
+        0
+       ],
+       "y": 0.15,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "think"
+      }
+     ]
+    },
+    {
+     "on": "carved",
+     "set": "sea",
+     "time": "day",
+     "cam": {
+      "from": [
+       -0.6,
+       2.1,
+       2.6
+      ],
+      "to": [
+       0.5,
+       1.9,
+       2.3
+      ],
+      "look": [
+       0,
+       0.75,
+       0.1
+      ]
+     },
+     "focus": [
+      0,
+      1.2,
+      0
+     ],
+     "dof": false,
+     "props": [
+      {
+       "type": "boat",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "carving",
+       "pos": [
+        0,
+        0.8,
+        0.15
+       ],
+       "scale": 0.45
+      }
+     ],
+     "labels": [
+      {
+       "text": "CARVED FROM AN OAR",
+       "y": 0.2,
+       "at": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then he made them wait. Most versions say hours. One inscription from 1654 says he came on time.",
+   "shots": [
+    {
+     "set": "island",
+     "time": "day",
+     "cam": "wide",
+     "fx": "dust",
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kojiro",
+       "pos": [
+        -1.2,
+        0
+       ],
+       "posTo": [
+        1.0,
+        0.3
+       ],
+       "mood": "doubt",
+       "pose": "cross",
+       "swordLen": 1.35
+      }
+     ]
+    },
+    {
+     "on": "hours",
+     "set": "island",
+     "time": "day",
+     "cam": "close",
+     "actors": [
+      {
+       "cast": "kojiro",
+       "mood": "fierce",
+       "pose": "cross",
+       "poseTo": "fist",
+       "poseAt": 0.4
+      }
+     ],
+     "labels": [
+      {
+       "text": "HOURS LATE?",
+       "y": 0.17,
+       "at": 0.1,
+       "color": "#d0312d"
+      }
+     ]
+    },
+    {
+     "on": "inscription",
+     "set": "dojo",
+     "time": "dusk",
+     "cam": "object",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "props": [
+      {
+       "type": "stele",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "scale": 0.8
+      }
+     ],
+     "labels": [
+      {
+       "text": "1654: ON TIME",
+       "y": 0.17,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In the legend, Kojiro drew in fury and threw his scabbard away.",
+   "shots": [
+    {
+     "set": "island",
+     "time": "dusk",
+     "cam": "low",
+     "actors": [
+      {
+       "cast": "kojiro",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "raise",
+       "poseAt": 0.3,
+       "swordLen": 1.35
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    {
+     "on": "threw",
+     "set": "island",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -1.5,
+       1.7,
+       4.2
+      ],
+      "to": [
+       -0.8,
+       1.5,
+       3.6
+      ],
+      "look": [
+       0.8,
+       0.9,
+       -1
+      ]
+     },
+     "focus": [
+      1,
+      0.6,
+      -1
+     ],
+     "props": [
+      {
+       "type": "scabbard",
+       "pos": [
+        -1.2,
+        1.7,
+        0.6
+       ],
+       "posTo": [
+        2.4,
+        0.12,
+        -2.6
+       ],
+       "scale": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Musashi told him he had already lost.",
+   "pause": 0.15,
+   "shots": [
+    {
+     "set": "island",
+     "time": "dusk",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "fx": "dust",
+     "props": [
+      {
+       "type": "boat",
+       "pos": [
+        -1.8,
+        0,
+        -3.5
+       ],
+       "rot": [
+        0,
+        0.5,
+        0
+       ],
+       "scale": 0.7
+      }
+     ],
+     "actors": [
+      {
+       "cast": "musashi",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "mood": "smug",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.35,
+       "wood": true,
+       "swordLen": 1.4
+      },
+      {
+       "cast": "kojiro",
+       "pos": [
+        0.95,
+        -0.3
+       ],
+       "mood": "shocked",
+       "pose": "guard",
+       "flip": true,
+       "swordLen": 1.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The long steel flashed. The wooden blade fell once.",
+   "pause": 0.45,
+   "shots": [
+    {
+     "set": "island",
+     "time": "fire",
+     "cam": "low",
+     "fx": "embers",
+     "actors": [
+      {
+       "cast": "kojiro",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "raise",
+       "poseTo": "slash",
+       "poseAt": 0.35,
+       "swordLen": 1.35
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    {
+     "on": "wooden",
+     "set": "island",
+     "time": "fire",
+     "cam": "crash",
+     "trans": "flash",
+     "shake": 0.16,
+     "fx": "sparks",
+     "actors": [
+      {
+       "cast": "musashi",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "raise",
+       "poseTo": "slash",
+       "poseAt": 0.2,
+       "wood": true,
+       "swordLen": 1.4
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Kojiro never rose from the sand. The island still carries his school's name: Ganryujima.",
+   "shots": [
+    {
+     "set": "island",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0.5,
+       2.4,
+       3.4
+      ],
+      "to": [
+       0.35,
+       2.2,
+       3.1
+      ],
+      "look": [
+       0.1,
+       0.1,
+       0.35
+      ]
+     },
+     "focus": [
+      0,
+      0.3,
+      0.6
+     ],
+     "dof": false,
+     "props": [
+      {
+       "type": "katana",
+       "pos": [
+        -0.25,
+        0.14,
+        0.35
+       ],
+       "rot": [
+        -1.25,
+        0.25,
+        0
+       ],
+       "scale": 0.5
+      }
+     ],
+     "fx": "dust"
+    },
+    {
+     "on": "island",
+     "set": "island",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       4,
+       7,
+       14
+      ],
+      "to": [
+       -3,
+       6,
+       13
+      ],
+      "look": [
+       0,
+       0,
+       -1
+      ]
+     },
+     "focus": [
+      0,
+      0,
+      -1
+     ],
+     "labels": [
+      {
+       "text": "GANRYUJIMA",
+       "y": 0.2,
+       "at": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The sword that won that day was cut from a boat.",
+   "shots": [
+    {
+     "set": "island",
+     "time": "dusk",
+     "cam": "mid",
+     "trans": "slash",
+     "fx": "dust",
+     "actors": [
+      {
+       "cast": "kaze",
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "present",
+       "poseAt": 0.35,
+       "talk": true
+      }
+     ]
+    },
+    {
+     "on": "boat",
+     "set": "island",
+     "time": "dusk",
+     "cam": "object",
+     "focus": [
+      0,
+      0.5,
+      0.4
+     ],
+     "props": [
+      {
+       "type": "oar",
+       "pos": [
+        0.4,
+        0.1,
+        0.4
+       ],
+       "rot": [
+        0,
+        -0.3,
+        1.45
+       ],
+       "scale": 0.5
+      },
+      {
+       "type": "bokken",
+       "pos": [
+        -0.25,
+        0.08,
+        0.75
+       ],
+       "rot": [
+        -1.4,
+        0,
+        0.05
+       ],
+       "scale": 0.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
