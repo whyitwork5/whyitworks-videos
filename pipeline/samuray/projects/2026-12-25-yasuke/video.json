@@ -1,0 +1,1265 @@
+{
+ "title": "The African Warrior Who Served Nobunaga",
+ "voice": "am_onyx",
+ "speed": 1.08,
+ "bpm": 92,
+ "music": 0.8,
+ "tail": 0.7,
+ "lines": [
+  {
+   "text": "In 1581, a crowd in Kyoto smashed a door just to see one man.",
+   "shots": [
+    {
+     "set": "kyoto",
+     "time": "dusk",
+     "cam": "crash",
+     "fx": "dust",
+     "trans": "slash",
+     "shake": 0.08,
+     "actors": [
+      {
+       "cast": "kaze",
+       "talk": true,
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5
+      }
+     ]
+    },
+    {
+     "on": "crowd",
+     "set": "kyoto",
+     "time": "day",
+     "cam": {
+      "from": [
+       6.5,
+       3.6,
+       7
+      ],
+      "to": [
+       5.2,
+       3.2,
+       5.4
+      ],
+      "look": [
+       0,
+       1.4,
+       -3
+      ]
+     },
+     "focus": [
+      0,
+      1.4,
+      -3
+     ],
+     "props": [
+      {
+       "type": "door",
+       "pos": [
+        0,
+        0,
+        -5.2
+       ]
+      },
+      {
+       "type": "crowd",
+       "pos": [
+        0,
+        0,
+        -0.6
+       ],
+       "n": 24,
+       "w": 4.6,
+       "d": 3.4,
+       "surge": 1
+      }
+     ],
+     "labels": [
+      {
+       "text": "KYOTO, 1581",
+       "y": 0.18,
+       "at": 0.15
+      }
+     ]
+    },
+    {
+     "on": "smashed",
+     "set": "kyoto",
+     "time": "day",
+     "cam": "object",
+     "focus": [
+      0,
+      1.6,
+      -5.2
+     ],
+     "dof": false,
+     "shake": 0.14,
+     "trans": "flash",
+     "props": [
+      {
+       "type": "door",
+       "pos": [
+        0,
+        0,
+        -5.2
+       ]
+      }
+     ]
+    },
+    {
+     "on": "one",
+     "set": "kyoto",
+     "time": "day",
+     "cam": "low",
+     "actors": [
+      {
+       "cast": "yasuke",
+       "scale": 1.08,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "cross",
+       "poseAt": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He was an African, a tall bodyguard who came with Jesuits in 1579.",
+   "shots": [
+    {
+     "set": "harbor",
+     "time": "day",
+     "cam": {
+      "from": [
+       -9,
+       4,
+       16
+      ],
+      "to": [
+       -6,
+       4.5,
+       13
+      ],
+      "look": [
+       2,
+       3,
+       -6
+      ]
+     },
+     "focus": [
+      2,
+      3,
+      -6
+     ],
+     "props": [
+      {
+       "type": "ship",
+       "pos": [
+        2,
+        0,
+        -7
+       ],
+       "rot": [
+        0,
+        0.25,
+        0
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "text": "1579",
+       "y": 0.17,
+       "at": 0.15
+      }
+     ]
+    },
+    {
+     "on": "bodyguard",
+     "set": "harbor",
+     "time": "day",
+     "cam": "wide",
+     "focus": [
+      0.05,
+      1.4,
+      0.5
+     ],
+     "actors": [
+      {
+       "cast": "jesuit",
+       "pos": [
+        -0.85,
+        1
+       ],
+       "posTo": [
+        -0.85,
+        0
+       ],
+       "mood": "calm",
+       "pose": "scroll",
+       "scale": 0.98
+      },
+      {
+       "cast": "yasuke",
+       "scale": 1.08,
+       "pos": [
+        0.95,
+        1
+       ],
+       "posTo": [
+        0.95,
+        0
+       ],
+       "mood": "calm",
+       "pose": "idle"
+      }
+     ],
+     "props": [
+      {
+       "type": "ship",
+       "pos": [
+        3,
+        0,
+        -9
+       ],
+       "rot": [
+        0,
+        0.4,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Warlord Oda Nobunaga summoned him, and refused to believe his skin was real.",
+   "shots": [
+    {
+     "set": "castle",
+     "time": "day",
+     "cam": "low",
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "mood": "smug",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.55
+      }
+     ],
+     "labels": [
+      {
+       "text": "ODA NOBUNAGA",
+       "y": 0.16,
+       "at": 0.15
+      }
+     ]
+    },
+    {
+     "on": "refused",
+     "set": "study",
+     "time": "day",
+     "cam": "wide",
+     "focus": [
+      0.05,
+      1.4,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "mood": "doubt",
+       "pose": "think"
+      },
+      {
+       "cast": "yasuke",
+       "scale": 1.08,
+       "pos": [
+        0.95,
+        0
+       ],
+       "flip": true,
+       "mood": "calm",
+       "pose": "idle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He thought it was paint, and had him washed. The more they scrubbed, the darker his skin shone.",
+   "shots": [
+    {
+     "set": "study",
+     "time": "day",
+     "cam": "close",
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "mood": "doubt",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.4
+      }
+     ],
+     "labels": [
+      {
+       "text": "PAINT?",
+       "y": 0.16,
+       "at": 0.15,
+       "color": "#d0312d"
+      }
+     ]
+    },
+    {
+     "on": "washed",
+     "set": "study",
+     "time": "day",
+     "cam": "object",
+     "focus": [
+      0,
+      0.55,
+      0.6
+     ],
+     "props": [
+      {
+       "type": "tub",
+       "pos": [
+        0,
+        0,
+        0.6
+       ]
+      }
+     ]
+    },
+    {
+     "on": "scrubbed",
+     "set": "dojo",
+     "time": "day",
+     "cam": "mid",
+     "fx": "dust",
+     "actors": [
+      {
+       "cast": "yasuke",
+       "scale": 1.08,
+       "pos": [
+        -0.2,
+        0
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "present",
+       "poseAt": 0.5
+      }
+     ],
+     "props": [
+      {
+       "type": "tub",
+       "pos": [
+        0.9,
+        0,
+        1.0
+       ],
+       "scale": 0.8
+      }
+     ]
+    },
+    {
+     "on": "darker",
+     "set": "dojo",
+     "time": "dusk",
+     "cam": "close",
+     "actors": [
+      {
+       "cast": "yasuke",
+       "scale": 1.08,
+       "mood": "calm",
+       "pose": "idle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nobunaga kept him. A chronicle says he had the strength of ten men.",
+   "shots": [
+    {
+     "set": "dojo",
+     "time": "day",
+     "cam": "low",
+     "fx": "petals",
+     "actors": [
+      {
+       "cast": "yasuke",
+       "scale": 1.08,
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "fist",
+       "poseAt": 0.4
+      }
+     ]
+    },
+    {
+     "on": "chronicle",
+     "set": "forge",
+     "time": "night",
+     "cam": "mid",
+     "actors": [
+      {
+       "cast": "kaze",
+       "talk": true,
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "calm",
+       "pose": "scroll"
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "labels": [
+      {
+       "text": "STRENGTH OF 10 MEN",
+       "y": 0.17,
+       "at": 0.15,
+       "size": 56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He gave him a name, Yasuke. A stipend. A house. A sword.",
+   "shots": [
+    {
+     "set": "study",
+     "time": "dusk",
+     "cam": "wide",
+     "focus": [
+      0.05,
+      1.4,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "mood": "smug",
+       "pose": "present"
+      },
+      {
+       "cast": "yasuke",
+       "scale": 1.08,
+       "pos": [
+        0.95,
+        0
+       ],
+       "flip": true,
+       "mood": "calm",
+       "pose": "bow"
+      }
+     ],
+     "labels": [
+      {
+       "text": "YASUKE",
+       "y": 0.17,
+       "at": 0.4,
+       "size": 72
+      }
+     ]
+    },
+    {
+     "on": "stipend",
+     "set": "study",
+     "time": "dusk",
+     "cam": "object",
+     "focus": [
+      0,
+      0.2,
+      0.8
+     ],
+     "props": [
+      {
+       "type": "stipend",
+       "pos": [
+        0,
+        0,
+        0.8
+       ],
+       "pop": true
+      }
+     ]
+    },
+    {
+     "on": "house",
+     "set": "kyoto",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -1,
+       2.2,
+       6
+      ],
+      "to": [
+       -0.4,
+       2.6,
+       3
+      ],
+      "look": [
+       -4,
+       1.6,
+       -1
+      ]
+     },
+     "focus": [
+      -4,
+      1.6,
+      -1
+     ]
+    },
+    {
+     "on": "sword",
+     "set": "study",
+     "time": "night",
+     "cam": "object",
+     "focus": [
+      0,
+      1.0,
+      0.6
+     ],
+     "trans": "slash",
+     "props": [
+      {
+       "type": "katana",
+       "pos": [
+        -0.65,
+        1.0,
+        0.6
+       ],
+       "scale": 0.42
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In 1582, Yasuke travelled in the warlord's own retinue.",
+   "shots": [
+    {
+     "set": "field",
+     "time": "day",
+     "cam": "wide",
+     "fx": "dust",
+     "focus": [
+      0.05,
+      1.4,
+      0.4
+     ],
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        -0.85,
+        1
+       ],
+       "posTo": [
+        -0.85,
+        -0.2
+       ],
+       "mood": "calm",
+       "pose": "idle"
+      },
+      {
+       "cast": "yasukesw",
+       "scale": 1.08,
+       "pos": [
+        0.95,
+        1.3
+       ],
+       "posTo": [
+        0.95,
+        0
+       ],
+       "mood": "calm",
+       "pose": "idle"
+      }
+     ],
+     "labels": [
+      {
+       "text": "1582",
+       "y": 0.17,
+       "at": 0.15
+      }
+     ]
+    },
+    {
+     "on": "own",
+     "set": "field",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -6,
+       1.2,
+       5
+      ],
+      "to": [
+       -4,
+       1.4,
+       3.5
+      ],
+      "look": [
+       0,
+       1.6,
+       -1
+      ]
+     },
+     "focus": [
+      0,
+      1.6,
+      -1
+     ],
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        -0.6,
+        0
+       ],
+       "posTo": [
+        0.4,
+        -1
+       ],
+       "mood": "calm"
+      },
+      {
+       "cast": "yasukesw",
+       "scale": 1.08,
+       "pos": [
+        0.6,
+        -1.2
+       ],
+       "posTo": [
+        1.6,
+        -2.2
+       ],
+       "mood": "calm"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        -1.6,
+        1.2
+       ],
+       "posTo": [
+        -0.6,
+        0.2
+       ],
+       "mood": "calm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then, in June, Nobunaga's general Akechi Mitsuhide turned on him.",
+   "shots": [
+    {
+     "set": "field",
+     "time": "dusk",
+     "cam": "orbit",
+     "actors": [
+      {
+       "cast": "mitsuhide",
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "raise",
+       "poseAt": 0.6
+      }
+     ],
+     "labels": [
+      {
+       "text": "AKECHI MITSUHIDE",
+       "y": 0.16,
+       "at": 0.4,
+       "size": 56
+      }
+     ]
+    },
+    {
+     "on": "turned",
+     "set": "field",
+     "time": "night",
+     "cam": "crash",
+     "trans": "slash",
+     "shake": 0.12,
+     "actors": [
+      {
+       "cast": "mitsuhide",
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "slash",
+       "poseAt": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Thousands of soldiers surrounded Honno-ji temple. Nobunaga had about thirty men.",
+   "shots": [
+    {
+     "set": "honnoji",
+     "time": "night",
+     "cam": {
+      "from": [
+       0,
+       9,
+       13
+      ],
+      "to": [
+       0,
+       7.5,
+       11
+      ],
+      "look": [
+       0,
+       0.5,
+       0.5
+      ]
+     },
+     "focus": [
+      0,
+      0.5,
+      0.5
+     ],
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -4,
+        3
+       ]
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        -3,
+        2.5
+       ]
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        3,
+        2.7
+       ]
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        4.2,
+        3.2
+       ]
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        -1.5,
+        3.6
+       ]
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        1.5,
+        3.8
+       ]
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        0,
+        4.2
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "text": "HONNO-JI, KYOTO",
+       "y": 0.17,
+       "at": 0.15,
+       "size": 56
+      }
+     ]
+    },
+    {
+     "on": "Nobunaga",
+     "set": "honnoji",
+     "time": "night",
+     "cam": "mid",
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "shocked",
+       "pose": "idle",
+       "poseTo": "guard",
+       "poseAt": 0.5
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "labels": [
+      {
+       "text": "ABOUT 30 MEN",
+       "y": 0.17,
+       "at": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Fire. Steel. Yasuke fought.",
+   "pause": 0.4,
+   "shots": [
+    {
+     "set": "honnoji",
+     "time": "fire",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.6,
+      -3.2
+     ],
+     "shake": 0.08,
+     "fx": "embers",
+     "props": [
+      {
+       "type": "fire",
+       "pos": [
+        0,
+        0,
+        -3.2
+       ],
+       "w": 10,
+       "n": 30
+      }
+     ]
+    },
+    {
+     "on": "Steel",
+     "set": "honnoji",
+     "time": "fire",
+     "cam": "close",
+     "trans": "flash",
+     "fx": "sparks",
+     "actors": [
+      {
+       "cast": "yasukesw",
+       "scale": 1.08,
+       "mood": "fierce",
+       "pose": "guard"
+      }
+     ]
+    },
+    {
+     "on": "fought",
+     "set": "honnoji",
+     "time": "fire",
+     "cam": "wide",
+     "focus": [
+      0.05,
+      1.5,
+      0
+     ],
+     "shake": 0.1,
+     "fx": "embers",
+     "actors": [
+      {
+       "cast": "yasukesw",
+       "scale": 1.08,
+       "pos": [
+        -0.85,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "raise",
+       "poseTo": "slash",
+       "poseAt": 0.35
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        1.0,
+        0
+       ],
+       "flip": true,
+       "mood": "shocked",
+       "pose": "guard"
+      }
+     ],
+     "props": [
+      {
+       "type": "fire",
+       "pos": [
+        0,
+        0,
+        -4
+       ],
+       "w": 9,
+       "n": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nobunaga died in the burning temple. Yasuke fought on beside his son until taken.",
+   "shots": [
+    {
+     "set": "honnoji",
+     "time": "fire",
+     "cam": {
+      "from": [
+       1.5,
+       1.4,
+       4
+      ],
+      "to": [
+       0.8,
+       1.2,
+       2.8
+      ],
+      "look": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      1.2,
+      0
+     ],
+     "fx": "embers",
+     "props": [
+      {
+       "type": "banner",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "fall": true
+      },
+      {
+       "type": "fire",
+       "pos": [
+        0,
+        0,
+        -4
+       ],
+       "w": 10,
+       "n": 24
+      }
+     ]
+    },
+    {
+     "on": "fought",
+     "set": "castle",
+     "time": "night",
+     "cam": "wide",
+     "focus": [
+      0.2,
+      1.4,
+      0
+     ],
+     "fx": "sparks",
+     "actors": [
+      {
+       "cast": "yasukesw",
+       "scale": 1.08,
+       "pos": [
+        -0.6,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "slash",
+       "poseAt": 0.5
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        1.1,
+        -0.3
+       ],
+       "flip": true,
+       "pose": "guard",
+       "mood": "fierce"
+      }
+     ]
+    },
+    {
+     "on": "taken",
+     "set": "castle",
+     "time": "night",
+     "cam": "top",
+     "actors": [
+      {
+       "cast": "yasuke",
+       "scale": 1.08,
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "sad",
+       "pose": "bow"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        -1.2,
+        0.6
+       ],
+       "flip": false,
+       "pose": "guard"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        1.2,
+        0.6
+       ],
+       "flip": true,
+       "pose": "guard"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        0,
+        -1.2
+       ],
+       "pose": "guard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Mitsuhide spared him because he was not Japanese, and sent him to the Jesuits.",
+   "shots": [
+    {
+     "set": "castle",
+     "time": "dusk",
+     "cam": "mid",
+     "actors": [
+      {
+       "cast": "mitsuhide",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "smug",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    {
+     "on": "sent",
+     "set": "kyoto",
+     "time": "dusk",
+     "cam": "wide",
+     "focus": [
+      0.05,
+      1.4,
+      -0.7
+     ],
+     "actors": [
+      {
+       "cast": "yasuke",
+       "scale": 1.08,
+       "pos": [
+        0.95,
+        0
+       ],
+       "posTo": [
+        0.95,
+        -1.5
+       ],
+       "mood": "sad",
+       "pose": "idle"
+      },
+      {
+       "cast": "jesuit",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "posTo": [
+        -0.85,
+        -1.5
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "scale": 0.98
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "After that, the records fall silent.",
+   "shots": [
+    {
+     "set": "bamboo",
+     "time": "night",
+     "cam": "close",
+     "fx": "snow",
+     "actors": [
+      {
+       "cast": "kaze",
+       "talk": true,
+       "mood": "sad",
+       "pose": "idle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Historians still argue if he was a true samurai. But Kyoto once broke a door just to see him.",
+   "shots": [
+    {
+     "set": "bamboo",
+     "time": "night",
+     "cam": "mid",
+     "fx": "snow",
+     "actors": [
+      {
+       "cast": "kaze",
+       "talk": true,
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "doubt",
+       "pose": "think",
+       "poseTo": "shrug",
+       "poseAt": 0.6
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "labels": [
+      {
+       "text": "SAMURAI?",
+       "y": 0.17,
+       "at": 0.3,
+       "color": "#d0312d"
+      }
+     ]
+    },
+    {
+     "on": "Kyoto",
+     "set": "kyoto",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -6.5,
+       3.6,
+       7
+      ],
+      "to": [
+       -5.2,
+       3.2,
+       5.4
+      ],
+      "look": [
+       0,
+       1.4,
+       -3
+      ]
+     },
+     "focus": [
+      0,
+      1.4,
+      -3
+     ],
+     "props": [
+      {
+       "type": "door",
+       "pos": [
+        0,
+        0,
+        -5.2
+       ]
+      },
+      {
+       "type": "crowd",
+       "pos": [
+        0,
+        0,
+        -0.6
+       ],
+       "n": 24,
+       "w": 4.6,
+       "d": 3.4,
+       "surge": 1,
+       "seed": 29
+      }
+     ]
+    },
+    {
+     "on": "see",
+     "set": "castle",
+     "time": "dusk",
+     "cam": "low",
+     "trans": "slash",
+     "fx": "petals",
+     "actors": [
+      {
+       "cast": "yasukesw",
+       "scale": 1.08,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "cross",
+       "poseAt": 0.3
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
