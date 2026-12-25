@@ -5,9 +5,9 @@ Add new stories at the bottom. Don't reuse a finished one. The notes are leads t
 
 ## Done
 - [x] The Duel Won With a Boat Oar (2026-12-24) — YouTube: not published (Buffer daily posting limit; post 6b2d5d7717c09749fe0eecd8 kept in error state, retry tomorrow) — TikTok: https://tiktok.com/@whyitwork5/video/7722931788112301345
+- [x] The African Warrior Who Served Nobunaga (2026-12-25) — https://www.youtube.com/watch?v=v8i0fq0f860 — TikTok: https://tiktok.com/@whyitwork5/video/7723305185446989089
 
 ## Queue
-- [ ] The African Warrior Who Served Nobunaga (Yasuke, 1581-82)
 - [ ] The Straw Army That Fooled an Empire (Kusunoki Masashige's dolls, 1330s, Taiheiki)
 - [ ] The Shot That Silenced Two Armies (Nasu no Yoichi, the fan at Yashima, 1185)
 - [ ] He Won a Duel Without Drawing His Sword (Tsukahara Bokuden, the boat, legend)
