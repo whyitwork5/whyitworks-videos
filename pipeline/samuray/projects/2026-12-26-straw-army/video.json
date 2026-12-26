@@ -1,0 +1,1428 @@
+{
+ "title": "The Straw Army That Fooled an Empire",
+ "voice": "am_onyx",
+ "speed": 1.08,
+ "bpm": 92,
+ "music": 0.8,
+ "tail": 0.7,
+ "lines": [
+  {
+   "text": "The enemy charged a line of samurai who could not bleed. They were made of straw.",
+   "shots": [
+    {
+     "set": "slope",
+     "time": "dusk",
+     "cam": "crash",
+     "fx": "dust",
+     "trans": "slash",
+     "actors": [
+      {
+       "cast": "kaze",
+       "talk": true,
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5,
+       "pos": [
+        -0.3,
+        0
+       ]
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    {
+     "on": "charged",
+     "set": "slope",
+     "time": "day",
+     "cam": {
+      "from": [
+       1.5,
+       1.2,
+       7
+      ],
+      "to": [
+       0.8,
+       1.4,
+       5.5
+      ],
+      "look": [
+       0,
+       1.3,
+       -2
+      ]
+     },
+     "focus": [
+      0,
+      1.3,
+      -2
+     ],
+     "fx": "dust",
+     "shake": 0.06,
+     "props": [
+      {
+       "type": "dummies",
+       "pos": [
+        0,
+        0,
+        -2.2
+       ],
+       "n": 5,
+       "gap": 1.25
+      }
+     ],
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -1.6,
+        3.2
+       ],
+       "posTo": [
+        -1.2,
+        0.6
+       ],
+       "mood": "fierce",
+       "pose": "guard"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        1.4,
+        3.6
+       ],
+       "posTo": [
+        1.1,
+        1.0
+       ],
+       "mood": "fierce",
+       "pose": "raise"
+      }
+     ]
+    },
+    {
+     "on": "They",
+     "set": "slope",
+     "time": "day",
+     "cam": "object",
+     "focus": [
+      0,
+      1.85,
+      -2.2
+     ],
+     "trans": "flash",
+     "props": [
+      {
+       "type": "dummies",
+       "pos": [
+        0,
+        0,
+        -2.2
+       ],
+       "n": 1
+      }
+     ],
+     "labels": [
+      {
+       "text": "STRAW",
+       "y": 0.22,
+       "at": 0.35,
+       "size": 72,
+       "color": "#e8c25a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Japan, 1333. Kusunoki Masashige held Chihaya, a mountain fortress, for Emperor Go-Daigo.",
+   "shots": [
+    {
+     "set": "fortress",
+     "time": "day",
+     "cam": {
+      "from": [
+       0,
+       6,
+       14
+      ],
+      "to": [
+       0,
+       7,
+       10
+      ],
+      "look": [
+       0,
+       8,
+       -16
+      ]
+     },
+     "focus": [
+      0,
+      8,
+      -16
+     ],
+     "labels": [
+      {
+       "text": "CHIHAYA, 1333",
+       "y": 0.18,
+       "at": 0.1,
+       "size": 64
+      }
+     ]
+    },
+    {
+     "on": "Kusunoki",
+     "set": "wall",
+     "time": "day",
+     "cam": "low",
+     "actors": [
+      {
+       "cast": "kusunoki",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "fist",
+       "poseAt": 0.4
+      }
+     ],
+     "props": [
+      {
+       "type": "banner",
+       "pos": [
+        1.3,
+        0,
+        -1.5
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "text": "KUSUNOKI MASASHIGE",
+       "y": 0.14,
+       "at": 0.2,
+       "size": 50
+      }
+     ]
+    },
+    {
+     "on": "Emperor",
+     "set": "wall",
+     "time": "dusk",
+     "cam": "mid",
+     "actors": [
+      {
+       "cast": "kusunoki",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "point",
+       "poseTo": "present",
+       "poseAt": 0.5
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "labels": [
+      {
+       "text": "FOR THE EMPEROR",
+       "y": 0.16,
+       "at": 0.2,
+       "size": 52,
+       "color": "#e8c25a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Against him marched the shogun's army. The chronicle claims a million. Historians say far fewer.",
+   "shots": [
+    {
+     "set": "field",
+     "time": "day",
+     "cam": {
+      "from": [
+       0,
+       7,
+       9
+      ],
+      "to": [
+       0,
+       6.4,
+       7
+      ],
+      "look": [
+       0,
+       0,
+       -10
+      ]
+     },
+     "focus": [
+      0,
+      0,
+      -10
+     ],
+     "fx": "dust",
+     "props": [
+      {
+       "type": "army",
+       "pos": [
+        0,
+        0,
+        -2
+       ],
+       "n": 520,
+       "w": 22,
+       "d": 26,
+       "march": 1.5
+      }
+     ]
+    },
+    {
+     "on": "chronicle",
+     "set": "bamboo",
+     "time": "night",
+     "cam": "close",
+     "fx": "snow",
+     "actors": [
+      {
+       "cast": "kaze",
+       "talk": true,
+       "mood": "doubt",
+       "pose": "think"
+      }
+     ],
+     "labels": [
+      {
+       "text": "1,000,000?",
+       "y": 0.2,
+       "at": 0.25,
+       "size": 80,
+       "color": "#d0312d"
+      }
+     ]
+    },
+    {
+     "on": "Historians",
+     "set": "field",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -4,
+       2.2,
+       8
+      ],
+      "to": [
+       -3,
+       2.4,
+       6.5
+      ],
+      "look": [
+       0,
+       1.2,
+       -6
+      ]
+     },
+     "focus": [
+      0,
+      1.2,
+      -6
+     ],
+     "props": [
+      {
+       "type": "army",
+       "pos": [
+        0,
+        0,
+        -3
+       ],
+       "n": 300,
+       "w": 18,
+       "d": 16
+      }
+     ],
+     "labels": [
+      {
+       "text": "FAR FEWER",
+       "y": 0.2,
+       "at": 0.3,
+       "size": 66
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Inside the walls, fewer than a thousand.",
+   "shots": [
+    {
+     "set": "wall",
+     "time": "dusk",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "defender",
+       "pos": [
+        -1.0,
+        -0.3
+       ],
+       "mood": "doubt",
+       "pose": "cross"
+      },
+      {
+       "cast": "kusunoki",
+       "pos": [
+        0.1,
+        0.2
+       ],
+       "mood": "calm",
+       "pose": "think"
+      },
+      {
+       "cast": "defender",
+       "pos": [
+        1.1,
+        -0.4
+       ],
+       "flip": true,
+       "mood": "sad",
+       "pose": "idle"
+      }
+     ],
+     "labels": [
+      {
+       "text": "< 1,000",
+       "y": 0.18,
+       "at": 0.35,
+       "size": 76,
+       "color": "#e8c25a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In the open, he would lose. So he made the mountain fight for him.",
+   "shots": [
+    {
+     "set": "field",
+     "time": "dusk",
+     "cam": "wide",
+     "fx": "dust",
+     "focus": [
+      0,
+      1.4,
+      -1
+     ],
+     "actors": [
+      {
+       "cast": "defender",
+       "pos": [
+        -0.9,
+        0.6
+       ],
+       "mood": "shocked",
+       "pose": "guard"
+      }
+     ],
+     "props": [
+      {
+       "type": "army",
+       "pos": [
+        1,
+        0,
+        -3.5
+       ],
+       "n": 260,
+       "w": 10,
+       "d": 14
+      }
+     ]
+    },
+    {
+     "on": "mountain",
+     "set": "fortress",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -7,
+       7,
+       10
+      ],
+      "to": [
+       6,
+       8,
+       10
+      ],
+      "look": [
+       0,
+       8.5,
+       -16
+      ]
+     },
+     "focus": [
+      0,
+      8.5,
+      -16
+     ],
+     "trans": "slash"
+    }
+   ]
+  },
+  {
+   "text": "Rocks shattered their shields. Logs thundered down the slope.",
+   "shots": [
+    {
+     "set": "slope",
+     "time": "day",
+     "cam": {
+      "from": [
+       3,
+       2.2,
+       7
+      ],
+      "to": [
+       2.6,
+       2,
+       6.2
+      ],
+      "look": [
+       0,
+       1.6,
+       -2.5
+      ]
+     },
+     "focus": [
+      0,
+      1.2,
+      -1.5
+     ],
+     "shake": 0.12,
+     "fx": "dust",
+     "props": [
+      {
+       "type": "shields",
+       "pos": [
+        0,
+        0,
+        -1.2
+       ],
+       "n": 4,
+       "smash": 0.45
+      },
+      {
+       "type": "boulders",
+       "pos": [
+        0,
+        0,
+        -6
+       ],
+       "n": 5,
+       "w": 4,
+       "h": 4,
+       "start": 0.1,
+       "dur": 0.3,
+       "roll": 4.4
+      }
+     ]
+    },
+    {
+     "on": "Logs",
+     "set": "slope",
+     "time": "day",
+     "cam": {
+      "from": [
+       -3.5,
+       1.3,
+       5
+      ],
+      "to": [
+       -3,
+       1.1,
+       4.4
+      ],
+      "look": [
+       0,
+       0.5,
+       -2
+      ]
+     },
+     "focus": [
+      0,
+      0.5,
+      -2
+     ],
+     "shake": 0.1,
+     "props": [
+      {
+       "type": "logs",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "n": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "They bridged the ravine. He soaked the bridge in oil and set it ablaze.",
+   "shots": [
+    {
+     "set": "ravine",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -1.5,
+       2.4,
+       8
+      ],
+      "to": [
+       1,
+       2,
+       7.5
+      ],
+      "look": [
+       0,
+       0,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      0,
+      0
+     ],
+     "props": [
+      {
+       "type": "bridge",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "len": 6.6
+      }
+     ],
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -1.8,
+        0
+       ],
+       "posTo": [
+        -0.6,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "guard"
+      }
+     ]
+    },
+    {
+     "on": "oil",
+     "set": "ravine",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -2.2,
+       4.2,
+       2.6
+      ],
+      "to": [
+       -1.9,
+       3.9,
+       2.2
+      ],
+      "look": [
+       -0.9,
+       0.3,
+       0
+      ]
+     },
+     "focus": [
+      -0.9,
+      0.3,
+      0
+     ],
+     "props": [
+      {
+       "type": "bridge",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "len": 6.6,
+       "oil": true
+      },
+      {
+       "type": "jar",
+       "pos": [
+        -1.6,
+        0.05,
+        0
+       ],
+       "scale": 0.75
+      }
+     ]
+    },
+    {
+     "on": "ablaze",
+     "set": "ravine",
+     "time": "fire",
+     "cam": {
+      "from": [
+       0,
+       2.4,
+       10
+      ],
+      "to": [
+       0,
+       2,
+       8.5
+      ],
+      "look": [
+       0,
+       0.4,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      0.2,
+      0
+     ],
+     "trans": "flash",
+     "fx": "embers",
+     "shake": 0.08,
+     "props": [
+      {
+       "type": "bridge",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "len": 6.6,
+       "burn": true,
+       "burnAt": 0,
+       "collapse": 0.55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The old chronicle says one night, his men put armour on straw dummies, and stood them among the trees below the walls.",
+   "shots": [
+    {
+     "set": "wall",
+     "time": "night",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.2,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "defender",
+       "pos": [
+        -0.6,
+        0.3
+       ],
+       "mood": "calm",
+       "pose": "present"
+      }
+     ],
+     "props": [
+      {
+       "type": "straw",
+       "pos": [
+        0.7,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "lantern",
+       "pos": [
+        1.9,
+        0,
+        -0.6
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "text": "THE OLD CHRONICLE",
+       "y": 0.14,
+       "at": 0.1,
+       "size": 46
+      }
+     ]
+    },
+    {
+     "on": "armour",
+     "set": "wall",
+     "time": "night",
+     "cam": "object",
+     "focus": [
+      0,
+      1.6,
+      -0.2
+     ],
+     "props": [
+      {
+       "type": "dummies",
+       "pos": [
+        0,
+        0,
+        -0.2
+       ],
+       "n": 1
+      },
+      {
+       "type": "lantern",
+       "pos": [
+        -0.8,
+        0,
+        0.2
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "defender",
+       "pos": [
+        1.1,
+        0.6
+       ],
+       "flip": true,
+       "mood": "calm",
+       "pose": "present"
+      }
+     ]
+    },
+    {
+     "on": "trees",
+     "set": "slope",
+     "time": "night",
+     "cam": {
+      "from": [
+       -3,
+       2.6,
+       7.5
+      ],
+      "to": [
+       -1.5,
+       2.2,
+       6.8
+      ],
+      "look": [
+       0,
+       1.4,
+       -2
+      ]
+     },
+     "focus": [
+      0,
+      1.4,
+      -2
+     ],
+     "props": [
+      {
+       "type": "dummies",
+       "pos": [
+        0,
+        0,
+        -2.2
+       ],
+       "n": 5,
+       "gap": 1.25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "At dawn, five hundred hidden men roared a war cry, then slipped back inside.",
+   "shots": [
+    {
+     "set": "slope",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0.5,
+       1.6,
+       4
+      ],
+      "to": [
+       0.2,
+       1.7,
+       3.4
+      ],
+      "look": [
+       0,
+       1.6,
+       -4
+      ]
+     },
+     "focus": [
+      0,
+      1.6,
+      -4
+     ],
+     "props": [
+      {
+       "type": "dummies",
+       "pos": [
+        0,
+        0,
+        -2.2
+       ],
+       "n": 5,
+       "gap": 1.25
+      }
+     ],
+     "actors": [
+      {
+       "cast": "defender",
+       "pos": [
+        -0.6,
+        -4
+       ],
+       "mood": "fierce",
+       "pose": "fist"
+      },
+      {
+       "cast": "defender",
+       "pos": [
+        0.7,
+        -4.3
+       ],
+       "flip": true,
+       "mood": "fierce",
+       "pose": "raise"
+      }
+     ],
+     "labels": [
+      {
+       "text": "500",
+       "y": 0.16,
+       "at": 0.25,
+       "size": 84,
+       "color": "#e8c25a"
+      }
+     ]
+    },
+    {
+     "on": "slipped",
+     "set": "slope",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -2,
+       4.5,
+       4
+      ],
+      "to": [
+       -1.4,
+       4.2,
+       3.4
+      ],
+      "look": [
+       0,
+       0.8,
+       -4
+      ]
+     },
+     "focus": [
+      0,
+      0.8,
+      -4
+     ],
+     "props": [
+      {
+       "type": "dummies",
+       "pos": [
+        0,
+        0,
+        -2.2
+       ],
+       "n": 5,
+       "gap": 1.25
+      }
+     ],
+     "actors": [
+      {
+       "cast": "defender",
+       "pos": [
+        -0.6,
+        -3.6
+       ],
+       "posTo": [
+        -0.4,
+        -5.4
+       ]
+      },
+      {
+       "cast": "defender",
+       "pos": [
+        0.8,
+        -3.8
+       ],
+       "posTo": [
+        0.6,
+        -5.5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The besiegers thought Kusunoki had come out to fight. They charged.",
+   "shots": [
+    {
+     "set": "field",
+     "time": "dusk",
+     "cam": "close",
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "shocked",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5
+      }
+     ]
+    },
+    {
+     "on": "charged",
+     "set": "slope",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       3,
+       1.4,
+       7
+      ],
+      "to": [
+       2,
+       1.6,
+       5.4
+      ],
+      "look": [
+       0,
+       1.3,
+       -1.5
+      ]
+     },
+     "focus": [
+      0,
+      1.3,
+      -1.5
+     ],
+     "trans": "slash",
+     "fx": "dust",
+     "shake": 0.08,
+     "props": [
+      {
+       "type": "dummies",
+       "pos": [
+        0,
+        0,
+        -2.2
+       ],
+       "n": 5,
+       "gap": 1.25
+      }
+     ],
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -1.4,
+        4
+       ],
+       "posTo": [
+        -1.2,
+        0.2
+       ],
+       "mood": "fierce",
+       "pose": "raise"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        0.3,
+        4.5
+       ],
+       "posTo": [
+        0.3,
+        0.6
+       ],
+       "mood": "fierce",
+       "pose": "guard"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        1.6,
+        4.2
+       ],
+       "posTo": [
+        1.5,
+        0.3
+       ],
+       "mood": "fierce",
+       "pose": "raise"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Straw. Only straw.",
+   "shots": [
+    {
+     "set": "slope",
+     "time": "dusk",
+     "cam": "object",
+     "focus": [
+      0,
+      1.75,
+      -2.2
+     ],
+     "props": [
+      {
+       "type": "dummies",
+       "pos": [
+        0,
+        0,
+        -2.2
+       ],
+       "n": 1
+      }
+     ]
+    },
+    {
+     "on": "Only",
+     "set": "slope",
+     "time": "dusk",
+     "cam": "mid",
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -0.6,
+        0.2
+       ],
+       "mood": "shocked",
+       "pose": "shrug"
+      }
+     ],
+     "props": [
+      {
+       "type": "dummies",
+       "pos": [
+        0.9,
+        0,
+        -0.6
+       ],
+       "n": 1,
+       "topple": 0.2
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ]
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Then the boulders fell.",
+   "shots": [
+    {
+     "set": "slope",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0,
+       6,
+       6
+      ],
+      "to": [
+       0,
+       5.4,
+       5
+      ],
+      "look": [
+       0,
+       1,
+       -2
+      ]
+     },
+     "focus": [
+      0,
+      1,
+      -2
+     ],
+     "shake": 0.2,
+     "fx": "dust",
+     "props": [
+      {
+       "type": "boulders",
+       "pos": [
+        0,
+        0,
+        -5.6
+       ],
+       "n": 9,
+       "w": 7,
+       "h": 4.2,
+       "dur": 0.35,
+       "roll": 3.6
+      },
+      {
+       "type": "dummies",
+       "pos": [
+        0,
+        0,
+        -2.2
+       ],
+       "n": 5,
+       "gap": 1.25,
+       "topple": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "That summer, Kyoto fell to the emperor's side. The great army melted away. Within weeks, the shogunate was gone.",
+   "shots": [
+    {
+     "set": "castle",
+     "time": "day",
+     "cam": {
+      "from": [
+       0,
+       1.8,
+       8
+      ],
+      "to": [
+       0,
+       2.2,
+       6
+      ],
+      "look": [
+       0,
+       3,
+       -14
+      ]
+     },
+     "focus": [
+      0,
+      3,
+      -14
+     ],
+     "props": [
+      {
+       "type": "banner",
+       "pos": [
+        -1.8,
+        0,
+        -3
+       ],
+       "rot": [
+        0,
+        -1.1,
+        0
+       ]
+      },
+      {
+       "type": "banner",
+       "pos": [
+        1.9,
+        0,
+        -4
+       ],
+       "rot": [
+        0,
+        -2.0,
+        0
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "text": "KYOTO",
+       "y": 0.16,
+       "at": 0.2,
+       "size": 64
+      }
+     ]
+    },
+    {
+     "on": "melted",
+     "set": "field",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       2,
+       7,
+       9
+      ],
+      "to": [
+       -2,
+       7,
+       9
+      ],
+      "look": [
+       0,
+       0,
+       -10
+      ]
+     },
+     "focus": [
+      0,
+      0,
+      -10
+     ],
+     "props": [
+      {
+       "type": "army",
+       "pos": [
+        0,
+        0,
+        -2
+       ],
+       "n": 520,
+       "w": 22,
+       "d": 26,
+       "leave": true,
+       "march": -4
+      }
+     ]
+    },
+    {
+     "on": "shogunate",
+     "set": "field",
+     "time": "night",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.4,
+      -1
+     ],
+     "props": [
+      {
+       "type": "banner",
+       "pos": [
+        0.3,
+        0,
+        -1
+       ],
+       "color": "#7c2023",
+       "crest": "#e9e2d0",
+       "fall": true,
+       "side": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The shogun's great army, held off by men of straw.",
+   "shots": [
+    {
+     "set": "slope",
+     "time": "dusk",
+     "cam": "mid",
+     "fx": "petals",
+     "actors": [
+      {
+       "cast": "kaze",
+       "talk": true,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "cross",
+       "poseAt": 0.5
+      }
+     ]
+    },
+    {
+     "on": "held",
+     "set": "slope",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -1,
+       0.6,
+       4.5
+      ],
+      "to": [
+       -0.6,
+       0.5,
+       3.8
+      ],
+      "look": [
+       0,
+       1.9,
+       -2.2
+      ]
+     },
+     "focus": [
+      0,
+      1.9,
+      -2.2
+     ],
+     "trans": "slash",
+     "props": [
+      {
+       "type": "dummies",
+       "pos": [
+        0,
+        0,
+        -2.2
+       ],
+       "n": 3,
+       "gap": 1.4
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
