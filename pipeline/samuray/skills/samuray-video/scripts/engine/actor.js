@@ -27,6 +27,10 @@ export const POSES = {
   hammer:  { R:[655,300], L:[330,520], hammer:true },
   bow:     { R:[520,600], L:[380,600], lean:.15 },
   scroll:  { R:[566,452], L:[334,452], scroll:true, front:true },
+  // archery: `nock` bow held out with an arrow on the string, `draw` full draw, `loose` just after the release
+  nock:    { R:[780,420], L:[600,430], yumi:1, front:true, hl:'fist' },
+  draw:    { R:[836,300], L:[548,292], yumi:2, front:true, hl:'fist' },
+  loose:   { R:[836,300], L:[420,250], yumi:3, hl:'open' },
 };
 const lerp=(a,b,k)=>a+(b-a)*k, mixp=(p,q,k)=>[lerp(p[0],q[0],k),lerp(p[1],q[1],k)];
 const hash=i=>{const x=Math.sin(i*127.1+3.7)*43758.5453;return x-Math.floor(x);};
@@ -147,6 +151,14 @@ export function drawActor(g,o){
     const E=44+410*L,B=P(p=>{p.moveTo(44,-9);p.quadraticCurveTo(44+220*L,-12,E-24,-37);p.lineTo(E,-49);p.quadraticCurveTo(E-4,-30,E-22,-22);p.quadraticCurveTo(44+220*L,7,44,9);p.closePath();}); const gr=g.createLinearGradient(0,-26,0,12);if(o.wood){gr.addColorStop(0,'#5a3a22');gr.addColorStop(.45,'#9a6c42');gr.addColorStop(.6,'#7a5232');gr.addColorStop(1,'#b8875a');}else{gr.addColorStop(0,'#7f8a96');gr.addColorStop(.45,'#c9d2da');gr.addColorStop(.6,'#8c97a3');gr.addColorStop(1,'#f2f6f8');}g.fillStyle=gr;g.fill(B);if(!o.wood){g.save();g.clip(B);g.beginPath();for(let i=0;i<=44;i++){const u=i/44,X=lerp(50,E-24,u),Y=4-u*u*31+Math.sin(i*1.1)*1.8;i?g.lineTo(X,Y):g.moveTo(X,Y);}g.lineWidth=2;g.strokeStyle='rgba(255,255,255,.8)';g.stroke();const gl=((t*.55)%1.6)*E;g.fillStyle='rgba(255,255,255,.75)';g.fill(poly([[gl,-60],[gl+26,-60],[gl+6,20],[gl-20,20]]));g.restore();}g.lineWidth=2.4;g.strokeStyle=INK;g.stroke(B); g.restore(); }
   if(hold.hammer){ const q=D(AR.e,AR.w);g.save();g.translate(RH[0]+q[0]*22,RH[1]+q[1]*22);g.rotate(-1+Math.sin(t*7)*.42);part(P(p=>p.roundRect(-50,-8,210,16,6)),'#5e412a',{s:.25});part(P(p=>p.roundRect(142,-38,46,78,7)),'#4a5058',{s:.5,inner:()=>ln([[148,-34],[148,34]],5,'rgba(230,240,250,.4)')});g.restore(); }
   if(hold.scroll){ part(poly([[340,406],[560,406],[560,520],[340,520]]),'#cdbb8e',{s:.6,inner:()=>{for(let i=0;i<9;i++)for(let j=0;j<5;j++)if(hash(i*7+j)>.16){const x=540-i*22,y=424+j*18;const u=n=>(hash(i*13+j*31+n)-.5);for(let n=0;n<4;n++)ln(n%2?[[x-6,y+u(n)*13],[x,y+u(n)*15],[x+6,y+u(n)*12]]:[[x+u(n)*9,y-7],[x+u(n)*12,y],[x+u(n)*13,y+7]],1.9,'rgba(24,16,14,.82)');}}}); for(const x of [336,564])part(P(p=>p.roundRect(x-9,392,18,142,6)),'#4b1a1c',{s:.3}); AL.w=[326,470];AL.d=[.2,-1];AR.w=[574,470];AR.d=[-.2,-1]; }
+  if(hold.yumi){ const H=AR.w, N=hold.yumi===3?[H[0]-18,H[1]]:AL.w, top=[H[0]-56,H[1]-600], bot=[H[0]-34,H[1]+300], bend=hold.yumi===2?70:30;
+    const curve=[top,[H[0]+bend,H[1]-420],[H[0]+bend*.7,H[1]+170],bot];
+    if(hold.yumi===3){ln([top,bot],3,'rgba(240,232,210,.9)');} else {ln([top,N],3,'rgba(240,232,210,.9)');ln([N,bot],3,'rgba(240,232,210,.9)');}
+    ln(curve,17,INK);ln(curve,11,'#4a1f1a');ln(curve.map(q=>[q[0]-3,q[1]]),3,'rgba(255,214,170,.55)');
+    for(const y of [-560,-320,-80,150,260]){const q=[H[0]-56+(y+600)/900*22+ (Math.abs(y-(-150))<200?bend*.7:bend*.45),H[1]+y];ln([[q[0]-8,q[1]],[q[0]+8,q[1]]],5,'#d9c9a0');}
+    if(hold.yumi!==3){ const q=D(N,H),T=[H[0]+q[0]*120,H[1]+q[1]*120]; ln([N,T],15,INK);ln([N,T],9,'#c8a46c');
+      part(poly([[T[0],T[1]-11],[T[0]+30*q[0],T[1]+30*q[1]],[T[0],T[1]+11]]),'#9aa3ab',{s:.2,ink:2.5});
+      for(const sg of [-1,1]) part(poly([[N[0]+q[0]*8,N[1]+q[1]*8],[N[0]+q[0]*70,N[1]+q[1]*70+sg*4],[N[0]+q[0]*62,N[1]+q[1]*62+sg*22],[N[0]+q[0]*12,N[1]+q[1]*12+sg*16]]),'#eae3d2',{s:.2,ink:2.2}); } }
   if(hold.front) hand(AL,hl==='open'?'open':'fist');
   hand(AR,hr==='open'?'open':hr==='point'?'point':'fist');
   g.restore();

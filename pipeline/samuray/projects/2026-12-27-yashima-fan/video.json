@@ -1,0 +1,1126 @@
+{
+ "title": "The Arrow That Silenced Two Armies",
+ "voice": "am_onyx",
+ "speed": 1.08,
+ "bpm": 92,
+ "music": 0.8,
+ "tail": 0.7,
+ "lines": [
+  {
+   "text": "At sunset, two armies stopped their war to watch one young man shoot at a fan.",
+   "shots": [
+    {
+     "set": "shore",
+     "time": "dusk",
+     "cam": "crash",
+     "trans": "slash",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "talk": true,
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5,
+       "pos": [
+        -0.3,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "on": "armies",
+     "set": "bay",
+     "cam": {
+      "from": [
+       0,
+       6,
+       14
+      ],
+      "to": [
+       0,
+       4.8,
+       10
+      ],
+      "look": [
+       0,
+       1,
+       -20
+      ]
+     },
+     "focus": [
+      0,
+      1,
+      -8
+     ],
+     "props": [
+      {
+       "type": "fanboat",
+       "pos": [
+        0,
+        0,
+        -8
+       ],
+       "scale": 1.3,
+       "rock": 0.6
+      }
+     ]
+    },
+    {
+     "on": "fan",
+     "set": "open",
+     "cam": "object",
+     "focus": [
+      0,
+      2.1,
+      0
+     ],
+     "props": [
+      {
+       "type": "fan",
+       "pos": [
+        0,
+        2,
+        0
+       ],
+       "scale": 0.75,
+       "rock": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Yashima, 1185. The Taira clan had fled the beach to their ships.",
+   "shots": [
+    {
+     "set": "bay",
+     "cam": {
+      "from": [
+       -3,
+       1.2,
+       6
+      ],
+      "to": [
+       2,
+       1.4,
+       4
+      ],
+      "look": [
+       0,
+       2,
+       -24
+      ]
+     },
+     "focus": [
+      0,
+      2,
+      -24
+     ],
+     "labels": [
+      {
+       "text": "YASHIMA, 1185",
+       "y": 0.2,
+       "at": 0.15
+      }
+     ]
+    },
+    {
+     "on": "fled",
+     "set": "deck",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.5,
+      -1
+     ],
+     "actors": [
+      {
+       "cast": "taira",
+       "pos": [
+        -0.85,
+        -1
+       ],
+       "mood": "smug",
+       "pose": "cross"
+      },
+      {
+       "cast": "taira",
+       "pos": [
+        0.95,
+        -1.6
+       ],
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "From a small boat, a woman raised a red fan with a golden sun, on a pole.",
+   "shots": [
+    {
+     "set": "open",
+     "cam": {
+      "from": [
+       -0.4,
+       1.9,
+       7.4
+      ],
+      "to": [
+       0.2,
+       1.9,
+       6.6
+      ],
+      "look": [
+       0.6,
+       2.0,
+       0
+      ]
+     },
+     "focus": [
+      0.6,
+      2,
+      0
+     ],
+     "props": [
+      {
+       "type": "fanboat",
+       "pos": [
+        0.1,
+        0,
+        0
+       ],
+       "rock": 0.4
+      }
+     ],
+     "actors": [
+      {
+       "cast": "lady",
+       "pos": [
+        0.9,
+        0.05
+       ],
+       "y": 0.15,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5
+      }
+     ]
+    },
+    {
+     "on": "red",
+     "set": "bay",
+     "cam": "object",
+     "focus": [
+      0,
+      2.1,
+      0
+     ],
+     "dof": false,
+     "props": [
+      {
+       "type": "fan",
+       "pos": [
+        0,
+        2,
+        0
+       ],
+       "scale": 0.8,
+       "rock": 0.3
+      }
+     ],
+     "labels": [
+      {
+       "text": "RED FAN, GOLD SUN",
+       "y": 0.16,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "It was a dare. General Yoshitsune called his archer, Nasu no Yoichi.",
+   "shots": [
+    {
+     "set": "shore",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "yoshitsune",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.45
+      }
+     ],
+     "labels": [
+      {
+       "text": "YOSHITSUNE",
+       "y": 0.14,
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "on": "archer",
+     "set": "shore",
+     "cam": "low",
+     "trans": "slash",
+     "focus": [
+      0.2,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "yoichi",
+       "pos": [
+        -0.2,
+        0
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "nock",
+       "poseAt": 0.3
+      }
+     ],
+     "labels": [
+      {
+       "text": "NASU NO YOICHI",
+       "y": 0.13,
+       "at": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The fan sat beyond easy bowshot. He rode his horse into the sea.",
+   "shots": [
+    {
+     "set": "shore",
+     "cam": {
+      "from": [
+       0,
+       14,
+       7
+      ],
+      "to": [
+       0,
+       13,
+       5.5
+      ],
+      "look": [
+       0,
+       0,
+       -8
+      ]
+     },
+     "focus": [
+      0,
+      0,
+      -7
+     ],
+     "props": [
+      {
+       "type": "fanboat",
+       "pos": [
+        0,
+        0,
+        -13
+       ],
+       "scale": 1.2,
+       "rock": 0.5
+      }
+     ],
+     "actors": [
+      {
+       "cast": "yoichi",
+       "pos": [
+        0,
+        1.2
+       ],
+       "mood": "calm",
+       "pose": "nock"
+      }
+     ],
+     "labels": [
+      {
+       "text": "BEYOND BOWSHOT",
+       "y": 0.3,
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "on": "rode",
+     "set": "open",
+     "cam": {
+      "from": [
+       -0.5,
+       1.3,
+       7
+      ],
+      "to": [
+       0.3,
+       1.4,
+       6
+      ],
+      "look": [
+       0,
+       1.4,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "shake": 0.04,
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        -1.2,
+        -0.84,
+        0
+       ],
+       "posTo": [
+        0.3,
+        -0.84,
+        0
+       ],
+       "wl": 0.73,
+       "walk": 1,
+       "scale": 1.15
+      }
+     ],
+     "actors": [
+      {
+       "cast": "yoichi",
+       "pos": [
+        -1.2,
+        0
+       ],
+       "y": -0.13,
+       "mood": "fierce",
+       "pose": "idle",
+       "posTo": [
+        0.3,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A north wind blew hard. Waves rocked his horse, the boat, and the fan.",
+   "shots": [
+    {
+     "set": "open",
+     "cam": "orbit",
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "shake": 0.06,
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        0,
+        -0.84,
+        0
+       ],
+       "wl": 0.73,
+       "walk": 0.6,
+       "scale": 1.15
+      }
+     ],
+     "actors": [
+      {
+       "cast": "yoichi",
+       "pos": [
+        0,
+        0
+       ],
+       "y": -0.13,
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "nock",
+       "poseAt": 0.4
+      }
+     ]
+    },
+    {
+     "on": "boat",
+     "set": "open",
+     "cam": {
+      "from": [
+       3,
+       1.4,
+       6.5
+      ],
+      "to": [
+       2.2,
+       1.6,
+       5.6
+      ],
+      "look": [
+       0.6,
+       1.6,
+       0
+      ]
+     },
+     "focus": [
+      0.6,
+      1.6,
+      0
+     ],
+     "props": [
+      {
+       "type": "fanboat",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rock": 2.6
+      }
+     ],
+     "actors": [
+      {
+       "cast": "lady",
+       "pos": [
+        0.9,
+        0.05
+       ],
+       "y": 0.15,
+       "mood": "doubt",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "on": "fan",
+     "set": "bay",
+     "cam": "close",
+     "focus": [
+      0,
+      1.85,
+      0
+     ],
+     "props": [
+      {
+       "type": "fan",
+       "pos": [
+        0,
+        2,
+        0
+       ],
+       "scale": 0.55,
+       "rock": 2.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The old chronicle says he closed his eyes and prayed to Hachiman, god of war.",
+   "shots": [
+    {
+     "set": "shore",
+     "time": "dusk",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "talk": true,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "scroll",
+       "poseAt": 0.25,
+       "pos": [
+        0,
+        0
+       ]
+      }
+     ]
+    },
+    {
+     "on": "closed",
+     "set": "open",
+     "cam": "close",
+     "dof": true,
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        0,
+        -0.84,
+        0
+       ],
+       "wl": 0.73,
+       "walk": 0,
+       "scale": 1.15
+      }
+     ],
+     "actors": [
+      {
+       "cast": "yoichi",
+       "pos": [
+        0,
+        0
+       ],
+       "y": -0.13,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "bow",
+       "poseAt": 0.25
+      }
+     ],
+     "labels": [
+      {
+       "text": "HACHIMAN",
+       "y": 0.14,
+       "at": 0.55
+      }
+     ],
+     "focus": [
+      0,
+      1.55,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "When he opened them, the wind had eased a little.",
+   "shots": [
+    {
+     "set": "open",
+     "cam": {
+      "from": [
+       -2,
+       0.8,
+       5
+      ],
+      "to": [
+       -1.2,
+       0.9,
+       4
+      ],
+      "look": [
+       0,
+       1.5,
+       -6
+      ]
+     },
+     "focus": [
+      0,
+      1.5,
+      -6
+     ],
+     "props": [
+      {
+       "type": "fanboat",
+       "pos": [
+        0,
+        0,
+        -6
+       ],
+       "rock": 0.25
+      }
+     ]
+    },
+    {
+     "on": "eased",
+     "set": "open",
+     "cam": {
+      "from": [
+       1.2,
+       1.2,
+       4.6
+      ],
+      "to": [
+       0.9,
+       1.25,
+       4.0
+      ],
+      "look": [
+       0.2,
+       1.75,
+       0
+      ]
+     },
+     "focus": [
+      0.2,
+      1.75,
+      0
+     ],
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        -0.2,
+        -0.84,
+        0
+       ],
+       "wl": 0.73,
+       "walk": 0,
+       "scale": 1.15
+      }
+     ],
+     "actors": [
+      {
+       "cast": "yoichi",
+       "pos": [
+        -0.2,
+        0
+       ],
+       "y": -0.13,
+       "mood": "fierce",
+       "pose": "nock",
+       "poseTo": "draw",
+       "poseAt": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He drew. He loosed.",
+   "shots": [
+    {
+     "set": "open",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.8,
+      0
+     ],
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        -0.3,
+        -0.84,
+        0
+       ],
+       "wl": 0.73,
+       "walk": 0,
+       "scale": 1.15
+      }
+     ],
+     "actors": [
+      {
+       "cast": "yoichi",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "y": -0.13,
+       "mood": "fierce",
+       "pose": "draw"
+      }
+     ]
+    },
+    {
+     "on": "loosed",
+     "set": "open",
+     "trans": "flash",
+     "cam": {
+      "from": [
+       0,
+       2.15,
+       5.5
+      ],
+      "to": [
+       0.2,
+       2.1,
+       5.0
+      ],
+      "look": [
+       0,
+       2,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      2,
+      0
+     ],
+     "props": [
+      {
+       "type": "arrow",
+       "pos": [
+        0,
+        2,
+        0
+       ],
+       "len": 9,
+       "arc": 0.25,
+       "big": 0.5
+      }
+     ]
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "The arrow struck by the rivet. The fan leapt up, tumbled in the wind, and fell into the sea.",
+   "shots": [
+    {
+     "set": "bay",
+     "cam": "object",
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "shake": 0.12,
+     "props": [
+      {
+       "type": "fan",
+       "pos": [
+        0,
+        2,
+        0
+       ],
+       "scale": 0.6,
+       "rock": 0.3,
+       "hit": true,
+       "hitAt": 0.45
+      }
+     ]
+    },
+    {
+     "on": "leapt",
+     "set": "open",
+     "cam": {
+      "from": [
+       0,
+       1.0,
+       4.2
+      ],
+      "to": [
+       0,
+       1.2,
+       3.6
+      ],
+      "look": [
+       0,
+       2.6,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      2.6,
+      0
+     ],
+     "props": [
+      {
+       "type": "fanfall",
+       "pos": [
+        0,
+        2.2,
+        0
+       ],
+       "scale": 0.7
+      }
+     ]
+    },
+    {
+     "on": "fell",
+     "set": "open",
+     "cam": {
+      "from": [
+       0,
+       1.6,
+       4.2
+      ],
+      "to": [
+       0,
+       1.3,
+       3.6
+      ],
+      "look": [
+       0.3,
+       0.9,
+       0
+      ]
+     },
+     "focus": [
+      0.3,
+      0.9,
+      0
+     ],
+     "props": [
+      {
+       "type": "fanfall",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "scale": 0.6,
+       "fall": true
+      },
+      {
+       "type": "splash",
+       "pos": [
+        0.4,
+        0,
+        0
+       ],
+       "at": 0.75
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "On the ships, the Taira beat their gunwales. On the shore, the Minamoto rattled their quivers.",
+   "shots": [
+    {
+     "set": "deck",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.5,
+      -1
+     ],
+     "actors": [
+      {
+       "cast": "taira",
+       "pos": [
+        -0.85,
+        -1
+       ],
+       "mood": "laugh",
+       "pose": "fist"
+      },
+      {
+       "cast": "taira",
+       "pos": [
+        0.95,
+        -1.6
+       ],
+       "mood": "shocked",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "on": "shore",
+     "set": "shore",
+     "trans": "slash",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "props": [
+      {
+       "type": "quivers",
+       "pos": [
+        0,
+        0,
+        -1.2
+       ],
+       "n": 5
+      }
+     ],
+     "actors": [
+      {
+       "cast": "genji",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "mood": "laugh",
+       "pose": "fist"
+      },
+      {
+       "cast": "genji",
+       "pos": [
+        0.95,
+        -0.4
+       ],
+       "mood": "laugh",
+       "pose": "shrug",
+       "flip": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The chronicles say his reward was land in five provinces.",
+   "shots": [
+    {
+     "set": "shore",
+     "time": "night",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "fx": "embers",
+     "actors": [
+      {
+       "cast": "yoshitsune",
+       "pos": [
+        -0.85,
+        -0.3
+       ],
+       "mood": "smug",
+       "pose": "present"
+      },
+      {
+       "cast": "yoichi",
+       "pos": [
+        0.95,
+        0
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "bow",
+       "poseAt": 0.3,
+       "flip": true
+      }
+     ],
+     "labels": [
+      {
+       "text": "LAND IN FIVE PROVINCES",
+       "y": 0.13,
+       "at": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One arrow. Two armies. For one breath at sunset, the war stopped.",
+   "shots": [
+    {
+     "set": "open",
+     "cam": "object",
+     "focus": [
+      0,
+      2,
+      0
+     ],
+     "props": [
+      {
+       "type": "arrow",
+       "pos": [
+        0,
+        2,
+        0
+       ],
+       "len": 1.6,
+       "big": 0.6
+      }
+     ]
+    },
+    {
+     "on": "two",
+     "set": "bay",
+     "cam": {
+      "from": [
+       0,
+       5,
+       12
+      ],
+      "to": [
+       0,
+       4.4,
+       10
+      ],
+      "look": [
+       0,
+       1,
+       -20
+      ]
+     },
+     "focus": [
+      0,
+      1,
+      -20
+     ],
+     "props": [
+      {
+       "type": "fanboat",
+       "pos": [
+        0,
+        0,
+        -8
+       ],
+       "scale": 1.3,
+       "rock": 0.3
+      }
+     ]
+    },
+    {
+     "on": "for",
+     "set": "shore",
+     "cam": "low",
+     "trans": "slash",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "talk": true,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "cross",
+       "poseAt": 0.5,
+       "pos": [
+        0,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
