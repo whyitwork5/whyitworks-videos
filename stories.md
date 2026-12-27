@@ -7,9 +7,9 @@ Add new stories at the bottom. Don't reuse a finished one. The notes are leads t
 - [x] The Duel Won With a Boat Oar (2026-12-24) — YouTube: not published (Buffer daily posting limit; post 6b2d5d7717c09749fe0eecd8 kept in error state, retry tomorrow) — TikTok: https://tiktok.com/@whyitwork5/video/7722931788112301345
 - [x] The African Warrior Who Served Nobunaga (2026-12-25) — https://www.youtube.com/watch?v=v8i0fq0f860 — TikTok: https://tiktok.com/@whyitwork5/video/7723305185446989089
 - [x] The Straw Army That Fooled an Empire (2026-12-26) — https://www.youtube.com/watch?v=eSS0WCv6mWw — TikTok: https://tiktok.com/@whyitwork5/video/7723674859108076839
+- [x] The Arrow That Silenced Two Armies (2026-12-27) — https://www.youtube.com/watch?v=agD22zshE0s — TikTok: https://tiktok.com/@whyitwork5/video/7724044620581047591
 
 ## Queue
-- [ ] The Shot That Silenced Two Armies (Nasu no Yoichi, the fan at Yashima, 1185)
 - [ ] He Won a Duel Without Drawing His Sword (Tsukahara Bokuden, the boat, legend)
 - [ ] 3,000 Men Against 25,000 in a Storm (Okehazama, 1560; army sizes are disputed)
 - [ ] The Woman Worth a Thousand Warriors (Tomoe Gozen, Tale of the Heike)
