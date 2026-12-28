@@ -8,9 +8,9 @@ Add new stories at the bottom. Don't reuse a finished one. The notes are leads t
 - [x] The African Warrior Who Served Nobunaga (2026-12-25) — https://www.youtube.com/watch?v=v8i0fq0f860 — TikTok: https://tiktok.com/@whyitwork5/video/7723305185446989089
 - [x] The Straw Army That Fooled an Empire (2026-12-26) — https://www.youtube.com/watch?v=eSS0WCv6mWw — TikTok: https://tiktok.com/@whyitwork5/video/7723674859108076839
 - [x] The Arrow That Silenced Two Armies (2026-12-27) — https://www.youtube.com/watch?v=agD22zshE0s — TikTok: https://tiktok.com/@whyitwork5/video/7724044620581047591
+- [x] He Won a Duel Without Drawing His Sword (2026-12-28) — https://www.youtube.com/watch?v=1KJxTEy_zpY — TikTok: https://tiktok.com/@whyitwork5/video/7724414491932331297
 
 ## Queue
-- [ ] He Won a Duel Without Drawing His Sword (Tsukahara Bokuden, the boat, legend)
 - [ ] 3,000 Men Against 25,000 in a Storm (Okehazama, 1560; army sizes are disputed)
 - [ ] The Woman Worth a Thousand Warriors (Tomoe Gozen, Tale of the Heike)
 - [ ] They Rode Horses Down a Cliff (Yoshitsune at Ichi-no-Tani, 1184)
