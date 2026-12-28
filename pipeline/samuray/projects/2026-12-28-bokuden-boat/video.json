@@ -1,0 +1,1493 @@
+{
+ "title": "He Won a Duel Without Drawing His Sword",
+ "voice": "am_onyx",
+ "speed": 1.08,
+ "bpm": 92,
+ "music": 0.8,
+ "tail": 0.7,
+ "lines": [
+  {
+   "text": "A young swordsman challenged a master to a duel, and lost without a single blow.",
+   "shots": [
+    {
+     "set": "shore",
+     "time": "dusk",
+     "cam": "crash",
+     "trans": "slash",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "fx": "petals",
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "talk": true,
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5
+      }
+     ]
+    },
+    {
+     "on": "duel",
+     "set": "lake",
+     "time": "day",
+     "cam": {
+      "from": [
+       -1.6,
+       1.8,
+       6.2
+      ],
+      "to": [
+       -0.8,
+       1.9,
+       5.4
+      ],
+      "look": [
+       0.6,
+       1.4,
+       0
+      ]
+     },
+     "focus": [
+      0.6,
+      1.4,
+      0
+     ],
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rock": 0.6
+      }
+     ],
+     "actors": [
+      {
+       "cast": "challenger",
+       "pos": [
+        1.3,
+        0
+       ],
+       "y": 0.17,
+       "mood": "fierce",
+       "pose": "guard",
+       "flip": true
+      },
+      {
+       "cast": "bokuden",
+       "pos": [
+        -0.35,
+        0.1
+       ],
+       "y": 0.17,
+       "mood": "calm",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "on": "lost",
+     "set": "lake",
+     "time": "day",
+     "cam": {
+      "from": [
+       2.5,
+       3.4,
+       7
+      ],
+      "to": [
+       2.0,
+       3.0,
+       6
+      ],
+      "look": [
+       0,
+       0.8,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      1.2,
+      0
+     ],
+     "props": [
+      {
+       "type": "islet",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "challenger",
+       "pos": [
+        0.2,
+        0
+       ],
+       "y": 0.42,
+       "mood": "shocked",
+       "pose": "guard",
+       "poseTo": "shrug",
+       "poseAt": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The master was Tsukahara Bokuden, born in 1489 near the great shrine of Kashima.",
+   "shots": [
+    {
+     "set": "shrine",
+     "time": "day",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "bokuden",
+       "pos": [
+        0,
+        0.5
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "bow",
+       "poseAt": 0.5
+      }
+     ],
+     "labels": [
+      {
+       "text": "TSUKAHARA BOKUDEN",
+       "y": 0.16,
+       "at": 0.25,
+       "size": 58
+      }
+     ]
+    },
+    {
+     "on": "1489",
+     "set": "shrine",
+     "time": "day",
+     "cam": {
+      "from": [
+       0.6,
+       0.4,
+       6
+      ],
+      "to": [
+       0.4,
+       0.6,
+       4.5
+      ],
+      "look": [
+       0,
+       3.6,
+       -5
+      ]
+     },
+     "focus": [
+      0,
+      3,
+      -5
+     ],
+     "labels": [
+      {
+       "text": "KASHIMA, 1489",
+       "y": 0.5,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Legend says he survived nineteen duels and thirty-seven battles.",
+   "shots": [
+    {
+     "set": "dojo",
+     "time": "day",
+     "cam": "wide",
+     "trans": "flash",
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "bokuden",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "slash",
+       "poseAt": 0.5,
+       "wood": true
+      },
+      {
+       "cast": "rival",
+       "pos": [
+        0.95,
+        -0.2
+       ],
+       "flip": true,
+       "mood": "shocked",
+       "pose": "guard",
+       "wood": true
+      }
+     ],
+     "labels": [
+      {
+       "text": "19 DUELS",
+       "y": 0.16,
+       "at": 0.45
+      }
+     ]
+    },
+    {
+     "at": 0.55,
+     "set": "field",
+     "time": "fire",
+     "cam": "low",
+     "fx": "embers",
+     "shake": 0.08,
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "bokuden",
+       "pos": [
+        0,
+        0.3
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "raise",
+       "poseAt": 0.3
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        -1.3,
+        -1.5
+       ]
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        1.4,
+        -1.8
+       ],
+       "flip": true
+      }
+     ],
+     "labels": [
+      {
+       "text": "37 BATTLES",
+       "y": 0.16,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "One day, the story goes, he crossed Lake Biwa on a crowded ferry.",
+   "shots": [
+    {
+     "set": "lake",
+     "time": "day",
+     "cam": {
+      "from": [
+       -8,
+       9,
+       16
+      ],
+      "to": [
+       -5,
+       7.5,
+       13
+      ],
+      "look": [
+       0,
+       0,
+       -2
+      ]
+     },
+     "focus": [
+      0,
+      0,
+      -2
+     ],
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        -2,
+        0,
+        -2
+       ],
+       "posTo": [
+        1.5,
+        0,
+        -2
+       ],
+       "rock": 0.5
+      },
+      {
+       "type": "ripple",
+       "pos": [
+        -4.5,
+        0,
+        -2
+       ],
+       "scale": 0.6
+      }
+     ],
+     "labels": [
+      {
+       "text": "LAKE BIWA",
+       "y": 0.2,
+       "at": 0.4
+      }
+     ]
+    },
+    {
+     "on": "crowded",
+     "set": "lake",
+     "time": "day",
+     "cam": {
+      "from": [
+       0.3,
+       2.5,
+       8.6
+      ],
+      "to": [
+       0.1,
+       2.4,
+       7.8
+      ],
+      "look": [
+       0,
+       1.3,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        0.6,
+        0,
+        0
+       ],
+       "rock": 0.8
+      }
+     ],
+     "actors": [
+      {
+       "cast": "ferryman",
+       "pos": [
+        -1.9,
+        -0.3
+       ],
+       "y": 0.17,
+       "pose": "idle"
+      },
+      {
+       "cast": "villager",
+       "pos": [
+        -0.8,
+        0.25
+       ],
+       "y": 0.17,
+       "mood": "calm"
+      },
+      {
+       "cast": "monk",
+       "pos": [
+        0.3,
+        -0.25
+       ],
+       "y": 0.17,
+       "mood": "calm",
+       "flip": true
+      },
+      {
+       "cast": "bokuden",
+       "pos": [
+        1.35,
+        0.2
+       ],
+       "y": 0.17,
+       "mood": "calm",
+       "pose": "idle",
+       "flip": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A brash young swordsman began to boast, then asked Bokuden his style.",
+   "shots": [
+    {
+     "set": "lake",
+     "time": "day",
+     "cam": "close",
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rock": 0.8
+      }
+     ],
+     "actors": [
+      {
+       "cast": "challenger",
+       "pos": [
+        0,
+        0
+       ],
+       "y": 0.17,
+       "mood": "smug",
+       "pose": "idle",
+       "poseTo": "fist",
+       "poseAt": 0.35
+      }
+     ]
+    },
+    {
+     "on": "asked",
+     "set": "lake",
+     "time": "day",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        0.5,
+        0,
+        0
+       ],
+       "rock": 0.8
+      }
+     ],
+     "actors": [
+      {
+       "cast": "challenger",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "y": 0.17,
+       "mood": "smug",
+       "pose": "point"
+      },
+      {
+       "cast": "bokuden",
+       "pos": [
+        0.95,
+        0
+       ],
+       "y": 0.17,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "think",
+       "poseAt": 0.4,
+       "flip": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Bokuden said he followed the school of no sword.",
+   "pause": 0.2,
+   "shots": [
+    {
+     "set": "lake",
+     "time": "day",
+     "cam": "close",
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rock": 0.6
+      }
+     ],
+     "actors": [
+      {
+       "cast": "bokuden",
+       "pos": [
+        0,
+        0
+       ],
+       "y": 0.17,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "present",
+       "poseAt": 0.5
+      }
+     ],
+     "labels": [
+      {
+       "text": "THE SCHOOL OF NO SWORD",
+       "y": 0.15,
+       "at": 0.5,
+       "size": 56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The young man laughed, and demanded a duel, right there on the boat.",
+   "shots": [
+    {
+     "set": "lake",
+     "time": "day",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.8,
+      0
+     ],
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rock": 0.8
+      }
+     ],
+     "actors": [
+      {
+       "cast": "challenger",
+       "pos": [
+        0,
+        0
+       ],
+       "y": 0.17,
+       "mood": "laugh",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "on": "demanded",
+     "set": "lake",
+     "time": "day",
+     "cam": {
+      "from": [
+       -2.8,
+       1.6,
+       5
+      ],
+      "to": [
+       -2.2,
+       1.7,
+       4.4
+      ],
+      "look": [
+       0.3,
+       1.4,
+       0
+      ]
+     },
+     "focus": [
+      0.3,
+      1.4,
+      0
+     ],
+     "shake": 0.06,
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rock": 1.4
+      }
+     ],
+     "actors": [
+      {
+       "cast": "monk",
+       "pos": [
+        -1.4,
+        -0.3
+       ],
+       "y": 0.17,
+       "mood": "shocked"
+      },
+      {
+       "cast": "challenger",
+       "pos": [
+        0.1,
+        0.1
+       ],
+       "y": 0.17,
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "raise",
+       "poseAt": 0.4
+      },
+      {
+       "cast": "villager",
+       "pos": [
+        1.5,
+        -0.3
+       ],
+       "y": 0.17,
+       "mood": "shocked",
+       "flip": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Bokuden agreed, but asked to fight on a small island, away from the passengers.",
+   "shots": [
+    {
+     "set": "lake",
+     "time": "day",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        0.3,
+        0,
+        0
+       ],
+       "rock": 0.6
+      }
+     ],
+     "actors": [
+      {
+       "cast": "bokuden",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "y": 0.17,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.45
+      }
+     ]
+    },
+    {
+     "on": "island",
+     "set": "lake",
+     "time": "day",
+     "cam": {
+      "from": [
+       -1,
+       1.6,
+       9
+      ],
+      "to": [
+       -0.5,
+       1.5,
+       7.5
+      ],
+      "look": [
+       0,
+       0.6,
+       -2
+      ]
+     },
+     "focus": [
+      0,
+      0.6,
+      -2
+     ],
+     "dof": false,
+     "props": [
+      {
+       "type": "islet",
+       "pos": [
+        0.3,
+        0,
+        -2
+       ],
+       "seed": 7
+      }
+     ],
+     "fx": "dust"
+    },
+    {
+     "on": "passengers",
+     "set": "lake",
+     "time": "day",
+     "cam": {
+      "from": [
+       2.6,
+       2.4,
+       5.6
+      ],
+      "to": [
+       2.2,
+       2.2,
+       4.8
+      ],
+      "look": [
+       -0.4,
+       1.2,
+       0
+      ]
+     },
+     "focus": [
+      -0.4,
+      1.2,
+      0
+     ],
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rock": 0.6
+      }
+     ],
+     "actors": [
+      {
+       "cast": "villager",
+       "pos": [
+        -1.7,
+        -0.2
+       ],
+       "y": 0.17,
+       "mood": "sad"
+      },
+      {
+       "cast": "monk",
+       "pos": [
+        -0.6,
+        0.2
+       ],
+       "y": 0.17,
+       "mood": "doubt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The ferry drifted close. The challenger leapt onto the rocks and drew his sword.",
+   "shots": [
+    {
+     "set": "lake",
+     "time": "day",
+     "cam": {
+      "from": [
+       0,
+       6,
+       12
+      ],
+      "to": [
+       0,
+       5,
+       10
+      ],
+      "look": [
+       0,
+       0.6,
+       -1
+      ]
+     },
+     "focus": [
+      0,
+      0.6,
+      -1
+     ],
+     "props": [
+      {
+       "type": "islet",
+       "pos": [
+        2.5,
+        0,
+        -1.5
+       ]
+      },
+      {
+       "type": "ferry",
+       "pos": [
+        -5,
+        0,
+        -0.5
+       ],
+       "posTo": [
+        -1.6,
+        0,
+        -0.3
+       ],
+       "rock": 0.4
+      }
+     ]
+    },
+    {
+     "on": "leapt",
+     "set": "lake",
+     "time": "day",
+     "cam": "wide",
+     "trans": "slash",
+     "focus": [
+      0.3,
+      1.6,
+      0
+     ],
+     "dof": false,
+     "props": [
+      {
+       "type": "islet",
+       "pos": [
+        0.6,
+        0,
+        0
+       ],
+       "pine": false
+      }
+     ],
+     "actors": [
+      {
+       "cast": "challenger",
+       "pos": [
+        -0.6,
+        0.2
+       ],
+       "posTo": [
+        0.5,
+        0.2
+       ],
+       "y": 0.42,
+       "enter": "jump",
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "guard",
+       "poseAt": 0.55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Bokuden grabbed an oar. One push. The ferry slid away from the island.",
+   "pause": 0.4,
+   "shots": [
+    {
+     "set": "lake",
+     "time": "day",
+     "cam": "close",
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "rock": 0.5
+      }
+     ],
+     "actors": [
+      {
+       "cast": "bokuden",
+       "pos": [
+        0,
+        0
+       ],
+       "y": 0.17,
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "present",
+       "poseAt": 0.4
+      }
+     ]
+    },
+    {
+     "on": "push",
+     "set": "lake",
+     "time": "day",
+     "cam": {
+      "from": [
+       1.0,
+       1.9,
+       8.2
+      ],
+      "to": [
+       0.8,
+       1.8,
+       7.4
+      ],
+      "look": [
+       1.0,
+       1.0,
+       0
+      ]
+     },
+     "focus": [
+      1.0,
+      1.0,
+      0
+     ],
+     "shake": 0.12,
+     "trans": "flash",
+     "dof": false,
+     "props": [
+      {
+       "type": "islet",
+       "pos": [
+        2.9,
+        0,
+        0
+       ],
+       "pine": false,
+       "seed": 11
+      },
+      {
+       "type": "ferry",
+       "pos": [
+        -2.0,
+        0,
+        0
+       ],
+       "posTo": [
+        -2.6,
+        0,
+        0
+       ],
+       "rock": 0.4
+      },
+      {
+       "type": "oar",
+       "pos": [
+        2.0,
+        0.3,
+        0.35
+       ],
+       "scale": 0.6,
+       "lean": 0.95,
+       "push": true
+      },
+      {
+       "type": "ripple",
+       "pos": [
+        1.3,
+        0,
+        0.5
+       ],
+       "scale": 0.4
+      }
+     ],
+     "actors": [
+      {
+       "cast": "bokuden",
+       "pos": [
+        0.5,
+        0.2
+       ],
+       "posTo": [
+        -0.1,
+        0.2
+       ],
+       "y": 0.17,
+       "mood": "fierce",
+       "pose": "present"
+      }
+     ]
+    },
+    {
+     "on": "slid",
+     "set": "lake",
+     "time": "day",
+     "cam": {
+      "from": [
+       0.5,
+       10,
+       7
+      ],
+      "to": [
+       0.5,
+       11,
+       6
+      ],
+      "look": [
+       0,
+       0,
+       -1.5
+      ]
+     },
+     "focus": [
+      0,
+      0,
+      -1.5
+     ],
+     "props": [
+      {
+       "type": "islet",
+       "pos": [
+        1.4,
+        0,
+        -1.5
+       ],
+       "pine": false
+      },
+      {
+       "type": "ferry",
+       "pos": [
+        -3.9,
+        0,
+        -1.0
+       ],
+       "posTo": [
+        -6.5,
+        0,
+        -0.6
+       ],
+       "rock": 0.3
+      },
+      {
+       "type": "ripple",
+       "pos": [
+        -0.8,
+        0,
+        -1.2
+       ],
+       "scale": 0.7
+      }
+     ],
+     "actors": [
+      {
+       "cast": "challenger",
+       "pos": [
+        1.4,
+        -1.5
+       ],
+       "y": 0.42,
+       "mood": "shocked",
+       "pose": "guard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The challenger was left stranded, shouting across the water.",
+   "shots": [
+    {
+     "set": "lake",
+     "time": "dusk",
+     "cam": "low",
+     "focus": [
+      0,
+      1.7,
+      0
+     ],
+     "dof": false,
+     "props": [
+      {
+       "type": "islet",
+       "pos": [
+        0.2,
+        0,
+        0
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "challenger",
+       "pos": [
+        0,
+        0.2
+       ],
+       "y": 0.42,
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "fist",
+       "poseAt": 0.4
+      }
+     ]
+    },
+    {
+     "on": "shouting",
+     "set": "lake",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -1.2,
+       2.0,
+       3
+      ],
+      "to": [
+       -1.6,
+       2.1,
+       4.5
+      ],
+      "look": [
+       3,
+       0.8,
+       -9
+      ]
+     },
+     "focus": [
+      3,
+      0.8,
+      -9
+     ],
+     "dof": false,
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        -1.2,
+        0,
+        0
+       ],
+       "rock": 0.4
+      },
+      {
+       "type": "islet",
+       "pos": [
+        3.2,
+        0,
+        -9
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "bokuden",
+       "pos": [
+        -1.0,
+        0.1
+       ],
+       "y": 0.17,
+       "mood": "calm",
+       "pose": "cross"
+      },
+      {
+       "cast": "challenger",
+       "pos": [
+        3.2,
+        -9
+       ],
+       "y": 0.42,
+       "mood": "fierce",
+       "pose": "fist"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Bokuden called it his school of no sword.",
+   "shots": [
+    {
+     "set": "shore",
+     "time": "dusk",
+     "cam": "mid",
+     "trans": "slash",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "talk": true,
+       "mood": "smug",
+       "pose": "idle",
+       "poseTo": "present",
+       "poseAt": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The old chronicle Koyo Gunkan tells it. It may be more legend than fact.",
+   "shots": [
+    {
+     "set": "study",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0,
+       2.7,
+       2.6
+      ],
+      "to": [
+       0,
+       2.5,
+       2.2
+      ],
+      "look": [
+       0,
+       0.8,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      0.85,
+      0
+     ],
+     "props": [
+      {
+       "type": "plinth",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "chronicle",
+       "pos": [
+        0,
+        0.8,
+        0
+       ],
+       "scale": 0.5
+      }
+     ],
+     "labels": [
+      {
+       "text": "KOYO GUNKAN",
+       "y": 0.2,
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "on": "legend",
+     "set": "lake",
+     "time": "night",
+     "cam": {
+      "from": [
+       -3,
+       1.4,
+       7
+      ],
+      "to": [
+       -2,
+       1.5,
+       6
+      ],
+      "look": [
+       0,
+       1.2,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      1.2,
+      0
+     ],
+     "fx": "snow",
+     "props": [
+      {
+       "type": "islet",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "challenger",
+       "pos": [
+        0.2,
+        0
+       ],
+       "y": 0.42,
+       "mood": "sad",
+       "pose": "idle"
+      }
+     ],
+     "labels": [
+      {
+       "text": "LEGEND",
+       "y": 0.18,
+       "at": 0.3,
+       "color": "#d0312d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The best blow is the one you never have to strike.",
+   "shots": [
+    {
+     "set": "shore",
+     "time": "dusk",
+     "cam": "low",
+     "focus": [
+      0,
+      1.7,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        0,
+        0
+       ],
+       "talk": true,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "cross",
+       "poseAt": 0.5
+      }
+     ]
+    },
+    {
+     "on": "never",
+     "set": "lake",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       1,
+       3,
+       12
+      ],
+      "to": [
+       0,
+       2.6,
+       13
+      ],
+      "look": [
+       -1,
+       0.8,
+       -2
+      ]
+     },
+     "focus": [
+      -1,
+      0.8,
+      -2
+     ],
+     "trans": "slash",
+     "props": [
+      {
+       "type": "ferry",
+       "pos": [
+        0,
+        0,
+        -2
+       ],
+       "posTo": [
+        -3,
+        0,
+        -3
+       ],
+       "rock": 0.3
+      }
+     ],
+     "actors": [
+      {
+       "cast": "bokuden",
+       "pos": [
+        0.5,
+        -2
+       ],
+       "posTo": [
+        -2.5,
+        -3
+       ],
+       "y": 0.17,
+       "mood": "calm",
+       "pose": "idle",
+       "flip": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
