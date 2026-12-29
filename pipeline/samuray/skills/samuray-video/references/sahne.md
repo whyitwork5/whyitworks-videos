@@ -12,7 +12,7 @@ The first shot starts with the line. Each later one needs `"on": "word"` (cuts a
 | Key | Values |
 |---|---|
 | `set` | `dojo` courtyard, `forge`, `bamboo`, `study` (indoor, for showing objects), `castle` street with the keep, `field` battlefield |
-| `time` | `day`, `dusk` (default), `night`, `fire` |
+| `time` | `day`, `dusk` (default), `night`, `fire`, `storm` (dark grey sky, pair with `fx: rain`) |
 | `cam` | `wide`, `mid`, `close`, `low` (heroic), `top`, `orbit`, `object`, `pull`, `crash` (fast push-in), or `{"from":[x,y,z],"to":[..],"look":[..],"lookTo":[..]}` |
 | `focus` | actor index (default 0) or `[x,y,z]`; required for a shot without actors |
 | `fx` | `embers`, `petals`, `snow`, `rain`, `dust`, `sparks` |

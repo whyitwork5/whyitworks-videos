@@ -22,6 +22,7 @@ export const grass=(par,n,cols,skip,h=1,r=rng(8))=>many(par,n,BLADE,cols,()=>{le
 export const TIMES={
   day:  {sky:['#5f93bd','#dfe0d2'],cloud:'255,252,244',sun:'#ffedcc',si:3.4,sp:[-6,9,6],hemi:['#c4d8ee','#8d7a5e',1.7],fog:'#cfd3c8',tint:'#ffffff',rim:'255,240,214',back:'#dfeaff'},
   dusk: {sky:['#39406b','#e59a62'],cloud:'255,176,126',sun:'#ffb878',si:3.5,sp:[-7,5,5],hemi:['#8b8cba','#8a5b40',1.5],fog:'#c08a6c',tint:'#fff1e2',rim:'255,196,128',back:'#ffb27a'},
+  storm:{sky:['#1b2128','#56636a'],cloud:'120,130,140',sun:'#cfd8e0',si:1.7,sp:[-4,9,5],hemi:['#7a8898','#45463e',1.45],fog:'#4c575e',tint:'#d3dae0',rim:'190,206,222',back:'#a4b6c8'},
   night:{sky:['#0d1430','#3b4a78'],cloud:'120,140,190',sun:'#a8bcec',si:2.3,sp:[-5,9,5],hemi:['#6f83c0','#4b4a60',1.7],fog:'#34416a',tint:'#c3cdea',rim:'176,204,255',back:'#8fb0ff'},
   fire: {sky:['#2a1a22','#d2743c'],cloud:'90,40,36',sun:'#ff9a50',si:3.4,sp:[-5,4,5],hemi:['#a07a70','#7d4326',1.5],fog:'#9a5636',tint:'#ffe3c8',rim:'255,160,84',back:'#ff8a40'},
 };

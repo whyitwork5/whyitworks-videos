@@ -1,0 +1,1615 @@
+{
+ "title": "3,000 Men Against 25,000 in a Storm",
+ "voice": "am_onyx",
+ "speed": 1.08,
+ "bpm": 92,
+ "music": 0.8,
+ "tail": 0.7,
+ "lines": [
+  {
+   "text": "A small army charged an enemy ten times its size, hidden inside a thunderstorm.",
+   "shots": [
+    {
+     "set": "field",
+     "time": "storm",
+     "cam": "crash",
+     "trans": "slash",
+     "fx": "rain",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "talk": true,
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.45
+      }
+     ]
+    },
+    {
+     "on": "enemy",
+     "set": "valley",
+     "time": "day",
+     "cam": {
+      "from": [
+       0,
+       9,
+       14
+      ],
+      "to": [
+       0,
+       8,
+       11.5
+      ],
+      "look": [
+       0,
+       0.5,
+       -6
+      ]
+     },
+     "focus": [
+      0,
+      0.5,
+      -6
+     ],
+     "props": [
+      {
+       "type": "army",
+       "pos": [
+        0,
+        0,
+        -3
+       ],
+       "n": 260,
+       "w": 8,
+       "d": 5,
+       "colors": [
+        "#2f3640",
+        "#3a3f48",
+        "#7c2023"
+       ],
+       "flag": "#7c2023"
+      }
+     ],
+     "labels": [
+      {
+       "text": "25,000?",
+       "y": 0.2,
+       "at": 0.3,
+       "color": "#d0312d"
+      }
+     ]
+    },
+    {
+     "on": "thunderstorm",
+     "set": "hills",
+     "time": "storm",
+     "fx": "rain",
+     "cam": "low",
+     "shake": 0.08,
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "props": [
+      {
+       "type": "lightning",
+       "pos": [
+        2,
+        14,
+        -20
+       ],
+       "at": 0.25
+      }
+     ],
+     "actors": [
+      {
+       "cast": "odaman",
+       "pos": [
+        -0.9,
+        -0.6
+       ],
+       "mood": "fierce",
+       "pose": "guard"
+      },
+      {
+       "cast": "odaman",
+       "pos": [
+        0.9,
+        -1.2
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "flip": true
+      },
+      {
+       "cast": "odaman",
+       "pos": [
+        0,
+        0.2
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "raise",
+       "poseAt": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Owari province, 1560. The young lord Oda Nobunaga had only a few thousand men.",
+   "shots": [
+    {
+     "set": "study",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0,
+       3.2,
+       2.6
+      ],
+      "to": [
+       0,
+       2.9,
+       2.1
+      ],
+      "look": [
+       0,
+       0.8,
+       -0.1
+      ]
+     },
+     "focus": [
+      0,
+      0.85,
+      0
+     ],
+     "props": [
+      {
+       "type": "plinth",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "map",
+       "pos": [
+        0,
+        0.78,
+        0
+       ],
+       "scale": 0.5,
+       "push": 0
+      }
+     ],
+     "labels": [
+      {
+       "text": "OWARI, 1560",
+       "y": 0.2,
+       "at": 0.25
+      }
+     ]
+    },
+    {
+     "on": "oda",
+     "set": "castle",
+     "time": "day",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        -0.2,
+        0.3
+       ],
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "fist",
+       "poseAt": 0.5
+      }
+     ],
+     "labels": [
+      {
+       "text": "ODA NOBUNAGA",
+       "y": 0.15,
+       "at": 0.2,
+       "size": 60
+      }
+     ]
+    },
+    {
+     "on": "few",
+     "set": "field",
+     "time": "day",
+     "cam": {
+      "from": [
+       -3,
+       3.2,
+       9
+      ],
+      "to": [
+       -2.4,
+       2.8,
+       8
+      ],
+      "look": [
+       0,
+       1,
+       -2
+      ]
+     },
+     "focus": [
+      0,
+      1,
+      -2
+     ],
+     "props": [
+      {
+       "type": "army",
+       "pos": [
+        0,
+        0,
+        -1
+       ],
+       "n": 40,
+       "w": 4,
+       "d": 3,
+       "colors": [
+        "#26231f",
+        "#1b1a18",
+        "#2e2a24"
+       ],
+       "flag": "#e9e2d0"
+      }
+     ],
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        1.1,
+        1.2
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "flip": true
+      }
+     ],
+     "labels": [
+      {
+       "text": "A FEW THOUSAND",
+       "y": 0.18,
+       "at": 0.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Against him marched Imagawa Yoshimoto, with perhaps twenty-five thousand. The numbers are disputed.",
+   "shots": [
+    {
+     "set": "field",
+     "time": "dusk",
+     "cam": "low",
+     "trans": "flash",
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "props": [
+      {
+       "type": "army",
+       "pos": [
+        0,
+        0,
+        -6
+       ],
+       "n": 300,
+       "w": 16,
+       "d": 10,
+       "march": 1.5,
+       "colors": [
+        "#2f3640",
+        "#3a3f48",
+        "#7c2023"
+       ],
+       "flag": "#7c2023"
+      }
+     ],
+     "actors": [
+      {
+       "cast": "yoshimoto",
+       "pos": [
+        0,
+        0.3
+       ],
+       "mood": "smug",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5
+      }
+     ],
+     "labels": [
+      {
+       "text": "IMAGAWA YOSHIMOTO",
+       "y": 0.14,
+       "at": 0.15,
+       "size": 54
+      }
+     ]
+    },
+    {
+     "on": "perhaps",
+     "set": "field",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0,
+       14,
+       10
+      ],
+      "to": [
+       0,
+       12,
+       7
+      ],
+      "look": [
+       0,
+       0,
+       -8
+      ]
+     },
+     "focus": [
+      0,
+      0,
+      -8
+     ],
+     "props": [
+      {
+       "type": "army",
+       "pos": [
+        0,
+        0,
+        -4
+       ],
+       "n": 1100,
+       "w": 20,
+       "d": 18,
+       "march": 2.5,
+       "colors": [
+        "#2f3640",
+        "#3a3f48",
+        "#7c2023"
+       ],
+       "flag": "#7c2023"
+      }
+     ],
+     "labels": [
+      {
+       "text": "25,000?",
+       "y": 0.2,
+       "at": 0.2,
+       "size": 80,
+       "color": "#d0312d"
+      }
+     ]
+    },
+    {
+     "on": "numbers",
+     "set": "study",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0.4,
+       2.7,
+       2.3
+      ],
+      "to": [
+       0.2,
+       2.5,
+       1.9
+      ],
+      "look": [
+       0,
+       0.8,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      0.85,
+      0
+     ],
+     "props": [
+      {
+       "type": "plinth",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "map",
+       "pos": [
+        0,
+        0.78,
+        0
+       ],
+       "scale": 0.5,
+       "push": 0.9
+      }
+     ],
+     "labels": [
+      {
+       "text": "ESTIMATES VARY",
+       "y": 0.2,
+       "at": 0.25
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Imagawa's army took Oda's border forts, one by one.",
+   "shots": [
+    {
+     "set": "fortfire",
+     "time": "fire",
+     "cam": "wide",
+     "fx": "embers",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "props": [
+      {
+       "type": "blaze",
+       "pos": [
+        0,
+        0,
+        -4.2
+       ],
+       "n": 30,
+       "w": 11
+      }
+     ],
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -0.85,
+        0.4
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "raise",
+       "poseAt": 0.4
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        0.95,
+        0.1
+       ],
+       "mood": "fierce",
+       "pose": "raise",
+       "flip": true
+      }
+     ]
+    },
+    {
+     "on": "one",
+     "set": "fortfire",
+     "time": "night",
+     "cam": {
+      "from": [
+       4,
+       1.2,
+       6
+      ],
+      "to": [
+       3.4,
+       1.0,
+       5
+      ],
+      "look": [
+       -1,
+       2,
+       -5
+      ]
+     },
+     "focus": [
+      -1,
+      2,
+      -5
+     ],
+     "fx": "embers",
+     "shake": 0.05,
+     "props": [
+      {
+       "type": "blaze",
+       "pos": [
+        -2,
+        0,
+        -4.2
+       ],
+       "n": 20,
+       "w": 6
+      }
+     ],
+     "labels": [
+      {
+       "text": "ONE BY ONE",
+       "y": 0.18,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Nobunaga marched out anyway. He stopped at Atsuta Shrine to pray for victory.",
+   "shots": [
+    {
+     "set": "castle",
+     "time": "day",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        -0.5,
+        0.5
+       ],
+       "posTo": [
+        0.4,
+        1.3
+       ],
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5
+      },
+      {
+       "cast": "odaman",
+       "pos": [
+        -1.6,
+        -0.6
+       ],
+       "posTo": [
+        -0.7,
+        0.2
+       ]
+      },
+      {
+       "cast": "odaman",
+       "pos": [
+        0.9,
+        -0.8
+       ],
+       "posTo": [
+        1.7,
+        0
+       ],
+       "flip": true
+      }
+     ]
+    },
+    {
+     "on": "atsuta",
+     "set": "atsuta",
+     "time": "day",
+     "cam": {
+      "from": [
+       1,
+       1.4,
+       8
+      ],
+      "to": [
+       0.6,
+       1.6,
+       6
+      ],
+      "look": [
+       0,
+       2.6,
+       -10
+      ]
+     },
+     "focus": [
+      0,
+      2.6,
+      -10
+     ],
+     "dof": false,
+     "labels": [
+      {
+       "text": "ATSUTA SHRINE",
+       "y": 0.2,
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "on": "pray",
+     "set": "atsuta",
+     "time": "day",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "bow",
+       "poseAt": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Near the temple fort of Zenshoji, he raised many banners to look bigger.",
+   "shots": [
+    {
+     "set": "zenshoji",
+     "time": "day",
+     "cam": {
+      "from": [
+       -2,
+       0.8,
+       9
+      ],
+      "to": [
+       -1.2,
+       1.1,
+       7.5
+      ],
+      "look": [
+       0,
+       2.5,
+       -7
+      ]
+     },
+     "focus": [
+      0,
+      2.5,
+      -7
+     ],
+     "dof": false,
+     "labels": [
+      {
+       "text": "ZENSHOJI",
+       "y": 0.2,
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "on": "banners",
+     "set": "zenshoji",
+     "time": "day",
+     "cam": {
+      "from": [
+       2.4,
+       2.6,
+       9.5
+      ],
+      "to": [
+       1.8,
+       2.7,
+       8.4
+      ],
+      "look": [
+       0,
+       2.3,
+       -2
+      ]
+     },
+     "focus": [
+      0,
+      2.3,
+      -2
+     ],
+     "props": [
+      {
+       "type": "banners",
+       "pos": [
+        0,
+        0,
+        -2.2
+       ],
+       "n": 7,
+       "w": 9,
+       "rise": true
+      },
+      {
+       "type": "banners",
+       "pos": [
+        0.5,
+        0,
+        -3.4
+       ],
+       "n": 6,
+       "w": 8,
+       "seed": 9,
+       "rise": true
+      }
+     ],
+     "actors": [
+      {
+       "cast": "odaman",
+       "pos": [
+        -0.6,
+        0.6
+       ],
+       "mood": "fierce",
+       "pose": "present"
+      },
+      {
+       "cast": "nobunaga",
+       "pos": [
+        1.1,
+        1.4
+       ],
+       "mood": "smug",
+       "pose": "cross",
+       "flip": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In a narrow valley below, the Imagawa army rested in the heat, celebrating easy victories.",
+   "shots": [
+    {
+     "set": "valley",
+     "time": "day",
+     "cam": {
+      "from": [
+       0,
+       7,
+       12
+      ],
+      "to": [
+       0,
+       5.5,
+       9
+      ],
+      "look": [
+       0,
+       0.6,
+       -8
+      ]
+     },
+     "focus": [
+      0,
+      0.6,
+      -8
+     ],
+     "dof": false,
+     "fx": "dust",
+     "labels": [
+      {
+       "text": "DENGAKUHAZAMA",
+       "y": 0.2,
+       "at": 0.25,
+       "size": 56
+      }
+     ]
+    },
+    {
+     "on": "rested",
+     "set": "valley",
+     "time": "day",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.3,
+      0
+     ],
+     "props": [
+      {
+       "type": "camp",
+       "pos": [
+        0,
+        0,
+        -0.5
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -0.85,
+        0.3
+       ],
+       "mood": "laugh",
+       "pose": "shrug"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        0.95,
+        0
+       ],
+       "mood": "laugh",
+       "pose": "present",
+       "flip": true
+      }
+     ]
+    },
+    {
+     "on": "celebrating",
+     "set": "valley",
+     "time": "day",
+     "cam": "close",
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "props": [
+      {
+       "type": "camp",
+       "pos": [
+        0,
+        0,
+        -1
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "yoshimoto",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "laugh",
+       "pose": "idle",
+       "poseTo": "present",
+       "poseAt": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then the sky broke. A thunderstorm hammered the valley.",
+   "shots": [
+    {
+     "set": "valley",
+     "time": "storm",
+     "cam": {
+      "from": [
+       0,
+       4,
+       13
+      ],
+      "to": [
+       0,
+       4.4,
+       12
+      ],
+      "look": [
+       0,
+       3,
+       -8
+      ]
+     },
+     "focus": [
+      0,
+      3,
+      -8
+     ],
+     "trans": "flash",
+     "fx": "rain",
+     "dof": false,
+     "shake": 0.1,
+     "props": [
+      {
+       "type": "lightning",
+       "pos": [
+        -2,
+        16,
+        -24
+       ],
+       "at": 0.35
+      }
+     ]
+    },
+    {
+     "on": "thunderstorm",
+     "set": "valley",
+     "time": "storm",
+     "cam": "wide",
+     "fx": "rain",
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "props": [
+      {
+       "type": "camp",
+       "pos": [
+        0,
+        0,
+        -0.5
+       ],
+       "wind": true
+      },
+      {
+       "type": "lightning",
+       "pos": [
+        3,
+        15,
+        -22
+       ],
+       "at": 0.5,
+       "seed": 3
+      }
+     ],
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -0.85,
+        0.3
+       ],
+       "mood": "shocked",
+       "pose": "shrug"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        0.95,
+        0
+       ],
+       "mood": "shocked",
+       "pose": "idle",
+       "flip": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Rain hides footsteps. Rain hides banners. Rain hides an army.",
+   "shots": [
+    {
+     "set": "bamboo",
+     "time": "storm",
+     "cam": "mid",
+     "fx": "rain",
+     "trans": "slash",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "talk": true,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "think",
+       "poseAt": 0.5
+      }
+     ]
+    },
+    {
+     "on": "banners",
+     "set": "zenshoji",
+     "time": "storm",
+     "fx": "rain",
+     "cam": {
+      "from": [
+       2.5,
+       2.6,
+       5
+      ],
+      "to": [
+       1.8,
+       2.8,
+       4.2
+      ],
+      "look": [
+       0,
+       3,
+       -2
+      ]
+     },
+     "focus": [
+      0,
+      3,
+      -2
+     ],
+     "props": [
+      {
+       "type": "banners",
+       "pos": [
+        0,
+        0,
+        -2.2
+       ],
+       "n": 5,
+       "w": 6,
+       "wave": true
+      }
+     ]
+    },
+    {
+     "on": "army",
+     "set": "hills",
+     "time": "storm",
+     "fx": "rain",
+     "cam": {
+      "from": [
+       -4,
+       3,
+       9
+      ],
+      "to": [
+       -3,
+       3,
+       8
+      ],
+      "look": [
+       0,
+       0.8,
+       -3
+      ]
+     },
+     "focus": [
+      0,
+      0.8,
+      -3
+     ],
+     "props": [
+      {
+       "type": "army",
+       "pos": [
+        -3,
+        0,
+        -2
+       ],
+       "n": 60,
+       "w": 4,
+       "d": 5,
+       "side": 3,
+       "colors": [
+        "#26231f",
+        "#1b1a18",
+        "#2e2a24"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Under the storm, Nobunaga's men crept down through the wooded hills.",
+   "shots": [
+    {
+     "set": "hills",
+     "time": "storm",
+     "fx": "rain",
+     "cam": "low",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "odaman",
+       "pos": [
+        -1.2,
+        -0.8
+       ],
+       "posTo": [
+        -0.4,
+        0.2
+       ],
+       "mood": "fierce",
+       "pose": "guard"
+      },
+      {
+       "cast": "odaman",
+       "pos": [
+        0.6,
+        -1.6
+       ],
+       "posTo": [
+        1.2,
+        -0.6
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "flip": true
+      }
+     ]
+    },
+    {
+     "on": "crept",
+     "set": "hills",
+     "time": "storm",
+     "fx": "rain",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        -0.2,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "guard",
+       "poseAt": 0.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The rain eased. They charged. Straight at Yoshimoto's camp.",
+   "shots": [
+    {
+     "set": "hills",
+     "time": "storm",
+     "cam": "close",
+     "focus": [
+      0,
+      1.9,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "raise",
+       "poseAt": 0.5
+      }
+     ]
+    },
+    {
+     "on": "charged",
+     "set": "valley",
+     "time": "storm",
+     "cam": {
+      "from": [
+       0,
+       1.7,
+       8
+      ],
+      "to": [
+       0,
+       1.6,
+       7.2
+      ],
+      "look": [
+       0,
+       1.3,
+       -1
+      ]
+     },
+     "trans": "slash",
+     "shake": 0.15,
+     "focus": [
+      0,
+      1.3,
+      -1
+     ],
+     "actors": [
+      {
+       "cast": "odaman",
+       "pos": [
+        -3.2,
+        -1.2
+       ],
+       "posTo": [
+        0.4,
+        -1.6
+       ],
+       "mood": "fierce",
+       "pose": "raise"
+      },
+      {
+       "cast": "nobunaga",
+       "pos": [
+        -2.6,
+        0.4
+       ],
+       "posTo": [
+        0.9,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "raise",
+       "poseTo": "slash",
+       "poseAt": 0.6
+      },
+      {
+       "cast": "odaman",
+       "pos": [
+        -4.4,
+        -0.4
+       ],
+       "posTo": [
+        -1.0,
+        -0.6
+       ],
+       "mood": "fierce",
+       "pose": "raise"
+      }
+     ],
+     "fx": "rain"
+    },
+    {
+     "on": "straight",
+     "set": "valley",
+     "time": "storm",
+     "cam": "mid",
+     "shake": 0.08,
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "props": [
+      {
+       "type": "camp",
+       "pos": [
+        0,
+        0,
+        -1
+       ],
+       "wind": true
+      }
+     ],
+     "actors": [
+      {
+       "cast": "yoshimoto",
+       "pos": [
+        -0.2,
+        0
+       ],
+       "mood": "shocked",
+       "pose": "idle",
+       "poseTo": "guard",
+       "poseAt": 0.4
+      }
+     ]
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Yoshimoto fell that day, and his invasion collapsed.",
+   "shots": [
+    {
+     "set": "valley",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       2.2,
+       1.7,
+       5.4
+      ],
+      "to": [
+       1.8,
+       1.5,
+       4.6
+      ],
+      "look": [
+       0,
+       0.8,
+       -1.2
+      ]
+     },
+     "focus": [
+      0,
+      0.8,
+      -1.2
+     ],
+     "props": [
+      {
+       "type": "camp",
+       "pos": [
+        0,
+        0,
+        -1
+       ]
+      },
+      {
+       "type": "katana",
+       "pos": [
+        0.2,
+        0.06,
+        0.6
+       ],
+       "rot": [
+        0,
+        0.3,
+        0
+       ],
+       "scale": 0.6
+      }
+     ]
+    },
+    {
+     "on": "invasion",
+     "set": "field",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0,
+       12,
+       9
+      ],
+      "to": [
+       0,
+       13,
+       7
+      ],
+      "look": [
+       0,
+       0,
+       -8
+      ]
+     },
+     "focus": [
+      0,
+      0,
+      -8
+     ],
+     "props": [
+      {
+       "type": "army",
+       "pos": [
+        0,
+        0,
+        -6
+       ],
+       "n": 500,
+       "w": 16,
+       "d": 12,
+       "march": -6,
+       "colors": [
+        "#2f3640",
+        "#3a3f48",
+        "#7c2023"
+       ],
+       "flag": "#7c2023"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "His young vassal, the future shogun Tokugawa Ieyasu, broke free, and later allied with Nobunaga.",
+   "shots": [
+    {
+     "set": "castle",
+     "time": "dusk",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "motoyasu",
+       "pos": [
+        -0.2,
+        0.2
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "think",
+       "poseAt": 0.4
+      }
+     ],
+     "labels": [
+      {
+       "text": "TOKUGAWA IEYASU",
+       "y": 0.15,
+       "at": 0.4,
+       "size": 58
+      }
+     ]
+    },
+    {
+     "on": "broke",
+     "set": "bamboo",
+     "time": "day",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "motoyasu",
+       "pos": [
+        -1,
+        0.2
+       ],
+       "posTo": [
+        0.6,
+        0.6
+       ],
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "fist",
+       "poseAt": 0.5
+      }
+     ]
+    },
+    {
+     "on": "allied",
+     "set": "dojo",
+     "time": "day",
+     "cam": "wide",
+     "trans": "flash",
+     "focus": [
+      0,
+      1.4,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "nobunaga",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "mood": "smug",
+       "pose": "idle",
+       "poseTo": "bow",
+       "poseAt": 0.4
+      },
+      {
+       "cast": "motoyasu",
+       "pos": [
+        0.95,
+        0
+       ],
+       "mood": "calm",
+       "pose": "bow",
+       "flip": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Ten times the men. One storm. Count the weather, not the swords.",
+   "shots": [
+    {
+     "set": "field",
+     "time": "dusk",
+     "cam": "low",
+     "fx": "embers",
+     "focus": [
+      0,
+      1.7,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        0,
+        0
+       ],
+       "talk": true,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "cross",
+       "poseAt": 0.5
+      }
+     ]
+    },
+    {
+     "on": "count",
+     "set": "valley",
+     "time": "storm",
+     "fx": "rain",
+     "trans": "slash",
+     "cam": {
+      "from": [
+       0,
+       3,
+       12
+      ],
+      "to": [
+       0,
+       3.6,
+       14
+      ],
+      "look": [
+       0,
+       2.5,
+       -8
+      ]
+     },
+     "focus": [
+      0,
+      2.5,
+      -8
+     ],
+     "dof": false,
+     "props": [
+      {
+       "type": "lightning",
+       "pos": [
+        1,
+        16,
+        -24
+       ],
+       "at": 0.3,
+       "seed": 11
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
