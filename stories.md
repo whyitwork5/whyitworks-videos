@@ -10,9 +10,9 @@ Add new stories at the bottom. Don't reuse a finished one. The notes are leads t
 - [x] The Arrow That Silenced Two Armies (2026-12-27) — https://www.youtube.com/watch?v=agD22zshE0s — TikTok: https://tiktok.com/@whyitwork5/video/7724044620581047591
 - [x] He Won a Duel Without Drawing His Sword (2026-12-28) — https://www.youtube.com/watch?v=1KJxTEy_zpY — TikTok: https://tiktok.com/@whyitwork5/video/7724414491932331297
 - [x] 3,000 Men Against 25,000 in a Storm (2026-12-29) — YouTube: not published (Buffer Free plan refused automatic YouTube publishing; saved as Buffer draft 6b33f42df825697b225b53ae) — TikTok: https://tiktok.com/@whyitwork5/video/7724786232269524263
+- [x] The Woman Worth a Thousand Warriors (2026-12-30) — YouTube: not published (Buffer Free plan refused automatic YouTube publishing; saved as Buffer draft 6b3546afefeef029ca2e4aa4) — TikTok: https://tiktok.com/@whyitwork5/video/7725158412610293031
 
 ## Queue
-- [ ] The Woman Worth a Thousand Warriors (Tomoe Gozen, Tale of the Heike)
 - [ ] They Rode Horses Down a Cliff (Yoshitsune at Ichi-no-Tani, 1184)
 - [ ] The Enemy Who Sent Salt (Uesugi Kenshin and Takeda Shingen, legend)
 - [ ] The Storm That Sank an Invasion (the Mongol fleet, 1281)
