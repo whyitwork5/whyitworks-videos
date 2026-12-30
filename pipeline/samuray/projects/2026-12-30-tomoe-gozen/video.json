@@ -1,0 +1,1490 @@
+{
+ "title": "The Woman Worth a Thousand Warriors",
+ "voice": "am_onyx",
+ "speed": 1.08,
+ "bpm": 92,
+ "music": 0.8,
+ "tail": 0.7,
+ "lines": [
+  {
+   "text": "Her lord ordered her off the battlefield. Before she obeyed, she rode straight into the enemy.",
+   "shots": [
+    {
+     "set": "bamboo",
+     "time": "dusk",
+     "cam": "crash",
+     "trans": "slash",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "talk": true,
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5
+      }
+     ]
+    },
+    {
+     "on": "battlefield",
+     "set": "awazu",
+     "time": "dusk",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "yoshinaka",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.2
+      },
+      {
+       "cast": "tomoe",
+       "pos": [
+        0.95,
+        0
+       ],
+       "flip": true,
+       "mood": "shocked",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "on": "rode",
+     "set": "awazu",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -1.6,
+       1.6,
+       6.5
+      ],
+      "to": [
+       1.4,
+       1.7,
+       6.0
+      ],
+      "look": [
+       -1.4,
+       1.6,
+       0
+      ],
+      "lookTo": [
+       1.6,
+       1.7,
+       0
+      ]
+     },
+     "shake": 0.05,
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        -2,
+        0,
+        0
+       ],
+       "scale": 1.15,
+       "gallop": 1.6,
+       "posTo": [
+        2,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "dust",
+       "pos": [
+        -2.6,
+        0,
+        0
+       ],
+       "posTo": [
+        1.4,
+        0,
+        0
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        -2.05,
+        0
+       ],
+       "y": 0.86,
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "raise",
+       "poseAt": 0.5,
+       "posTo": [
+        1.95,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The Tale of the Heike calls her Tomoe, a warrior worth a thousand.",
+   "shots": [
+    {
+     "set": "study",
+     "time": "night",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "monk",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "calm",
+       "pose": "scroll"
+      }
+     ],
+     "labels": [
+      {
+       "text": "THE TALE OF THE HEIKE",
+       "y": 0.16,
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "on": "tomoe",
+     "set": "awazu",
+     "time": "day",
+     "cam": "close",
+     "focus": 0,
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "calm",
+       "pose": "guard"
+      }
+     ],
+     "labels": [
+      {
+       "text": "TOMOE",
+       "y": 0.15,
+       "at": 0.2,
+       "color": "#d0312d"
+      }
+     ]
+    },
+    {
+     "on": "worth",
+     "set": "field",
+     "time": "dusk",
+     "cam": "low",
+     "fx": "embers",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "raise",
+       "poseAt": 0.3
+      }
+     ],
+     "labels": [
+      {
+       "text": "WORTH A THOUSAND",
+       "y": 0.14,
+       "at": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A strong archer, ready to face a demon or a god, on horseback or on foot.",
+   "shots": [
+    {
+     "set": "shore",
+     "time": "day",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "nock",
+       "poseTo": "draw",
+       "poseAt": 0.45
+      }
+     ]
+    },
+    {
+     "on": "demon",
+     "set": "bamboo",
+     "time": "night",
+     "cam": "low",
+     "fx": "embers",
+     "shake": 0.06,
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "guard"
+      }
+     ]
+    },
+    {
+     "on": "horseback",
+     "set": "road",
+     "time": "day",
+     "cam": {
+      "from": [
+       -3,
+       2.2,
+       6
+      ],
+      "to": [
+       3,
+       2.2,
+       6
+      ],
+      "look": [
+       0,
+       1.7,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      1.7,
+      0
+     ],
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "scale": 1.15,
+       "gallop": 1.2,
+       "rot": [
+        0,
+        -0.3,
+        0
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        0,
+        0
+       ],
+       "y": 0.86,
+       "mood": "fierce",
+       "pose": "raise"
+      }
+     ]
+    },
+    {
+     "on": "foot",
+     "set": "dojo",
+     "time": "day",
+     "cam": "wide",
+     "shake": 0.08,
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "slash",
+       "poseAt": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "She rode for Lord Kiso Yoshinaka in Japan's great civil war.",
+   "shots": [
+    {
+     "set": "castle",
+     "time": "day",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "props": [
+      {
+       "type": "whitebanners",
+       "pos": [
+        0,
+        0,
+        -2.5
+       ],
+       "n": 5,
+       "w": 6
+      }
+     ],
+     "actors": [
+      {
+       "cast": "yoshinaka",
+       "pos": [
+        -0.7,
+        0
+       ],
+       "mood": "smug",
+       "pose": "cross"
+      },
+      {
+       "cast": "tomoe",
+       "pos": [
+        0.9,
+        0
+       ],
+       "mood": "calm",
+       "pose": "guard",
+       "flip": true
+      }
+     ],
+     "labels": [
+      {
+       "text": "KISO YOSHINAKA",
+       "y": 0.15,
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "on": "civil",
+     "set": "field",
+     "time": "fire",
+     "cam": {
+      "from": [
+       0,
+       8,
+       12
+      ],
+      "to": [
+       0,
+       7,
+       9.5
+      ],
+      "look": [
+       0,
+       0.5,
+       -4
+      ]
+     },
+     "focus": [
+      0,
+      0.5,
+      -4
+     ],
+     "props": [
+      {
+       "type": "thinning",
+       "pos": [
+        0,
+        0,
+        -1
+       ],
+       "n": 70,
+       "w": 12,
+       "d": 7,
+       "from": 1,
+       "to": 1,
+       "walk": 1
+      }
+     ],
+     "labels": [
+      {
+       "text": "THE GENPEI WAR",
+       "y": 0.16,
+       "at": 0.3,
+       "color": "#d0312d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In 1184, at Awazu, his army melted away around him.",
+   "shots": [
+    {
+     "set": "awazu",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0,
+       6,
+       14
+      ],
+      "to": [
+       0,
+       5,
+       11
+      ],
+      "look": [
+       0,
+       1,
+       -12
+      ]
+     },
+     "focus": [
+      0,
+      1,
+      -12
+     ],
+     "labels": [
+      {
+       "text": "AWAZU, 1184",
+       "y": 0.16,
+       "at": 0.2
+      }
+     ]
+    },
+    {
+     "on": "melted",
+     "set": "road",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0,
+       7,
+       9
+      ],
+      "to": [
+       0,
+       6.4,
+       7.5
+      ],
+      "look": [
+       0,
+       0.5,
+       -4
+      ]
+     },
+     "focus": [
+      0,
+      0.5,
+      -4
+     ],
+     "props": [
+      {
+       "type": "thinning",
+       "pos": [
+        0,
+        0,
+        -1
+       ],
+       "n": 60,
+       "w": 4,
+       "d": 14,
+       "from": 1,
+       "to": 0.08,
+       "walk": 1,
+       "seed": 4
+      }
+     ]
+    },
+    {
+     "on": "around",
+     "set": "road",
+     "time": "dusk",
+     "cam": "close",
+     "focus": 0,
+     "actors": [
+      {
+       "cast": "yoshinaka",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "sad",
+       "pose": "idle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Only five riders were left. Tomoe was still one of them.",
+   "shots": [
+    {
+     "set": "awazu",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0.5,
+       3.2,
+       11.5
+      ],
+      "to": [
+       0.3,
+       3.0,
+       10
+      ],
+      "look": [
+       0,
+       1.2,
+       -1
+      ]
+     },
+     "focus": [
+      0,
+      1.2,
+      -1
+     ],
+     "props": [
+      {
+       "type": "thinning",
+       "pos": [
+        -0.3,
+        0,
+        0
+       ],
+       "n": 5,
+       "w": 3.4,
+       "d": 2.2,
+       "from": 1,
+       "to": 1,
+       "walk": 0.6,
+       "seed": 9
+      }
+     ],
+     "labels": [
+      {
+       "text": "FIVE",
+       "y": 0.18,
+       "at": 0.25,
+       "color": "#d0312d"
+      }
+     ]
+    },
+    {
+     "on": "tomoe",
+     "set": "awazu",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       1.3,
+       2.5,
+       6.6
+      ],
+      "to": [
+       1.0,
+       2.4,
+       5.8
+      ],
+      "look": [
+       0,
+       1.75,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      1.75,
+      0
+     ],
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "scale": 1.15,
+       "gallop": 0.3,
+       "rot": [
+        0,
+        -0.75,
+        0
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        0,
+        0
+       ],
+       "y": 0.86,
+       "mood": "fierce",
+       "pose": "guard"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The chronicle says he sent her away. Men must not say he kept a woman with him at the end.",
+   "shots": [
+    {
+     "set": "shore",
+     "time": "dusk",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "yoshinaka",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.35
+      },
+      {
+       "cast": "tomoe",
+       "pos": [
+        0.95,
+        0
+       ],
+       "flip": true,
+       "mood": "shocked",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "on": "men",
+     "set": "shore",
+     "time": "dusk",
+     "cam": "close",
+     "focus": 0,
+     "actors": [
+      {
+       "cast": "yoshinaka",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "cross"
+      }
+     ]
+    },
+    {
+     "on": "woman",
+     "set": "road",
+     "time": "dusk",
+     "cam": "close",
+     "focus": 0,
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "doubt",
+       "pose": "idle"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Tomoe did not argue. She waited for one last worthy enemy.",
+   "shots": [
+    {
+     "set": "castle",
+     "time": "night",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "props": [
+      {
+       "type": "lantern",
+       "pos": [
+        1.2,
+        0,
+        -0.6
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "talk": true,
+       "mood": "calm",
+       "pose": "think"
+      }
+     ]
+    },
+    {
+     "on": "waited",
+     "set": "awazu",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -1.2,
+       1.0,
+       6.4
+      ],
+      "to": [
+       -0.9,
+       1.1,
+       5.6
+      ],
+      "look": [
+       0,
+       2.0,
+       0
+      ]
+     },
+     "fx": "dust",
+     "focus": [
+      0,
+      2.0,
+      0
+     ],
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "scale": 1.15,
+       "gallop": 0,
+       "rot": [
+        0,
+        -0.6,
+        0
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        0,
+        0
+       ],
+       "y": 0.86,
+       "mood": "calm",
+       "pose": "guard"
+      }
+     ],
+     "labels": [
+      {
+       "text": "ONE LAST FIGHT",
+       "y": 0.14,
+       "at": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "A band of riders came. She chose their strongest, Onda no Hachiro.",
+   "shots": [
+    {
+     "set": "awazu",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       4,
+       2.2,
+       9
+      ],
+      "to": [
+       3,
+       2,
+       7
+      ],
+      "look": [
+       -1,
+       1.2,
+       -2
+      ]
+     },
+     "shake": 0.06,
+     "focus": [
+      -1,
+      1.2,
+      -2
+     ],
+     "props": [
+      {
+       "type": "riders",
+       "pos": [
+        -2,
+        0,
+        -1
+       ],
+       "posTo": [
+        1.5,
+        0,
+        -1
+       ],
+       "n": 12
+      }
+     ]
+    },
+    {
+     "on": "chose",
+     "set": "awazu",
+     "time": "dusk",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.3
+      }
+     ]
+    },
+    {
+     "on": "onda",
+     "set": "field",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -1.3,
+       2.5,
+       6.6
+      ],
+      "to": [
+       -1.0,
+       2.4,
+       5.8
+      ],
+      "look": [
+       0,
+       1.75,
+       0
+      ]
+     },
+     "focus": [
+      0,
+      1.75,
+      0
+     ],
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "scale": 1.15,
+       "gallop": 0.4,
+       "rot": [
+        0,
+        3.89159,
+        0
+       ],
+       "cloth": "#3a3a24",
+       "color": "#3a2a20"
+      }
+     ],
+     "actors": [
+      {
+       "cast": "onda",
+       "pos": [
+        0,
+        0
+       ],
+       "y": 0.86,
+       "mood": "smug",
+       "pose": "guard",
+       "flip": true
+      }
+     ],
+     "labels": [
+      {
+       "text": "ONDA NO HACHIRO",
+       "y": 0.13,
+       "at": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "She rode alongside him. Seized him. Dragged him from the saddle.",
+   "shots": [
+    {
+     "set": "awazu",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -1.4,
+       1.8,
+       7.2
+      ],
+      "to": [
+       1.2,
+       1.8,
+       6.8
+      ],
+      "look": [
+       -1.2,
+       1.6,
+       -0.3
+      ],
+      "lookTo": [
+       1.4,
+       1.6,
+       -0.3
+      ]
+     },
+     "shake": 0.05,
+     "focus": [
+      0,
+      1.6,
+      0
+     ],
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        -1.8,
+        0,
+        0
+       ],
+       "scale": 1.15,
+       "gallop": 1.8,
+       "posTo": [
+        1.8,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "horse",
+       "pos": [
+        -1.4,
+        0,
+        -1.3
+       ],
+       "scale": 1.15,
+       "gallop": 1.8,
+       "posTo": [
+        2.2,
+        0,
+        -1.3
+       ],
+       "cloth": "#3a3a24",
+       "color": "#3a2a20"
+      },
+      {
+       "type": "dust",
+       "pos": [
+        -2.4,
+        0,
+        0.2
+       ],
+       "posTo": [
+        1.2,
+        0,
+        0.2
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        -1.85,
+        0
+       ],
+       "y": 0.86,
+       "mood": "fierce",
+       "pose": "guard",
+       "posTo": [
+        1.75,
+        0
+       ]
+      },
+      {
+       "cast": "onda",
+       "pos": [
+        -1.45,
+        -1.3
+       ],
+       "y": 0.86,
+       "mood": "shocked",
+       "pose": "guard",
+       "posTo": [
+        2.15,
+        -1.3
+       ]
+      }
+     ]
+    },
+    {
+     "on": "seized",
+     "set": "awazu",
+     "time": "dusk",
+     "cam": "close",
+     "trans": "flash",
+     "shake": 0.15,
+     "focus": 0,
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "fist"
+      }
+     ]
+    },
+    {
+     "on": "dragged",
+     "set": "awazu",
+     "time": "dusk",
+     "cam": "wide",
+     "trans": "slash",
+     "shake": 0.12,
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        0.6,
+        0,
+        -1.2
+       ],
+       "scale": 1.15,
+       "gallop": 1.4,
+       "posTo": [
+        3.5,
+        0,
+        -1.2
+       ],
+       "cloth": "#3a3a24",
+       "color": "#3a2a20"
+      },
+      {
+       "type": "dust",
+       "pos": [
+        0,
+        0,
+        -1.2
+       ],
+       "posTo": [
+        2.9,
+        0,
+        -1.2
+       ]
+      },
+      {
+       "type": "horse",
+       "pos": [
+        -0.8,
+        0,
+        0
+       ],
+       "scale": 1.15,
+       "gallop": 0
+      }
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "y": 0.86,
+       "mood": "fierce",
+       "pose": "raise"
+      }
+     ]
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Then she threw off her helmet and armor, and rode east.",
+   "shots": [
+    {
+     "set": "awazu",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       0.2,
+       3.4,
+       5.4
+      ],
+      "to": [
+       0.8,
+       2.9,
+       4.6
+      ],
+      "look": [
+       2.9,
+       0.3,
+       0.2
+      ]
+     },
+     "focus": [
+      2.9,
+      0.3,
+      0.2
+     ],
+     "props": [
+      {
+       "type": "armor",
+       "pos": [
+        2.4,
+        0,
+        0.2
+       ],
+       "drop": true
+      }
+     ],
+     "labels": [
+      {
+       "text": "HELMET AND ARMOR",
+       "y": 0.2,
+       "at": 0.45
+      }
+     ]
+    },
+    {
+     "on": "rode",
+     "set": "shore",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -3,
+       2.2,
+       9.5
+      ],
+      "to": [
+       -1.5,
+       2.4,
+       8.8
+      ],
+      "look": [
+       0,
+       1.6,
+       -1
+      ],
+      "lookTo": [
+       2.5,
+       1.6,
+       -2
+      ]
+     },
+     "focus": [
+      0,
+      1.6,
+      -1
+     ],
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        -1,
+        0,
+        -1
+       ],
+       "scale": 1.15,
+       "gallop": 1.5,
+       "posTo": [
+        3.5,
+        0,
+        -1
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        -1.05,
+        -1
+       ],
+       "y": 0.86,
+       "mood": "calm",
+       "pose": "idle",
+       "posTo": [
+        3.45,
+        -1
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "text": "EAST",
+       "y": 0.18,
+       "at": 0.4,
+       "color": "#d0312d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Historians still argue whether she was real. The war tales never doubted her.",
+   "shots": [
+    {
+     "set": "study",
+     "time": "night",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "monk",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "doubt",
+       "pose": "scroll"
+      }
+     ],
+     "labels": [
+      {
+       "text": "LEGEND OR HISTORY?",
+       "y": 0.16,
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "on": "war",
+     "set": "awazu",
+     "time": "fire",
+     "cam": "low",
+     "fx": "embers",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "props": [
+      {
+       "type": "whitebanners",
+       "pos": [
+        0,
+        0,
+        -3
+       ],
+       "n": 4,
+       "w": 5
+      }
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "raise",
+       "poseAt": 0.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Sent away from the fight, she left only after winning one more.",
+   "shots": [
+    {
+     "set": "field",
+     "time": "dusk",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "talk": true,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "present",
+       "poseAt": 0.4
+      }
+     ]
+    },
+    {
+     "on": "left",
+     "set": "shore",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       1.0,
+       2.3,
+       4.8
+      ],
+      "to": [
+       1.6,
+       3.0,
+       9.5
+      ],
+      "look": [
+       0,
+       1.8,
+       0
+      ]
+     },
+     "trans": "slash",
+     "focus": [
+      0,
+      1.8,
+      0
+     ],
+     "props": [
+      {
+       "type": "horse",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "scale": 1.15,
+       "gallop": 0.8,
+       "rot": [
+        0,
+        -0.75,
+        0
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "tomoe",
+       "pos": [
+        0,
+        0
+       ],
+       "y": 0.86,
+       "mood": "calm",
+       "pose": "guard"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
