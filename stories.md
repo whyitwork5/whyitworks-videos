@@ -11,9 +11,9 @@ Add new stories at the bottom. Don't reuse a finished one. The notes are leads t
 - [x] He Won a Duel Without Drawing His Sword (2026-12-28) — https://www.youtube.com/watch?v=1KJxTEy_zpY — TikTok: https://tiktok.com/@whyitwork5/video/7724414491932331297
 - [x] 3,000 Men Against 25,000 in a Storm (2026-12-29) — YouTube: not published (Buffer Free plan refused automatic YouTube publishing; saved as Buffer draft 6b33f42df825697b225b53ae) — TikTok: https://tiktok.com/@whyitwork5/video/7724786232269524263
 - [x] The Woman Worth a Thousand Warriors (2026-12-30) — YouTube: not published (Buffer Free plan refused automatic YouTube publishing; saved as Buffer draft 6b3546afefeef029ca2e4aa4) — TikTok: https://tiktok.com/@whyitwork5/video/7725158412610293031
+- [x] They Rode Horses Down a Cliff (2026-12-31) — YouTube: not published (Buffer Free plan refused automatic YouTube publishing; saved as Buffer draft 6b369b3d897ea29066349fa4) — TikTok: https://tiktok.com/@whyitwork5/video/7725532890322275623
 
 ## Queue
-- [ ] They Rode Horses Down a Cliff (Yoshitsune at Ichi-no-Tani, 1184)
 - [ ] The Enemy Who Sent Salt (Uesugi Kenshin and Takeda Shingen, legend)
 - [ ] The Storm That Sank an Invasion (the Mongol fleet, 1281)
 - [ ] He Blocked a Sword With a Fan (Shingen at Kawanakajima, 1561, legend)
