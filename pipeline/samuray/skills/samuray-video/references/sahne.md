@@ -30,6 +30,7 @@ Captions sit at 70 % of the height. Keep the subject above that.
 - `pose`: `idle`, `point`, `present`, `think`, `fist`, `shrug`, `cross`, `bow`, `scroll`, `hammer`; with a sword: `guard`, `raise`, `slash`, `inspect`
 - `point` and `slash` reach far to the right: use `wide`, or `mid` with the actor at x -0.3 and `focus` `[0,1.5,0]`.
 - `wood: true` draws the sword as a wooden bokken (brown, no steel shine).
+- `y` lifts an actor (a rider on a horse prop, someone on a slope); `yTo` moves it there with `posTo`, so an actor can ride down a slope beside a prop that has a 3D `posTo`.
 - `poseTo` changes the pose at `poseAt` (fraction of the shot): use it in most shots, on the stressed word.
 
 People are about 2.2 units tall with their eyes near y 2.0 and hands at rest near y 1.1, x is right, z is toward the camera. A portrait frame is narrow: two people at x = -0.85 and 0.95 fill a `wide`. `mid`, `close` and `object` blur the background like a lens; `"dof": false` on a shot turns that off, for example when something behind the actor matters. An `object` shot shows about 1.7 units across.
