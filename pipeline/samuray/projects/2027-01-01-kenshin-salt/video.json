@@ -1,0 +1,1231 @@
+{
+ "title": "The Enemy Who Sent Salt",
+ "voice": "am_onyx",
+ "speed": 1.08,
+ "bpm": 92,
+ "music": 0.8,
+ "tail": 0.7,
+ "lines": [
+  {
+   "text": "Legend says a warlord sent salt to the enemy he had fought for years.",
+   "shots": [
+    {
+     "set": "pass",
+     "time": "dusk",
+     "cam": "crash",
+     "trans": "slash",
+     "fx": "snow",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "talk": true,
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5
+      }
+     ],
+     "props": [
+      {
+       "type": "oxtrain",
+       "pos": [
+        5.5,
+        0,
+        -7
+       ],
+       "n": 3,
+       "walk": 0.6,
+       "scale": 0.8
+      }
+     ]
+    },
+    {
+     "on": "salt",
+     "set": "study",
+     "time": "fire",
+     "cam": "object",
+     "focus": [
+      0,
+      0.6,
+      0
+     ],
+     "props": [
+      {
+       "type": "bales",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "n": 6,
+       "sway": 1
+      }
+     ]
+    },
+    {
+     "on": "enemy",
+     "set": "field",
+     "time": "dusk",
+     "cam": "low",
+     "fx": "dust",
+     "actors": [
+      {
+       "cast": "shingen",
+       "pos": [
+        0.2,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "swordLen": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "He was Uesugi Kenshin, lord of Echigo, a snowy land on the sea.",
+   "shots": [
+    {
+     "set": "coast",
+     "time": "day",
+     "cam": "mid",
+     "fx": "snow",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kenshin",
+       "pos": [
+        -0.2,
+        0
+       ],
+       "mood": "calm",
+       "pose": "cross"
+      }
+     ],
+     "labels": [
+      {
+       "text": "UESUGI KENSHIN",
+       "y": 0.2,
+       "at": 0.15,
+       "size": 64,
+       "color": "#1d2a44"
+      }
+     ]
+    },
+    {
+     "on": "Echigo",
+     "set": "coast",
+     "time": "day",
+     "cam": {
+      "from": [
+       -6,
+       4,
+       12
+      ],
+      "to": [
+       -3,
+       3.5,
+       10
+      ],
+      "look": [
+       0,
+       1.5,
+       -6
+      ],
+      "lookTo": [
+       1,
+       1.5,
+       -8
+      ]
+     },
+     "fx": "snow",
+     "focus": [
+      0,
+      1.5,
+      -5
+     ],
+     "labels": [
+      {
+       "text": "ECHIGO",
+       "y": 0.2,
+       "at": 0.2,
+       "size": 62,
+       "color": "#1d2a44"
+      }
+     ],
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -2.2,
+        0
+       ],
+       "scale": 0.9
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        2.4,
+        0
+       ],
+       "scale": 0.9,
+       "flip": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "His enemy was Takeda Shingen, lord of Kai, a land of mountains with no coast.",
+   "shots": [
+    {
+     "set": "kai",
+     "time": "dusk",
+     "cam": "close",
+     "focus": 0,
+     "actors": [
+      {
+       "cast": "shingen",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "smug",
+       "pose": "idle",
+       "poseTo": "fist",
+       "poseAt": 0.6
+      }
+     ],
+     "labels": [
+      {
+       "text": "TAKEDA SHINGEN",
+       "y": 0.2,
+       "at": 0.15,
+       "size": 64,
+       "color": "#e8c45a"
+      }
+     ]
+    },
+    {
+     "on": "mountains",
+     "set": "kai",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       -3,
+       3.5,
+       12
+      ],
+      "to": [
+       2,
+       4,
+       11
+      ],
+      "look": [
+       0,
+       3,
+       -20
+      ],
+      "lookTo": [
+       0,
+       3.2,
+       -22
+      ]
+     },
+     "focus": [
+      0,
+      2,
+      -10
+     ],
+     "labels": [
+      {
+       "text": "KAI: NO SEA",
+       "y": 0.18,
+       "at": 0.3,
+       "size": 62,
+       "color": "#e8c45a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "From 1553 to 1564, their armies met five times at Kawanakajima. Neither could win.",
+   "shots": [
+    {
+     "set": "field",
+     "time": "dusk",
+     "cam": "wide",
+     "trans": "slash",
+     "fx": "dust",
+     "actors": [
+      {
+       "cast": "kenshin",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "guard",
+       "poseTo": "raise",
+       "poseAt": 0.5
+      },
+      {
+       "cast": "shingen",
+       "pos": [
+        0.95,
+        0
+       ],
+       "flip": true,
+       "mood": "fierce",
+       "pose": "guard"
+      }
+     ],
+     "props": [
+      {
+       "type": "banners",
+       "pos": [
+        -4,
+        0,
+        -4
+       ],
+       "color": "#eceae2",
+       "mark": "#1d2a44",
+       "n": 3,
+       "w": 3
+      },
+      {
+       "type": "banners",
+       "pos": [
+        4,
+        0,
+        -4
+       ],
+       "n": 3,
+       "w": 3
+      }
+     ],
+     "labels": [
+      {
+       "text": "1553 \u2013 1564",
+       "y": 0.16,
+       "at": 0.1,
+       "size": 64
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ]
+    },
+    {
+     "on": "five",
+     "set": "field",
+     "time": "storm",
+     "fx": "rain",
+     "cam": "low",
+     "shake": 0.08,
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -0.6,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "slash"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        1.1,
+        0
+       ],
+       "flip": true,
+       "mood": "fierce",
+       "pose": "guard"
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "labels": [
+      {
+       "text": "5 BATTLES",
+       "y": 0.18,
+       "at": 0.3,
+       "size": 70,
+       "color": "#d0312d"
+      }
+     ]
+    },
+    {
+     "set": "field",
+     "time": "night",
+     "cam": "wide",
+     "fx": "dust",
+     "actors": [
+      {
+       "cast": "kenshin",
+       "pos": [
+        -0.6,
+        0
+       ],
+       "mood": "doubt",
+       "pose": "guard"
+      },
+      {
+       "cast": "shingen",
+       "pos": [
+        0.8,
+        0
+       ],
+       "flip": true,
+       "mood": "doubt",
+       "pose": "guard"
+      }
+     ],
+     "on": "Neither",
+     "focus": [
+      0,
+      1.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Then Shingen's neighbours to the south closed the roads to the sea.",
+   "shots": [
+    {
+     "set": "road",
+     "time": "day",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "props": [
+      {
+       "type": "barrier",
+       "pos": [
+        0,
+        0,
+        -1.5
+       ]
+      }
+     ],
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -1.0,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "cross"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        1.3,
+        0
+       ],
+       "flip": true,
+       "mood": "smug",
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "on": "closed",
+     "set": "road",
+     "time": "day",
+     "cam": "crash",
+     "shake": 0.1,
+     "focus": [
+      0,
+      1.6,
+      -1.5
+     ],
+     "props": [
+      {
+       "type": "barrier",
+       "pos": [
+        0,
+        0,
+        -1.5
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "text": "ROAD CLOSED",
+       "y": 0.18,
+       "at": 0.2,
+       "size": 66,
+       "color": "#d0312d"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "No salt could reach Kai. Nothing to keep food through the winter.",
+   "shots": [
+    {
+     "set": "study",
+     "time": "night",
+     "cam": "object",
+     "focus": [
+      0,
+      0.35,
+      0
+     ],
+     "props": [
+      {
+       "type": "saltbox",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "empty": true
+      }
+     ],
+     "labels": [
+      {
+       "text": "NO SALT",
+       "y": 0.2,
+       "at": 0.2,
+       "size": 70,
+       "color": "#1d2a44"
+      }
+     ]
+    },
+    {
+     "on": "food",
+     "set": "kai",
+     "time": "storm",
+     "fx": "snow",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "villager",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "sad",
+       "pose": "idle",
+       "poseTo": "shrug",
+       "poseAt": 0.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "His rival only had to wait. Kenshin did not.",
+   "shots": [
+    {
+     "set": "coast",
+     "time": "dusk",
+     "cam": "close",
+     "fx": "snow",
+     "focus": 0,
+     "actors": [
+      {
+       "cast": "kenshin",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "doubt",
+       "pose": "think"
+      }
+     ]
+    },
+    {
+     "set": "bamboo",
+     "time": "night",
+     "cam": "mid",
+     "trans": "slash",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "talk": true,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "present",
+       "poseAt": 0.5
+      }
+     ],
+     "on": "Kenshin"
+    },
+    {
+     "on": "not",
+     "set": "coast",
+     "time": "dusk",
+     "cam": "low",
+     "actors": [
+      {
+       "cast": "kenshin",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "fierce",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.3
+      }
+     ],
+     "focus": [
+      0,
+      1.5,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The old tale says he sent oxen over the mountains, loaded with salt.",
+   "shots": [
+    {
+     "set": "pass",
+     "time": "day",
+     "cam": {
+      "from": [
+       -2,
+       3,
+       11
+      ],
+      "to": [
+       1,
+       3.2,
+       10
+      ],
+      "look": [
+       0,
+       1.2,
+       0
+      ],
+      "lookTo": [
+       2,
+       1.2,
+       0
+      ]
+     },
+     "fx": "snow",
+     "focus": [
+      0,
+      1.2,
+      0
+     ],
+     "props": [
+      {
+       "type": "oxtrain",
+       "pos": [
+        -1,
+        0,
+        0
+       ],
+       "posTo": [
+        3,
+        0,
+        0
+       ],
+       "n": 4,
+       "walk": 1
+      }
+     ],
+     "actors": [
+      {
+       "cast": "drover",
+       "pos": [
+        -3.6,
+        0
+       ],
+       "posTo": [
+        0.4,
+        0
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "scale": 0.95
+      }
+     ]
+    },
+    {
+     "on": "loaded",
+     "set": "pass",
+     "time": "day",
+     "cam": "object",
+     "fx": "snow",
+     "focus": [
+      0,
+      1.7,
+      0
+     ],
+     "props": [
+      {
+       "type": "ox",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "walk": 0.5,
+       "rot": [
+        0,
+        0.5,
+        0
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "All the way to Matsumoto, in Shingen's own lands.",
+   "shots": [
+    {
+     "set": "pass",
+     "time": "dusk",
+     "cam": {
+      "from": [
+       6,
+       7,
+       16
+      ],
+      "to": [
+       6,
+       6,
+       13
+      ],
+      "look": [
+       0,
+       1,
+       0
+      ],
+      "lookTo": [
+       1,
+       1,
+       -1
+      ]
+     },
+     "fx": "snow",
+     "focus": [
+      0,
+      1,
+      0
+     ],
+     "props": [
+      {
+       "type": "oxtrain",
+       "pos": [
+        2,
+        0,
+        0
+       ],
+       "posTo": [
+        6,
+        0,
+        0
+       ],
+       "n": 5,
+       "walk": 1,
+       "gap": 2.4
+      }
+     ]
+    },
+    {
+     "on": "Matsumoto",
+     "set": "town",
+     "time": "day",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.3,
+      -1
+     ],
+     "props": [
+      {
+       "type": "oxtrain",
+       "pos": [
+        -1,
+        0,
+        -2.5
+       ],
+       "posTo": [
+        1.5,
+        0,
+        -2.5
+       ],
+       "n": 2,
+       "walk": 0.8,
+       "scale": 0.9
+      }
+     ],
+     "actors": [
+      {
+       "cast": "townsman",
+       "pos": [
+        -1.6,
+        0
+       ],
+       "mood": "shocked",
+       "pose": "idle",
+       "poseTo": "point",
+       "poseAt": 0.5
+      },
+      {
+       "cast": "villager",
+       "pos": [
+        1.8,
+        0
+       ],
+       "flip": true,
+       "mood": "shocked",
+       "pose": "idle"
+      }
+     ],
+     "labels": [
+      {
+       "text": "MATSUMOTO",
+       "y": 0.16,
+       "at": 0.2,
+       "size": 62
+      }
+     ]
+    },
+    {
+     "on": "own",
+     "set": "kai",
+     "time": "dusk",
+     "cam": "crash",
+     "focus": 0,
+     "actors": [
+      {
+       "cast": "shingen",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "shocked",
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "pause": 0.4
+  },
+  {
+   "text": "Legend says he fought with swords, not by starving people.",
+   "shots": [
+    {
+     "set": "coast",
+     "time": "day",
+     "cam": "close",
+     "fx": "snow",
+     "focus": 0,
+     "actors": [
+      {
+       "cast": "kenshin",
+       "pos": [
+        0,
+        0
+       ],
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "fist",
+       "poseAt": 0.35
+      }
+     ]
+    },
+    {
+     "on": "starving",
+     "set": "town",
+     "time": "day",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.2,
+      0
+     ],
+     "props": [
+      {
+       "type": "bales",
+       "pos": [
+        1.0,
+        0,
+        -0.4
+       ],
+       "n": 3,
+       "scale": 0.9
+      }
+     ],
+     "actors": [
+      {
+       "cast": "townsman",
+       "pos": [
+        -0.9,
+        0
+       ],
+       "mood": "laugh",
+       "pose": "present"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "In Matsumoto, a stone marks where the oxen were said to be tied.",
+   "shots": [
+    {
+     "set": "town",
+     "time": "dusk",
+     "cam": "object",
+     "focus": [
+      0,
+      0.8,
+      0
+     ],
+     "props": [
+      {
+       "type": "stone",
+       "pos": [
+        0,
+        0,
+        0
+       ]
+      }
+     ],
+     "labels": [
+      {
+       "text": "THE OX STONE",
+       "y": 0.18,
+       "at": 0.3,
+       "size": 60
+      }
+     ]
+    },
+    {
+     "on": "oxen",
+     "set": "town",
+     "time": "dusk",
+     "cam": "wide",
+     "focus": [
+      0.2,
+      1,
+      0
+     ],
+     "props": [
+      {
+       "type": "stone",
+       "pos": [
+        -0.8,
+        0,
+        0
+       ]
+      },
+      {
+       "type": "ox",
+       "pos": [
+        1.2,
+        0,
+        -0.6
+       ],
+       "rot": [
+        0,
+        2.6,
+        0
+       ]
+      }
+     ],
+     "dof": false
+    }
+   ]
+  },
+  {
+   "text": "Historians say the tale appears only centuries later.",
+   "shots": [
+    {
+     "set": "study",
+     "time": "night",
+     "cam": "mid",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "trans": "flash",
+     "actors": [
+      {
+       "cast": "scholar",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "mood": "doubt",
+       "pose": "scroll"
+      }
+     ],
+     "labels": [
+      {
+       "text": "LEGEND",
+       "y": 0.18,
+       "at": 0.4,
+       "size": 70,
+       "color": "#e8c45a"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Japan kept it as a saying: send salt to your enemy, help a rival when he is down.",
+   "shots": [
+    {
+     "set": "bamboo",
+     "time": "dusk",
+     "cam": "mid",
+     "fx": "petals",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "talk": true,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "present",
+       "poseAt": 0.4
+      }
+     ]
+    },
+    {
+     "on": "send",
+     "set": "study",
+     "time": "fire",
+     "cam": "object",
+     "focus": [
+      0,
+      0.4,
+      0
+     ],
+     "props": [
+      {
+       "type": "saltbox",
+       "pos": [
+        0,
+        0,
+        0
+       ],
+       "spin": 0.4
+      }
+     ],
+     "labels": [
+      {
+       "text": "\u201cSEND SALT TO YOUR ENEMY\u201d",
+       "y": 0.2,
+       "at": 0.1,
+       "size": 50,
+       "color": "#1d2a44"
+      }
+     ]
+    },
+    {
+     "set": "field",
+     "time": "dusk",
+     "cam": "wide",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kenshin",
+       "pos": [
+        -0.85,
+        0
+       ],
+       "mood": "calm",
+       "pose": "bow"
+      },
+      {
+       "cast": "shingen",
+       "pos": [
+        0.95,
+        0
+       ],
+       "flip": true,
+       "mood": "doubt",
+       "pose": "idle",
+       "poseTo": "bow",
+       "poseAt": 0.6
+      }
+     ],
+     "props": [
+      {
+       "type": "bale",
+       "pos": [
+        0.05,
+        0,
+        0.8
+       ]
+      }
+     ],
+     "on": "help"
+    }
+   ]
+  },
+  {
+   "text": "The battles blur together. The salt is what Japan remembered.",
+   "shots": [
+    {
+     "set": "field",
+     "time": "storm",
+     "fx": "rain",
+     "cam": "top",
+     "trans": "slash",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "props": [
+      {
+       "type": "banners",
+       "pos": [
+        -2,
+        0,
+        -1
+       ],
+       "color": "#eceae2",
+       "mark": "#1d2a44",
+       "n": 3,
+       "w": 3
+      },
+      {
+       "type": "banners",
+       "pos": [
+        2.5,
+        0,
+        -1.5
+       ],
+       "n": 3,
+       "w": 3
+      }
+     ],
+     "actors": [
+      {
+       "cast": "soldier",
+       "pos": [
+        -0.6,
+        0
+       ],
+       "pose": "guard",
+       "mood": "fierce"
+      },
+      {
+       "cast": "soldier",
+       "pos": [
+        1,
+        0
+       ],
+       "flip": true,
+       "pose": "guard",
+       "mood": "fierce"
+      }
+     ]
+    },
+    {
+     "on": "salt",
+     "set": "pass",
+     "time": "dusk",
+     "cam": "pull",
+     "fx": "snow",
+     "focus": [
+      0,
+      1.5,
+      0
+     ],
+     "actors": [
+      {
+       "cast": "kaze",
+       "pos": [
+        -0.3,
+        0
+       ],
+       "talk": true,
+       "mood": "calm",
+       "pose": "idle",
+       "poseTo": "cross",
+       "poseAt": 0.5
+      }
+     ],
+     "props": [
+      {
+       "type": "oxtrain",
+       "pos": [
+        5,
+        0,
+        -8
+       ],
+       "posTo": [
+        8,
+        0,
+        -8
+       ],
+       "n": 3,
+       "walk": 0.6,
+       "scale": 0.8
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
