@@ -13,9 +13,9 @@ Add new stories at the bottom. Don't reuse a finished one. The notes are leads t
 - [x] The Woman Worth a Thousand Warriors (2026-12-30) — YouTube: not published (Buffer Free plan refused automatic YouTube publishing; saved as Buffer draft 6b3546afefeef029ca2e4aa4) — TikTok: https://tiktok.com/@whyitwork5/video/7725158412610293031
 - [x] They Rode Horses Down a Cliff (2026-12-31) — YouTube: not published (Buffer Free plan refused automatic YouTube publishing; saved as Buffer draft 6b369b3d897ea29066349fa4) — TikTok: https://tiktok.com/@whyitwork5/video/7725532890322275623
 - [x] The Enemy Who Sent Salt (2027-01-01) — YouTube: not published (Buffer Free plan refused automatic YouTube publishing; saved as Buffer draft 6b37ea0257624d7ef7e092d4) — TikTok: sent via Buffer post 6b37e9ef57624d7ef7e08391 (still "sending" after 6 min, link not yet available)
+- [x] The Storm That Sank an Invasion (2027-01-02) — YouTube: not published (Buffer Free plan refused automatic YouTube publishing; saved as Buffer draft 6b393bd28cfcedbdef455944) — TikTok: sent via Buffer post 6b393bd2392b2fb2d36bf6da (still "sending" after 4 min, link not yet available)
 
 ## Queue
-- [ ] The Storm That Sank an Invasion (the Mongol fleet, 1281)
 - [ ] He Blocked a Sword With a Fan (Shingen at Kawanakajima, 1561, legend)
 - [ ] The English Sailor Who Became a Samurai (William Adams, 1600)
 - [ ] The Samurai Who Sailed to Rome (Hasekura Tsunenaga, 1613)
